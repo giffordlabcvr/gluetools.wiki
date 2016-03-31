@@ -1,4 +1,4 @@
-**[GLUE Project Home](giffordlabcvr.github.io/gluetools/)**
+**[GLUE Project Home](http://giffordlabcvr.github.io/gluetools)**
 
 **[GLUE Tool Wiki Home](https://github.com/giffordlabcvr/gluetools/wiki)**
 
