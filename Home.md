@@ -1,6 +1,1 @@
-### **GLUE - a framework for virus sequence analysis.**
-The growing availability of molecular sequence data is transforming virology. The immense utility of these data for studying and monitoring viral epidemics has already been amply demonstrated. Until relatively recently, large sequence datasets have only been available for a select handful of viruses, such as influenza-A (IAV) and human immunodeficiency virus type I (HIV-1). However, advances in sequencing technologies mean that huge sequence datasets can now be amassed at relatively low cost. Therefore, it can reasonably be expected that sequence-based approaches will be expanded to a much wider range of viruses in coming years.
-
-Storing and manipulating virus sequence datasets, not to mention extracting useful information from them, can present complicated and time-consuming challenges. This situation is exacerbated by the widespread use of non-standard approaches, such that it is rare for distinct studies to generate interoperable datasets, and a vast amount of fundamentally unnecessary replication of effort tends to occur as a result. 
-
-A goal in the Gifford group is the development of standardized bioinformatics approaches for analysis of viral sequence data that specifically address this problem. To this end we developed GLUE framework. By providing a set of online and command line interfaces to freely available and widely used software programs, this framework enables users to store and analyze virus sequence data in standardized way.
+Under Construction
