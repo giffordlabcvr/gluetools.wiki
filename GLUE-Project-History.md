@@ -1,4 +1,4 @@
-## CERI Projects
+# CERI Projects
 
 ### Dengue-GLUE
 
