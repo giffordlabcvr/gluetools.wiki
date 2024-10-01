@@ -28,12 +28,18 @@ Genotyping
 
 ## CVR Projects
 
-### HEV-GLUE
+### BTV-GLUE
+Segmented genome
+Merge with pre-existing resources
 
-First GLUE project implemented.
-Test basic principles on a reasonably small data set.
-Translation engine.
-Genotyping.
+
+### RABV-GLUE
+Applied uses
+
+### HBV-GLUE
+
+Circular genome.
+Separate web layer extension.
 
 ### HCV-GLUE
 
@@ -43,15 +49,10 @@ Extra project layers - internal collaborations. Collaboration with PHE.
 Genotyping.
 Variant Calling (Resistance)
 
-### HBV-GLUE
+### HEV-GLUE
 
-Circular genome.
-Separate web layer extension.
-
-### RABV-GLUE
-Applied uses
-
-
-
-
+First GLUE project implemented.
+Test basic principles on a reasonably small data set.
+Translation engine.
+Genotyping.
 
