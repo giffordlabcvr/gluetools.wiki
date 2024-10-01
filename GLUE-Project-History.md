@@ -22,27 +22,27 @@ Under construction
 
 # Gifford Lab Projects
 
-### IFNL-GLUE
+## IFNL-GLUE
 
 First full project build focussed ona host gene.
 
-### ERVdb
+## ERVdb
 
-### Parvovirus-GLUE
+## Parvovirus-GLUE
 
-### Flavivirus-GLUE
+## Flavivirus-GLUE
 
-### Hepadnavirus-GLUE
+## Hepadnavirus-GLUE
 
-### Lentivirus-GLUE
+## Lentivirus-GLUE
 
-### CRESS-GLUE
+## CRESS-GLUE
 
-## CVR Projects
+# CVR Projects
 
-### Lassa-GLUE
+## Lassa-GLUE
 
-### CoV-GLUE
+## CoV-GLUE
 
 Pandemic response
 
@@ -53,16 +53,21 @@ Merge with pre-existing resources
 ### RABV-GLUE
 Applied uses
 
-### HBV-GLUE
+## HBV-GLUE
 
 Circular genome.
 Separate web layer extension.
 
-### HCV-GLUE
+### Features
+
+- [HCV-GLUE](https://github.com/giffordlabcvr/HCV-GLUE)
+- [Web Instance](http://hcv-glue.cvr.gla.ac.uk/).
+
+## HCV-GLUE
 
 HCV-GLUE was developed between 2015 and 2020 in response to an internal need for computational resources to support CVR HCV research. The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has since slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
 
-#### Features
+### Features
 
 - [HCV-GLUE](https://github.com/giffordlabcvr/HCV-GLUE)
 - [Web Instance](http://hcv-glue.cvr.gla.ac.uk/).
@@ -72,11 +77,13 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 - Variant Scanning (NaBs project)
 
 
-### HEV-GLUE
+## HEV-GLUE
 
 HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research (CVR)** from 2015-2016. HEV was the first test of GLUE.
 
 The project led to the implementation of a web-based **HEV-GLUE resource**, which was hosted by the CVR, but has now been discontinued. 
+
+### Features
 
 - First GLUE project implemented.
 - Test basic principles on a reasonably small data set.
