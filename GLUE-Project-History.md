@@ -50,12 +50,13 @@ Separate web layer extension.
 
 ### HCV-GLUE
 
-[HCV-GLUE](https://github.com/giffordlabcvr/HCV-GLUE)
-Second GLUE project implemented.
-More applied uses.
-Extra project layers - internal collaborations. Collaboration with PHE.
-Genotyping.
-Variant Calling (Resistance)
+- [HCV-GLUE](https://github.com/giffordlabcvr/HCV-GLUE)
+- Second GLUE project implemented.
+- More applied uses.
+- Extra project layers - internal collaborations. Collaboration with PHE.
+- Genotyping.
+- Variant Calling (Resistance)
+- Variant Scanning
 
 ### HEV-GLUE
 
