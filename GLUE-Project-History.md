@@ -22,11 +22,17 @@ Genotyping
 
 ### Hepadnavirus-GLUE
 
+### Lentivirus-GLUE
+
 ### CRESS-GLUE
 
 ### IFNL-GLUE
 
 ## CVR Projects
+
+
+### CoV-GLUE
+Pandemic response
 
 ### BTV-GLUE
 Segmented genome
