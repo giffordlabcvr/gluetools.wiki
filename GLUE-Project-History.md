@@ -30,14 +30,15 @@ Genotyping
 
 ## CVR Projects
 
+### Lassa-GLUE
 
 ### CoV-GLUE
+
 Pandemic response
 
 ### BTV-GLUE
 Segmented genome
 Merge with pre-existing resources
-
 
 ### RABV-GLUE
 Applied uses
