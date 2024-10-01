@@ -42,13 +42,16 @@ First full project build focussed ona host gene.
 
 ## Lassa-GLUE
 
+Never used but somewhat developed GLUE project.
+
 ## CoV-GLUE
 
-Pandemic response
+Pandemic response project.
 
-### BTV-GLUE
-Segmented genome
-Merge with pre-existing resources
+## BTV-GLUE
+
+- Segmented genome
+- Merge with pre-existing resources
 
 ### RABV-GLUE
 Applied uses
@@ -60,8 +63,8 @@ Separate web layer extension.
 
 ### Features
 
-- [HCV-GLUE](https://github.com/giffordlabcvr/HCV-GLUE)
-- [Web Instance](http://hcv-glue.cvr.gla.ac.uk/).
+- [HBV-GLUE](https://github.com/giffordlabcvr/HBV-GLUE)
+- [Web Instance](http://hbv-glue.cvr.gla.ac.uk/).
 
 ## HCV-GLUE
 
