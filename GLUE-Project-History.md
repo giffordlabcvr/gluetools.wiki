@@ -1,23 +1,26 @@
 # CERI Projects
 
-### Dengue-GLUE
+## Dengue-GLUE
 
 Genotyping
 
-### CHIKV-GLUE
+## CHIKV-GLUE
 
 Genotyping
 
-### YFV-GLUE
+## YFV-GLUE
 
 Genotyping
 
-### Zika-GLUE
+## Zika-GLUE
 
 Under construction
 
+## WNV-GLUE
 
-## Gifford Lab Projects
+Under construction
+
+# Gifford Lab Projects
 
 ### IFNL-GLUE
 
