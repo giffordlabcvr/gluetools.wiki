@@ -2,7 +2,13 @@
 
 ## Dengue-GLUE
 
-Genotyping
+Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
+
+### Features
+
+* Arbovirus set
+* Genotyping
+* Variant calling
 
 ## CHIKV-GLUE
 
