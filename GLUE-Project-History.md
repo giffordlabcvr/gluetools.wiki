@@ -14,6 +14,10 @@ Genotyping
 
 ## Gifford Lab Projects
 
+### IFNL-GLUE
+
+First full project build focussed ona host gene.
+
 ### ERVdb
 
 ### Parvovirus-GLUE
@@ -25,8 +29,6 @@ Genotyping
 ### Lentivirus-GLUE
 
 ### CRESS-GLUE
-
-### IFNL-GLUE
 
 ## CVR Projects
 
