@@ -48,7 +48,7 @@ Applied uses
 Circular genome.
 Separate web layer extension.
 
-### HCV-GLUE
+### [HCV-GLUE](https://github.com/giffordlabcvr/HCV-GLUE)
 
 Second GLUE project implemented.
 More applied uses.
