@@ -62,7 +62,7 @@ HCV-GLUE was initiated between 2015 and 2020 in response to an internal need for
 #### Features
 
 - [HCV-GLUE](https://github.com/giffordlabcvr/HCV-GLUE)
-- More applied uses.
+- [Web Instance](http://hcv-glue.cvr.gla.ac.uk/).
 - Extra project layers - internal collaborations. Collaboration with PHE.
 - Genotyping.
 - Variant Calling (Resistance)
