@@ -1,3 +1,31 @@
+## CERI Projects
+
+### Dengue-GLUE
+
+Genotyping
+
+### CHIKV-GLUE
+
+Genotyping
+
+### YFV-GLUE
+
+Genotyping
+
+## Gifford Lab Projects
+
+### ERVdb
+
+### Parvovirus-GLUE
+
+### Flavivirus-GLUE
+
+### Hepadnavirus-GLUE
+
+### CRESS-GLUE
+
+### IFNL-GLUE
+
 ## CVR Projects
 
 ### HEV-GLUE
@@ -22,7 +50,6 @@ Separate web layer extension.
 
 ### RABV-GLUE
 Applied uses
-
 
 
 
