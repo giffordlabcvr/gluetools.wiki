@@ -106,12 +106,6 @@ YFV-GLUE provides a broad foundation for comparative genomics studies of yellow 
 
 * * * * *
 
-## Zika-GLUE
-
-Under construction
-
-* * * * *
-
 ## WNV-GLUE
 
 WNV-GLUE provides a broad foundation for comparative genomics studies of West Nile virus (WNV).
@@ -126,7 +120,7 @@ Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily
 
 ### Core Project Overview
 
-| **Virus** | chikungunya virus (CHIKV) |
+| **Virus** | West Nile virus (WNV) |
 | --- | --- |
 | **Development Period** | 2023-2024 |
 | **Lead Developers** | Robert J. Gifford |
@@ -135,6 +129,13 @@ Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/WNV-GLUE)) |
 | **Status** | Mature. Actively being developed |
+
+* * * * *
+
+## Zika-GLUE
+
+Zika-GLUE is currently under construction.
+
 
 
 
