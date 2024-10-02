@@ -17,5 +17,3 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 ## Hepadnavirus-GLUE
 
 ## CRESS-GLUE
-
-## Filovirus-GLUE
