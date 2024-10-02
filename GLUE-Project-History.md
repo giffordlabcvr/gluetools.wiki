@@ -95,26 +95,21 @@ YFV-GLUE provides a broad foundation for comparative genomics studies of yellow 
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
 | **Status** | Mature. Actively being developed |
 
-### Extension Projects
-
--   **NCBI-Dengue-GLUE**: Adds all GenBank sequences. 
-
+* * * * *
 
 ## Zika-GLUE
 
 Under construction
 
+* * * * *
+
 ## WNV-GLUE
 
 Under construction
 
-
-
-
-
-
-
 * * * * *
+
+# Hepatitis Virus Projects
 
 ## HBV-GLUE
 
