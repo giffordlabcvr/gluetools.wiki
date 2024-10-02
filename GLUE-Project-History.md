@@ -1,10 +1,15 @@
-### Contents
+# Contents
 
--   [CHIKV-GLUE](#CHIKV-GLUE)
--   [Dengue-GLUE](#Dengue-GLUE)
--   [HCV-GLUE](#HCV-GLUE)
+-   [Arbovirus Projects](#Arbovirus-Projects)
+-   [Retrovirus Projects](#Retrovirus-Projects)
+-   [Hepatitis Viruses Projects](#Hepatitis-Projects)
+-   [Virus Family-Level Projects](#Virus-Family-Level-Projects)
+-   [Host Gene Projects](#Host-Gene-Projects)
+
 
 * * * * *
+
+# Arbovirus Projects
 
 ## CHIKV-GLUE
 
@@ -25,10 +30,14 @@ xtension projects developed at **[CERI](https://ceri.org.za/)** focus primarily 
 | **Development Period** | 2023-2024 |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
-| **Data Sources** | NCBI, GISAID |
+| **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
 | **Status** | Mature. Actively being developed |
+
+### Extension Projects
+
+-   **NCBI-CHIKV-GLUE**: Adds all GenBank sequences. 
 
 
 * * * * *
@@ -60,6 +69,40 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 ### Extension Projects
 
 -   **NCBI-Dengue-GLUE**: Adds all GenBank sequences. 
+
+* * * * *
+
+YFV-GLUE
+-----------
+
+YFV-GLUE provides a broad foundation for comparative genomics studies of yellow fever virus (YFV). It represents the fourth flavivirus-focused project family developed so far. Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of YFV genomics.
+
+### Features
+
+-   M49 schema extension (for country/region standardization)
+-   Genotyping tools (MLCA-based assignment of genotypes and lineages
+-   NCBI extension project incorporates all DENV sequences in GenBank
+
+### Core Project Overview
+
+| **Virus** | Yellow Fever Virus |
+| --- | --- |
+| **Development Period** | 2023-2024 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
+| **Status** | Mature. Actively being developed |
+
+### Extension Projects
+
+-   **NCBI-Dengue-GLUE**: Adds all GenBank sequences. 
+
+
+
+
+
 
 
 
