@@ -1,6 +1,3 @@
-GLUE Projects Developed at CERI
-===============================
-
 Dengue-GLUE
 -----------
 
