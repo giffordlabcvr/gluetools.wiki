@@ -1,4 +1,4 @@
-# Contents
+## Contents
 
 This page provides a comprehensive list of GLUE projects so far developed for **arboviruses**:
 
