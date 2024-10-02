@@ -20,7 +20,7 @@ This page provides a list of GLUE projects developed for these viruses:
 -   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
 -   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
 -   Lassa Virus: [Lassa-GLUE](#Lassa-GLUE)
--   Zika Virus: [Zika-GLUE](#Lassa-GLUE)
+-   Zika Virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
 
 
 * * * * *
