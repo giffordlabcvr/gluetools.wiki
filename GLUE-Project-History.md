@@ -5,7 +5,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 
 ### Features
 
--   M49 extension (for country/region standardization)
+-   M49 schema extension (for country/region standardization)
 -   Genotyping tools (MLCA-based assignment of genotypes and lineages
 -   Amino acid variant calling
 -   NCBI extension project incorporates all GenBank
@@ -19,7 +19,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
 | **Data Sources** | NCBI, GISAID |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | [GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE) |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
 | **Status** | Mature. Actively being developed |
 
 ### Extension Projects
