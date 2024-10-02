@@ -1,15 +1,25 @@
-# GLUE Projects Developed at CERI
+GLUE Projects Developed at CERI
+===============================
 
-## Dengue-GLUE
+Dengue-GLUE
+-----------
 
-Dengue virus (serotypes 1-4).
-Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
+Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). It represents the third flavivirus-focused project family developed so far (the others being HCV-GLUE and Flaviviridae-GLUE). Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of DENV genomics. The project incorporates the M49 extension for standardizing country names and regions.
 
 ### Features
 
-* NCBI extension
-* Genotyping
-* Variant calling
+-   NCBI extension
+-   Genotyping
+-   Variant calling
+-   M49 extension (for country/region standardization)
+
+### Project Overview
+
+| **Virus** | Dengue virus (serotypes 1-4) |
+| --- | --- |
+| **Development Period** | 2023-2024 |
+| **Status** | Mature. Actively being developed |
+
 
 ### Status
 
