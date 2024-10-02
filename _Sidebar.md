@@ -5,7 +5,7 @@
 ## GLUE Concepts
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
-2. **[[Command Layer]]**
+2. **[[Command Line Interpreter]]**
 3. **[Alignment Tree Concept](https://github.com/giffordlabcvr/gluetools/wiki/Alignment-Tree)**
 4. **[[Variations]]**
 5. **[[Scripting Layer]]**
