@@ -31,17 +31,8 @@ Never used but somewhat developed GLUE project.
 
 * * * * *
 
-# Virus Family-Level Projects
 
-## Parvovirus-GLUE
-
-## Flavivirus-GLUE
-
-## Hepadnavirus-GLUE
-
-## CRESS-GLUE
-
-
+* * * * *
 
 # Retrovirus Projects
 
