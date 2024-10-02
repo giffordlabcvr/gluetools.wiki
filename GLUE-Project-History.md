@@ -14,8 +14,8 @@
 
 ## CHIKV-GLUE
 
-Dengue-GLUE provides a broad foundation for comparative genomics studies of chikungunya virus (CHIKV).
-xtension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of CHIKV genomics.
+CHIKV-GLUE provides a broad foundation for comparative genomics studies of chikungunya virus (CHIKV).
+Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of CHIKV genomics.
 
 ### Features
 
