@@ -8,10 +8,10 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 
 ### Features
 
--   NCBI extension
--   Genotyping
--   Variant calling
 -   M49 extension (for country/region standardization)
+-   Genotyping tools (MLCA-based assignment of genotypes and lineages
+-   Amino acid variant calling
+-   NCBI extension project incorporates all GenBank
 
 ### Project Overview
 
@@ -20,6 +20,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 | **Development Period** | 2023-2024 |
 | **Status** | Mature. Actively being developed |
 
+* * * * *
 
 ## CHIKV-GLUE
 
