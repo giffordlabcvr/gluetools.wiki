@@ -1,6 +1,7 @@
 ## Overview
 
 1. **[GLUE Project Home](https://github.com/giffordlabcvr/gluetools/wiki/)**
+2. **[[Installing GLUE]]**
 
 ## GLUE Concepts
 
