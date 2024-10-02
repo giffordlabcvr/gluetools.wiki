@@ -1,5 +1,10 @@
 ## Contents
 
+This page provides a comprehensive list of GLUE projects so far developed for **animal viruses**:
+
+-   Bluetongue virus: [CHIKV-GLUE](#BTV-GLUE)
+-   Rabies virus: [Dengue-GLUE](#RABV-GLUE)
+
 ## BTV-GLUE
 
 - Segmented genome
@@ -7,7 +12,7 @@
 
 ### RABV-GLUE
 
-Applied uses
+- Applied uses
 
 
 * * * * *
