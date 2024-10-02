@@ -21,3 +21,11 @@ This page provides a comprehensive list of GLUE projects developed so far. Proje
 -   Zika virus: [Zika-GLUE](#Zika-GLUE)
 
 * * * * *
+
+## Hepatitis Virus Projects
+
+-   Hepatitis B Virus: [HBV-GLUE](#HBV-GLUE)
+-   Hepatitis C Virus: [HCV-GLUE](#HCV-GLUE)
+-   Hepatitis E Virus: [HEV-GLUE](#HEV-GLUE)
+
+* * * * *
