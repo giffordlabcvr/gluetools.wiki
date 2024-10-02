@@ -58,7 +58,7 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 | **Virus** | Hepatitis C virus (HCV) |
 | --- | --- |
 | **Development Period** | 2016-2020 |
-| **Lead Developers** | Josh Singer |
+| **Developers** | Josh Singer, Robert J. Gifford|
 | **Main Objectives** | Genotyping, Drug Resistance Analysis, Vaccine Development |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
