@@ -17,8 +17,8 @@ Projects are grouped into subsets as follows:
 
 ## Respiratory Virus Projects
 
--   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
--   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
+-   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
+-   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
 
 * * * * *
 
@@ -68,8 +68,8 @@ Projects are grouped into subsets as follows:
 
 ## Pandemic Preparedness Projects
 
--   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
--   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
+-   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
+-   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
 -   Lassa Virus: [Lassa-GLUE](#Lassa-GLUE)
 -   Zika virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
 
