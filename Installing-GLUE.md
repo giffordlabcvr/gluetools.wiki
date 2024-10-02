@@ -246,7 +246,9 @@ export PATH=${PATH}:${GLUE_HOME}/bin
 
 Make sure the bash script is executable:
 
+```
 $ chmod u+x /home/fred/gluetools/bin/gluetools.sh
+```
 
 ### The GLUE engine jar
 
