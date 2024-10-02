@@ -160,6 +160,18 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 
 * * * * *
 
+# Respiratory Virus Projects
+
+## Flu-GLUE
+
+Influenza viruses.
+
+## CoV-GLUE
+
+Pandemic response project.
+
+* * * * *
+
 # Virus Family-Level Projects
 
 ## Parvovirus-GLUE
@@ -184,10 +196,6 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 
 
 
-
-## CoV-GLUE
-
-Pandemic response project.
 
 ## Lassa-GLUE
 
