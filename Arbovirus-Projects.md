@@ -63,7 +63,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 
 ### Extension Projects
 
--   **NCBI-Dengue-GLUE**: Adds all GenBank sequences. 
+-   **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)**: Adds all GenBank sequences. 
 
 * * * * *
 
