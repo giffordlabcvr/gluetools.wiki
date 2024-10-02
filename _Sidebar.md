@@ -12,7 +12,7 @@
 
 ## GLUE Projects
 
-1. **[GLUE Projects Overview](https://github.com/giffordlabcvr/gluetools/wiki/GLUE-Projects)**
+1. **[Overview](https://github.com/giffordlabcvr/gluetools/wiki/GLUE-Projects)**
 2. **[Pandemic Preparedness](https://github.com/giffordlabcvr/gluetools/wiki/Pandemic-Preparedness-Projects)**
 3. **[Arboviruses](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects)**
 4. **[Hepatitis Viruses](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects)**
