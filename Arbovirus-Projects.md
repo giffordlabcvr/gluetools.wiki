@@ -90,6 +90,7 @@ It represents the fourth flavivirus-focused project family developed so far.
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/YFV-GLUE)) |
 | **Status** | Mature. Actively being developed |
+| **User Guide** | None Yet |
 
 * * * * *
 
@@ -116,6 +117,7 @@ It represents the fifth flavivirus-focused project family developed so far.
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/WNV-GLUE)) |
 | **Status** | Mature. Actively being developed |
+| **User Guide** | None Yet |
 
 * * * * *
 
