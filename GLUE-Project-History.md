@@ -160,7 +160,7 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 
 * * * * *
 
-# Respiratory Virus Projects
+# Pandemic Preparedness Projects
 
 ## Flu-GLUE
 
@@ -169,6 +169,10 @@ Influenza viruses.
 ## CoV-GLUE
 
 Pandemic response project.
+
+## Lassa-GLUE
+
+Never used but somewhat developed GLUE project.
 
 * * * * *
 
@@ -197,9 +201,6 @@ Pandemic response project.
 
 
 
-## Lassa-GLUE
-
-Never used but somewhat developed GLUE project.
 
 ## BTV-GLUE
 
