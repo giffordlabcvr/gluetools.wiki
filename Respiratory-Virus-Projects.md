@@ -34,7 +34,7 @@ A web resource was created and hosted at the University of Glasgow Centre for Vi
 | **Main Objectives** | Variation Analysis |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Online: [CVR Website](http://cov-glue.cvr.gla.ac.uk/), Offline: ([GitHub Link](https://github.com/giffordlabcvr/COV-GLUE)) |
+| **Repository/Access** | Online: [Discontinued](#), Offline: ([GitHub Link](https://github.com/giffordlabcvr/COV-GLUE)) |
 | **Status** | Mature. Discontinued & not currently being developed |
 
 
