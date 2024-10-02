@@ -9,7 +9,7 @@ Projects are grouped into subsets as follows:
 -   [Hepatitis Virus Projects](#Hepatitis-Virus-Projects)
 -   [Animal Virus Projects](#Animal-Virus-Projects)
 -   [Virus Family-Level Projects](#Virus-Family-Level-Projects)
--   [Retrovirus Projects](#Retrovirus-Projects)
+-   [Retrovirus and ERV Projects](#Retrovirus-Projects)
 -   [Host Gene Projects](#Host-Gene-Projects)
 -   [Pandemic Preparedness Projects](#Pandemic-Preparedness-Projects)
 
