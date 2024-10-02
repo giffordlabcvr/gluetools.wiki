@@ -104,4 +104,18 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 - Translation engine.
 - Genotyping.
 
+
+### Core Project Overview
+
+| **Virus** | Hepatitis E virus (HEV) |
+| --- | --- |
+| **Development Period** | 2016-2019 |
+| **Lead Developer** | Josh Singer |
+| **Main Objectives** | Genotyping, Drug Resistance Analysis |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Offline: ([GitHub Link](https://github.com/giffordlabcvr/HEV-GLUE)) |
+| **Status** | Mature. Not currently being developed |
+
+
 * * * * *
