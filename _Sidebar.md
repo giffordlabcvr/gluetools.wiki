@@ -10,7 +10,7 @@
 4. **[[Variations]]**
 5. **[[Scripting Layer]]**
 
-## GLUE Projects
+## Gifford Lab GLUE Projects
 
 1. **[Overview](https://github.com/giffordlabcvr/gluetools/wiki/GLUE-Projects)**
 2. **[Pandemic Preparedness](https://github.com/giffordlabcvr/gluetools/wiki/Pandemic-Preparedness-Projects)**
