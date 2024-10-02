@@ -21,7 +21,7 @@ Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily
 ### Features
 
 -   M49 schema extension (for country/region standardization)
--   Genotyping tools (MLCA-based assignment of genotypes and lineages
+-   Genotyping tools (MLCA-based assignment of genotypes and lineages)
 -   Variant calling (AA substitutions)
 -   NCBI extension project incorporates all CHIKV sequences in GenBank
 
@@ -52,7 +52,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 ### Features
 
 -   M49 schema extension (for country/region standardization)
--   Genotyping tools (MLCA-based assignment of genotypes and lineages
+-   Genotyping tools (MLCA-based assignment of genotypes and lineages)
 -   Variant calling (AA substitutions)
 -   NCBI extension project incorporates all DENV sequences in GenBank
 
@@ -87,7 +87,7 @@ YFV-GLUE provides a broad foundation for comparative genomics studies of yellow 
 ### Features
 
 -   M49 schema extension (for country/region standardization)
--   Genotyping tools (MLCA-based assignment of genotypes and lineages
+-   Genotyping tools (MLCA-based assignment of genotypes and lineages)
 -   NCBI extension project incorporates all DENV sequences in GenBank
 
 ### Core Project Overview
@@ -112,7 +112,29 @@ Under construction
 
 ## WNV-GLUE
 
-Under construction
+WNV-GLUE provides a broad foundation for comparative genomics studies of West Nile virus (WNV).
+Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of WNV genomics.
+
+### Features
+
+-   M49 schema extension (for country/region standardization)
+-   Genotyping tools (MLCA-based assignment of genotypes and lineages)
+-   Variant calling (AA substitutions)
+-   NCBI extension project incorporates all WNV sequences in GenBank
+
+### Core Project Overview
+
+| **Virus** | chikungunya virus (CHIKV) |
+| --- | --- |
+| **Development Period** | 2023-2024 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
+| **Status** | Mature. Actively being developed |
+
+
 
 * * * * *
 
