@@ -12,6 +12,14 @@ This page provides a comprehensive list of GLUE projects developed so far. Proje
 
 * * * * *
 
+## Pandemic Preparedness Projects
+
+-   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
+-   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
+-   Lassa Virus: [Lassa-GLUE](#Lassa-GLUE)
+
+* * * * *
+
 ## Arbovirus Projects
 
 -   Chikungunya virus: [CHIKV-GLUE](#CHIKV-GLUE)
