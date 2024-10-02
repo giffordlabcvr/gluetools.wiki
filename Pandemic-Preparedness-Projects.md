@@ -2,7 +2,7 @@
 
 This page provides a comprehensive list of GLUE projects developed for viruses that cause hepatitis in humans:
 
--   Influenza Viruses: [HBV-GLUE](#Flu-GLUE)
+-   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
 -   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
 -   Lassa Virus: [Lassa-GLUE](#Lassa-GLUE)
 
