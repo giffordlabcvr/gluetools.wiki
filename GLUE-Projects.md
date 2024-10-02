@@ -42,20 +42,12 @@ Never used but somewhat developed GLUE project.
 
 ## Lentivirus-GLUE
 
-* * * * *
 
 
 
 
 
-## BTV-GLUE
 
-- Segmented genome
-- Merge with pre-existing resources
-
-### RABV-GLUE
-
-Applied uses
 
 
 
