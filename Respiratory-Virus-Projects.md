@@ -15,6 +15,9 @@ Sequence data are richly annotated with gene features and isolate-associated inf
 
 CoV-GLUE, enabled by GLUE, was developed during the early stages of the SARS-COV2 pandemic. Its aim was supporting rapid deployment of virus analysis resources, assisting researchers in understanding SARS-COV2 sequence variation and its potential functional impacts.
 
+A web resource was created and hosted at the University of Glasgow Centre for Virus Research, but has **now been discontinued**.
+
+
 ### Key Features
 
 -   Database of amino acid replacements and coding region indels from pandemic sequences.
