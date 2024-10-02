@@ -9,6 +9,8 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 
 ## BTV-GLUE
 
+Bluetongue virus (BTV) is a vector-borne virus within the Orbivirus genus of the Reoviridae family. It causes the bluetongue disease in various common domestic ruminant and wild animal species; an outbreak starting in 2006 threatened livestock industries in northern Europe. 
+
 ### Features
 
 -   A database of BTV [sequences](http://btv-glue.cvr.gla.ac.uk/#/project/sequence) linked to [isolates](http://btv-glue.cvr.gla.ac.uk/#/project/isolate), with curated metadata.
