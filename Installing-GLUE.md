@@ -7,13 +7,14 @@ There are two alternative modes for installing command-line GLUE, Docker-based i
 
 [Docker](https://www.docker.com/) is a platform which allows you to run software in the form of lightweight "containers". GLUE can be installed in the form of Docker containers. We would recommend this route in most circumstances as it offers a quick and less error-prone set-up. Also, GLUE will be isolated from other software on the computer and the operation of GLUE should generally be more predictable.
 
-1.  Install Docker
-2.  Familiarise yourself with some Docker concepts
-3.  How Docker-based GLUE works
-4.  Set up a `gluetools-mysql` container
-5.  Set up a `gluetools` container
-6.  Hints and tips for Docker-based GLUE
-7.  Next steps
+- [Install Docker](#install-docker)
+- [Familiarise yourself with some Docker concepts](#familiarise-yourself-with-some-docker-concepts)
+- [How Docker-based GLUE works](#how-docker-based-glue-works)
+- [Set up a gluetools-mysql container](#set-up-a-gluetools-mysql-container)
+- [Set up a gluetools container](#set-up-a-gluetools-container)
+- [Hints and tips for Docker-based GLUE](#hints-and-tips-for-docker-based-glue)
+- [Next steps](#next-steps)
+
 
 #### Install Docker
 
