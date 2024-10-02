@@ -5,21 +5,20 @@ Lentivirus-GLUE is a sequence-oriented resource for comparative genomic analysis
 
 ### Features
 
--   M49 schema extension (for country/region standardization)
+-   Translation engine that models ribosomal frameshifting
 -   Genotyping tools (MLCA-based assignment of genotypes and lineages)
--   Variant calling (AA substitutions)
--   NCBI extension project incorporates all CHIKV sequences in GenBank
+-   Species-specific NCBI extension projects add all lentivirus sequences in GenBank
 
 ### Core Project Overview
 
 | **Property** | Description |
 | --- | --- |
-| **Development Period** | 2023-2024 |
+| **Development Period** | 2018-2024 |
 | **Lead Developers** | Robert J. Gifford |
-| **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
+| **Main Objectives** | Comparative genomics, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/CHIKV-GLUE)) |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Lentivirus-GLUE)) |
 | **Status** | Mature. Actively being developed |
 
 ### Extension Projects
