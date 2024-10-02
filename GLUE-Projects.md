@@ -6,8 +6,8 @@ This page provides a comprehensive list of GLUE projects developed so far. Proje
 -   [Arbovirus Projects](#Arbovirus-Projects)
 -   [Hepatitis Virus Projects](#Hepatitis-Virus-Projects)
 -   [Animal Virus Projects](#Animal-Virus-Projects)
--   [Retrovirus Projects](#Retrovirus-Projects)
 -   [Virus Family-Level Projects](#Virus-Family-Level-Projects)
+-   [Retrovirus Projects](#Retrovirus-Projects)
 -   [Host Gene Projects](#Host-Gene-Projects)
 
 * * * * *
@@ -35,5 +35,18 @@ This page provides a comprehensive list of GLUE projects developed so far. Proje
 -   Hepatitis B Virus: [HBV-GLUE](#HBV-GLUE)
 -   Hepatitis C Virus: [HCV-GLUE](#HCV-GLUE)
 -   Hepatitis E Virus: [HEV-GLUE](#HEV-GLUE)
+
+* * * * *
+
+## Animal Virus Projects
+
+-   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
+-   Rabies virus: [RABV-GLUE](#RABV-GLUE)
+
+* * * * *
+
+## Virus Family-Level Projects
+
+
 
 * * * * *
