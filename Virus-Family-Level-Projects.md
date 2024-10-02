@@ -36,6 +36,8 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 ## CRESS-GLUE
 
+CRESS-GLUE is a specialized resource designed to support the comparative genomic analysis of circular Rep-encoding single-stranded DNA (CRESS DNA) viruses (phylum Cressdnaviricota), developed using the [GLUE software framework](https://github.com/giffordlabcvr/gluetools).
+
 * * * * *
 
 ## Filovirus-GLUE
