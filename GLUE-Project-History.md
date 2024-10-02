@@ -1,6 +1,9 @@
 ### Contents
 
+-   [CHIKV-GLUE](#CHIKV-GLUE)
 -   [Dengue-GLUE](#Dengue-GLUE)
+-   [HCV-GLUE](#HCV-GLUE)
+
 
 * * * * *
 
@@ -19,17 +22,6 @@ Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
 
 Mature. No further development planned at present.
 
-
-
-## YFV-GLUE
-
-Yellow fever virus.
-Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
-
-### Features
-
-* NCBI extension
-* Genotyping
 
 
 
@@ -69,6 +61,44 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 
 
 * * * * *
+
+## HBV-GLUE
+
+Circular genome.
+Separate web layer extension.
+
+### Features
+
+- [HBV-GLUE](https://github.com/giffordlabcvr/HBV-GLUE)
+- [Web Instance](http://hbv-glue.cvr.gla.ac.uk/).
+
+## HCV-GLUE
+
+HCV-GLUE was developed between 2015 and 2020 in response to an internal need for computational resources to support CVR HCV research. The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has since slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
+
+### Features
+
+- [HCV-GLUE](https://github.com/giffordlabcvr/HCV-GLUE)
+- [Web Instance](http://hcv-glue.cvr.gla.ac.uk/).
+- Extra project layers - internal collaborations. Collaboration with PHE.
+- Genotyping.
+- Variant Calling (Resistance)
+- Variant Scanning (NaBs project)
+
+
+## HEV-GLUE
+
+HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research (CVR)** from 2015-2016. HEV was the first test of GLUE.
+
+The project led to the implementation of a web-based **HEV-GLUE resource**, which was hosted by the CVR, but has now been discontinued. 
+
+### Features
+
+- First GLUE project implemented.
+- Test basic principles on a reasonably small data set.
+- Translation engine.
+- Genotyping.
+
 
 
 
@@ -116,40 +146,19 @@ Pandemic response project.
 ### RABV-GLUE
 Applied uses
 
-## HBV-GLUE
 
-Circular genome.
-Separate web layer extension.
 
-### Features
 
-- [HBV-GLUE](https://github.com/giffordlabcvr/HBV-GLUE)
-- [Web Instance](http://hbv-glue.cvr.gla.ac.uk/).
 
-## HCV-GLUE
 
-HCV-GLUE was developed between 2015 and 2020 in response to an internal need for computational resources to support CVR HCV research. The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has since slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
+
+
+## YFV-GLUE
+
+Yellow fever virus.
+Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
 
 ### Features
 
-- [HCV-GLUE](https://github.com/giffordlabcvr/HCV-GLUE)
-- [Web Instance](http://hcv-glue.cvr.gla.ac.uk/).
-- Extra project layers - internal collaborations. Collaboration with PHE.
-- Genotyping.
-- Variant Calling (Resistance)
-- Variant Scanning (NaBs project)
-
-
-## HEV-GLUE
-
-HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research (CVR)** from 2015-2016. HEV was the first test of GLUE.
-
-The project led to the implementation of a web-based **HEV-GLUE resource**, which was hosted by the CVR, but has now been discontinued. 
-
-### Features
-
-- First GLUE project implemented.
-- Test basic principles on a reasonably small data set.
-- Translation engine.
-- Genotyping.
-
+* NCBI extension
+* Genotyping
