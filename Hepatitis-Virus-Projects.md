@@ -73,7 +73,9 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 
 ## HEV-GLUE
 
-HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research (CVR)** from 2015-2016. HEV was the first test of GLUE.
+Hepatitis E virus (HEV) was the first virus for which the GLUE software framework was used to create a dedicated resource.
+
+HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research (CVR)** from 2015-2016. 
 
 The project led to the implementation of a web-based **HEV-GLUE resource**, which was hosted by the CVR, but has now been discontinued. 
 
