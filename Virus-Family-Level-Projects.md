@@ -1,6 +1,6 @@
 ## Contents
 
-This page provides a comprehensive list of GLUE projects so far developed for **animal viruses**:
+This page provides a comprehensive list of GLUE projects so far developed in the Gifford lab to focus on **virus families**:
 
 -   Parvoviruses: [Parvovirus-GLUE](#Parvovirus-GLUE)
 -   Flaviviruses: [Flavivirus-GLUE](#Flavivirus-GLUE)
