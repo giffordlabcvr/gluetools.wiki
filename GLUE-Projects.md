@@ -42,8 +42,8 @@ Projects are grouped into subsets as follows:
 
 ## Animal Virus Projects
 
--   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
--   Rabies virus: [RABV-GLUE](#RABV-GLUE)
+-   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
+-   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#RABV-GLUE)
 
 * * * * *
 
