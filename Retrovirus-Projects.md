@@ -22,7 +22,7 @@ Lentivirus-GLUE is a sequence-oriented resource for comparative genomic analysis
 
 ### Features
 
--   Translation engine that models ribosomal frameshifting
+-   Translation engine that models ribosomal frameshifting for all retrovirus species
 -   Genotyping tools (MLCA-based assignment of genotypes and lineages)
 -   Species-specific NCBI extension projects add all lentivirus sequences in GenBank
 
