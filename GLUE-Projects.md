@@ -50,11 +50,11 @@ Projects are grouped into subsets as follows:
 
 ## Virus Family-Level Projects
 
--   Parvoviruses: [Parvovirus-GLUE](#Parvovirus-GLUE)
--   Flaviviruses: [Flavivirus-GLUE](#Flavivirus-GLUE)
--   Filoviruses: [Filovirus-GLUE](#Filovirus-GLUE)
--   Hepadnaviruses: [Hepadnavirus-GLUE](#Hepadnavirus-GLUE)
--   CRESS DNA viruses: [CRESS-GLUE](#CRESS-GLUE)
+-   Parvoviruses: [Parvovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Parvovirus-GLUE)
+-   Flaviviruses: [Flavivirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Flavivirus-GLUE)
+-   Filoviruses: [Filovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Filovirus-GLUE)
+-   Hepadnaviruses: [Hepadnavirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Hepadnavirus-GLUE)
+-   CRESS DNA viruses: [CRESS-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#CRESS-GLUE)
 
 * * * * *
 
