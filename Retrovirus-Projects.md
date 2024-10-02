@@ -3,7 +3,7 @@
 
 ## Lentivirus-GLUE
 
-## Extension Layers
+### Extension Layers
 
 **Lentivirus-GLUE** can be extended with additional layers, openly available via GitHub, including:
 
