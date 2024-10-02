@@ -19,16 +19,17 @@ Projects are grouped into subsets as follows:
 -   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
 -   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
 -   Lassa Virus: [Lassa-GLUE](#Lassa-GLUE)
+-   Zika virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
 
 * * * * *
 
 ## Arbovirus Projects
 
--   Chikungunya virus: [CHIKV-GLUE](#CHIKV-GLUE)
--   Dengue virus: [Dengue-GLUE](#Dengue-GLUE)
--   Yellow fever virus: [YFV-GLUE](#YFV-GLUE)
--   West Nile virus: [WNV-GLUE](#WNV-GLUE)
--   Zika virus: [Zika-GLUE](#Zika-GLUE)
+-   Chikungunya virus: [CHIKV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#CHIKV-GLUE)
+-   Dengue virus: [Dengue-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Dengue-GLUE)
+-   Yellow fever virus: [YFV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#YFV-GLUE)
+-   West Nile virus: [WNV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#WNV-GLUE)
+-   Zika virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
 
 * * * * *
 
