@@ -1,6 +1,6 @@
 ## Overview
 
-1. **[[GLUE Project Home]]**
+1. **[GLUE Project Home](https://github.com/giffordlabcvr/gluetools/wiki/)**
 
 ## GLUE Concepts
 
