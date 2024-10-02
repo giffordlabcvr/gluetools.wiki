@@ -142,13 +142,28 @@ Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily
 
 ## HBV-GLUE
 
-Circular genome.
-Separate web layer extension.
+HBV-GLUE is a bioinformatics resource for HBV genome sequence data. A web version has been developed and an instance of this is hosted by the CVR. The web version can be used for basic analysis. An [offline version](http://hbv-glue.cvr.gla.ac.uk/#aboutGlueProject) of the resource can be installed by bioinformaticians and used for more advanced work.
+
+HBV-GLUE was developed from 2016-2019 and was the third GLUE project to be developed at the CVR. It addresses a key challenge to the development of HBV genomics resources: the circular genome. The circular nature of HBV's genome complicates genomic analysis due to varying definitions of the "start" position, leading to inconsistencies in nucleotide numbering across different studies. This lack of standardization makes sequence alignment, mutation mapping, and gene annotation more difficult, especially given the genome's overlapping genes and compact structure. Tools designed for circular genomes and standardized reference sequences help address these issues by providing a common framework for consistent nucleotide numbering and accurate comparisons across datasets. GLUE provides commands for rotating sequences that can address the complications arising from different "start" positions.
 
 ### Features
 
 - [HBV-GLUE](https://github.com/giffordlabcvr/HBV-GLUE)
 - [Web Instance](http://hbv-glue.cvr.gla.ac.uk/).
+
+### Core Project Overview
+
+| **Virus** | Hepatitis B virus (HBV) |
+| --- | --- |
+| **Development Period** | 2016-2019 |
+| **Lead Developers** | Josh Singer |
+| **Main Objectives** | Genotyping, Drug Resistance Analysis, Vaccine Development |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/WNV-GLUE)) |
+| **Status** | Mature. Not currently being developed |
+
+
 
 * * * * *
 
