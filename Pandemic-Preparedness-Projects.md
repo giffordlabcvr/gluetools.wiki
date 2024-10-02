@@ -16,7 +16,7 @@ Influenza viruses.
 
 ## CoV-GLUE
 
-Pandemic response project.
+CoV-GLUE, enabled by GLUE, was developed during the early stages of the SARS-COV2 pandemic. Its aim was supporting rapid deployment of virus analysis resources, assisting researchers in understanding SARS-COV2 sequence variation and its potential functional impacts.
 
 ### Key Features
 
