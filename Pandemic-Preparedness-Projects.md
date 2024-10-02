@@ -27,7 +27,7 @@ CoV-GLUE, enabled by GLUE, was developed during the early stages of the SARS-COV
 
 ### Core Project Overview
 
-| **Virus** | Hepatitis B virus (HBV) |
+| **Virus** | SARS coronavirus (SARS-COV2) |
 | --- | --- |
 | **Development Period** | 2019-2022 |
 | **Lead Developer** | Josh Singer |
