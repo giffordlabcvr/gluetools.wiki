@@ -9,6 +9,20 @@ Flu-GLUE is a sequence-oriented resource for comparative genomic analysis of inf
 
 Sequence data are richly annotated with gene features and isolate-associated information. Flu-GLUE also contains reference sequences for all influenzavirus species and subtypes, multiple sequence alignments, and clade defintions for all influenza virus segments.
 
+### Core Project Overview
+
+| **Property** | Value/Description |
+| --- | --- |
+| **Scope** | Influenzaviruses (Genus *Influenzavirus*) |
+| **Development Period** | 2020-Present |
+| **Lead Developer** | Robert J. Gifford |
+| **Main Objectives** | Comparative Genomics, Epidemiological Monitoring, Variation Analysis |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Offline: ([GitHub Link](https://github.com/giffordlabcvr/Flu-GLUE)) |
+| **Status** | Mature. Currently being developed |
+
+
 * * * * *
 
 ## CoV-GLUE
