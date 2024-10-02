@@ -27,7 +27,7 @@ Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily
 
 ### Core Project Overview
 
-| **Virus** | chikungunya virus (CHIKV) |
+| **Property** | Description |
 | --- | --- |
 | **Development Period** | 2023-2024 |
 | **Lead Developers** | Robert J. Gifford |
