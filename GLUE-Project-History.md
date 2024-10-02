@@ -1,22 +1,44 @@
-# CERI Projects
+# GLUE Projects Developed at CERI
 
 ## Dengue-GLUE
 
+Dengue virus (serotypes 1-4).
 Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
 
 ### Features
 
-* Arbovirus set
+* NCBI extension
 * Genotyping
 * Variant calling
 
+### Status
+
+Mature. Actively being developed
+
 ## CHIKV-GLUE
 
-Genotyping
+Chikungunya virus (serotypes 1-4).
+Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
+
+### Features
+
+* NCBI extension
+* Genotyping
+* Variant calling
+
+### Status
+
+Mature. No further development planned at present.
 
 ## YFV-GLUE
 
-Genotyping
+Yellow fever virus.
+Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
+
+### Features
+
+* NCBI extension
+* Genotyping
 
 ## Zika-GLUE
 
