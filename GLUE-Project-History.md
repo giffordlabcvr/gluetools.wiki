@@ -100,6 +100,13 @@ YFV-GLUE provides a broad foundation for comparative genomics studies of yellow 
 -   **NCBI-Dengue-GLUE**: Adds all GenBank sequences. 
 
 
+## Zika-GLUE
+
+Under construction
+
+## WNV-GLUE
+
+Under construction
 
 
 
@@ -149,15 +156,8 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 
 
 
-## Zika-GLUE
 
-Under construction
-
-## WNV-GLUE
-
-Under construction
-
-# Gifford Lab Projects
+# Host Gene Projects
 
 ## IFNL-GLUE
 
