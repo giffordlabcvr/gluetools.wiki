@@ -1,6 +1,6 @@
 ## Contents
 
-This page lits **animal virus**-focused GLUE projects developed in the [Gifford lab](https://github.com/giffordlabcvr):
+This page lists **animal virus**-focused GLUE projects developed in the [Gifford lab](https://github.com/giffordlabcvr). These include:
 
 -   Rabies virus: [RABV-GLUE](#RABV-GLUE)
 -   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
