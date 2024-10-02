@@ -25,6 +25,19 @@ Pandemic response project.
 -   Tracks variation in viral proteins based on SARS-CoV-2 genome data from GISAID.
 -   Provides functionality for tracking viral mutations that may impact drug resistance or vaccine escape.
 
+### Core Project Overview
+
+| **Virus** | Hepatitis B virus (HBV) |
+| --- | --- |
+| **Development Period** | 2019-2022 |
+| **Lead Developer** | Josh Singer |
+| **Main Objectives** | Variation Analysis |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Online: [CVR Website](http://cov-glue.cvr.gla.ac.uk/), Offline: ([GitHub Link](https://github.com/giffordlabcvr/COV-GLUE)) |
+| **Status** | Mature. Discontinued & not currently being developed |
+
+
 * * * * *
 
 ## Lassa-GLUE
