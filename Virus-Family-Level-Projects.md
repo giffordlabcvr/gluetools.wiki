@@ -38,6 +38,18 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 **Flavivirus-GLUE is a specialized resource designed to support the comparative analysis of [flavivirid](https://ictv.global/report/chapter/flaviviridae/flaviviridae) genomes**.
 
+### Core Project Overview
+
+| **Virus** | Flavivirids (family *Flaviviridae*) |
+| --- | --- |
+| **Development Period** | 2018-2022 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, RAXML |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE)) |
+| **Status** | Mature. Not currently being developed |
+| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki) |
 
 * * * * *
 
