@@ -12,7 +12,7 @@ This page provides a comprehensive list of GLUE projects developed so far. Proje
 
 * * * * *
 
-This page provides a comprehensive list of GLUE projects so far developed for **arboviruses**:
+## Arbovirus Projects
 
 -   Chikungunya virus: [CHIKV-GLUE](#CHIKV-GLUE)
 -   Dengue virus: [Dengue-GLUE](#Dengue-GLUE)
