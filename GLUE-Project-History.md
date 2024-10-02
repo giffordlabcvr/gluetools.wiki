@@ -10,7 +10,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 -   Amino acid variant calling
 -   NCBI extension project incorporates all GenBank
 
-### Dengue-GLUE Core Project Overview
+### Core Project Overview
 
 | **Virus** | Dengue virus (serotypes 1-4) |
 | --- | --- |
@@ -21,6 +21,13 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Repository/Access** | [GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE) |
 | **Status** | Mature. Actively being developed |
+
+### Extension Projects
+
+-   **NCBI-Dengue-GLUE**: Adds all GenBank sequences. 
+
+
+
 
 * * * * *
 
