@@ -1,3 +1,42 @@
+### Contents
+
+-   [Dengue-GLUE](#Dengue-GLUE)
+
+* * * * *
+
+## CHIKV-GLUE
+
+Chikungunya virus (serotypes 1-4).
+Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
+
+### Features
+
+* NCBI extension
+* Genotyping
+* Variant calling
+
+### Status
+
+Mature. No further development planned at present.
+
+
+
+## YFV-GLUE
+
+Yellow fever virus.
+Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
+
+### Features
+
+* NCBI extension
+* Genotyping
+
+
+
+
+
+
+
 Dengue-GLUE
 -----------
 
@@ -31,30 +70,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 
 * * * * *
 
-## CHIKV-GLUE
 
-Chikungunya virus (serotypes 1-4).
-Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
-
-### Features
-
-* NCBI extension
-* Genotyping
-* Variant calling
-
-### Status
-
-Mature. No further development planned at present.
-
-## YFV-GLUE
-
-Yellow fever virus.
-Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
-
-### Features
-
-* NCBI extension
-* Genotyping
 
 ## Zika-GLUE
 
