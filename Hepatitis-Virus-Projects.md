@@ -51,21 +51,23 @@ The circular nature of HBV's genome complicates genomic analysis due to varying 
 
 HCV-GLUE was developed between 2015 and 2020 in response to an internal need for computational resources to support CVR HCV research. The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has now slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
 
+
 ### Features
 
--   A database of HCV sequences and metadata from NCBI, updated daily and arranged into [clades](http://hcv-glue.cvr.gla.ac.uk/#/project/alignment) (genotypes, subtypes).
--   Pre-built multiple-sequence alignments of NCBI sequences, which may be downloaded in user-defined sections.
--   A database of [DAA-resistant polymorphisms](http://hcv-glue.cvr.gla.ac.uk/#/project/rap), developed in collaboration with the [Virus Reference Department at Public Health England](https://www.gov.uk/government/collections/virus-reference-department-vrd) (now the [UK Health Security Agency](https://www.gov.uk/government/organisations/uk-health-security-agency)).
--   An [analysis tool](http://hcv-glue.cvr.gla.ac.uk/#hcvFastaAnalysis) providing genotyping, drug resistance analysis and visualisation of submitted FASTA sequences ([example generated report](http://hcv-glue.cvr.gla.ac.uk/exampleReports/resistanceGeno1.html?hcvGlueVersion=0.1.69)).
--   A rich set of bioinformatic functions for exploring the dataset.
--   Tools for the analysis of NGS sequences (SAM/BAM files) including drug resistance analysis ([example generated report](http://hcv-glue.cvr.gla.ac.uk/exampleReports/ngsData.html?hcvGlueVersion=0.1.69)).
--   **GLUE Framework Integration**: Built on the GLUE software framework, HCV-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of HCV.
--   **Phylogenetic Structure**: The data in HCV-GLUE is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships easily.
--   **Automated Updates**: HCV-GLUE provides an automatically-updated collection of HCV sequence data, ensuring users have access to the latest information for their analyses.
--   **Rich Annotations**: Annotated reference sequences enable detailed and rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
--   **Automated Genotyping**: HCV-GLUE can perform automated genotyping of HCV sequences (including subgenomic sequences) using GLUE's maximum likelihood clade assignment (MLCA) algorithm, as described [here](https://doi.org/10.1186/s12859-018-2459-9).
--   **Web user interface**: The web user interface that supports online browsing of the HCV-GLUE sequence database, and provides web access to an in-built sequence analysis tool (provides genotyping, analysis and visualisation of submitted FASTA sequences).
--   **Exploratory and operational**: The GLUE framework allows sequence-based resources to be used for exploratory work in a research setting, as well as operational work in a public or animal health setting. For example, HCV-GLUE can be used to [faciliate HCV research](https://doi.org/10.3389/fimmu.2018.01470), or to generate standardised sequence analysis reports (e.g. [drug resistance analysis](http://hcv-glue.cvr.gla.ac.uk/exampleReports/ngsData.html)). 
+-   **HCV Sequence Database**:
+
+    -   Daily updated database of HCV sequences and metadata from NCBI, organized by clades (genotypes, subtypes).
+    -   Annotated reference sequences for detailed comparative genomic analysis of conservation, adaptation, structural context, and genotype-to-phenotype associations.
+-   **Drug Resistance Database**: Curated database of direct-acting antiviral (DAA)-resistant polymorphisms, developed with the Virus Reference Department (now the UK Health Security Agency).
+-   **Sequence Analysis Tools**:
+    -   **Automated Genotyping**: Performs automated genotyping of HCV sequences, including subgenomic regions, using GLUE's maximum likelihood clade assignment (MLCA) algorithm.
+    -   **Resistance Analysis**: Tools for genotyping and drug resistance analysis for submitted FASTA sequences.
+    -   **NGS Sequence Analysis**: Supports the analysis of next-generation sequencing (NGS) data (SAM/BAM files), including drug resistance analysis.
+-   **Automated Data Updates**: Continuously updated HCV sequence data, ensuring access to the latest information for genomic analysis.
+-   **Pre-built Alignments**: Multiple-sequence alignments of NCBI sequences available for use/export/download in user-defined sections.
+-   **Exploratory Bioinformatics Tools**: Rich set of bioinformatics functions for data exploration, including phylogenetic analysis to examine evolutionary relationships.
+-   **Web User Interface**: A web interface for browsing the HCV sequence database, running sequence analysis (e.g., genotyping, drug resistance), and visualizing results online.
+-   **Operational Applications**: Useful in both research and operational settings for generating standardized sequence analysis reports (e.g., drug resistance analysis) and supporting HCV research.
 
 ### Core Project Overview
 
