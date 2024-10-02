@@ -8,25 +8,30 @@
 
 ## CHIKV-GLUE
 
-Chikungunya virus (serotypes 1-4).
-Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
+Dengue-GLUE provides a broad foundation for comparative genomics studies of chikungunya virus (CHIKV).
+xtension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of CHIKV genomics.
 
 ### Features
 
-* NCBI extension
-* Genotyping
-* Variant calling
+-   M49 schema extension (for country/region standardization)
+-   Genotyping tools (MLCA-based assignment of genotypes and lineages
+-   Variant calling (AA substitutions)
+-   NCBI extension project incorporates all CHIKV sequences in GenBank
 
-### Status
+### Core Project Overview
 
-Mature. No further development planned at present.
+| **Virus** | chikungunya virus (CHIKV) |
+| --- | --- |
+| **Development Period** | 2023-2024 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
+| **Data Sources** | NCBI, GISAID |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
+| **Status** | Mature. Actively being developed |
 
 
-
-
-
-
-
+* * * * *
 
 Dengue-GLUE
 -----------
@@ -38,7 +43,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 -   M49 schema extension (for country/region standardization)
 -   Genotyping tools (MLCA-based assignment of genotypes and lineages
 -   Variant calling (AA substitutions)
--   NCBI extension project incorporates all GenBank
+-   NCBI extension project incorporates all DENV sequences in GenBank
 
 ### Core Project Overview
 
