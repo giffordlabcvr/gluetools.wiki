@@ -16,6 +16,20 @@ Parvoviruses are a diverse group of small, non-enveloped DNA viruses that infect
 
 Beyond their role as pathogens, parvoviruses are also **next-generation therapeutic tools**. One group - the **adeno-associated viruses (AAVs)** - have been successfully developed as **[gene therapy vectors](https://doi.org/10.1038/s41573-019-0012-9)** and are at the forefront of advancements in human gene therapy.
 
+### Core Project Overview
+
+| **Virus** | Parvoviruses (family *Parvoviridae*) |
+| --- | --- |
+| **Development Period** | 2018-2024 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, RAXML |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Parvovirus-GLUE)) |
+| **Status** | Mature. Actively being developed |
+| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki) |
+
+
 * * * * *
 
 ## Flavivirus-GLUE
