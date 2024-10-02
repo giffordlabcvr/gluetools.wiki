@@ -10,7 +10,6 @@ Projects are grouped into subsets as follows:
 -   [Animal Virus Projects](#Animal-Virus-Projects)
 -   [Virus Family-Level Projects](#Virus-Family-Level-Projects)
 -   [Retrovirus and ERV Projects](#Retrovirus-Projects)
--   [Host Gene Projects](#Host-Gene-Projects)
 -   [Pandemic Preparedness Projects](#Pandemic-Preparedness-Projects)
 
 * * * * *
