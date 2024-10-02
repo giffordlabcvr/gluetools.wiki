@@ -2,11 +2,10 @@
 
 This page provides a comprehensive list of GLUE projects so far developed for **retroviruses**:
 
--   Parvoviruses: [Parvovirus-GLUE](#Parvovirus-GLUE)
--   Flaviviruses: [Flavivirus-GLUE](#Flavivirus-GLUE)
--   Filoviruses: [Filovirus-GLUE](#Filovirus-GLUE)
--   Hepadnaviruses: [Hepadnavirus-GLUE](#Hepadnavirus-GLUE)
--   CRESS DNA viruses: [CRESS-GLUE](#CRESS-GLUE)
+-   Endogenous Retroviruses: ERVdb: [ERVdb](#ERVdb)
+-   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
+-   Deltaretroviruses: [Deltaretrovirus-GLUE](#Deltaretrovirus-GLUE)
+-   Feline Leukemia Virus: [FeLV-GLUE](#FeLV-GLUE)
 
 ## Lentivirus-GLUE
 
