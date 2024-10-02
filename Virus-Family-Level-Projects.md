@@ -8,18 +8,31 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 -   Hepadnaviruses: [Hepadnavirus-GLUE](#Hepadnavirus-GLUE)
 -   CRESS DNA viruses: [CRESS-GLUE](#CRESS-GLUE)
 
+* * * * *
+
 ## Parvovirus-GLUE
 
 Parvoviruses are a diverse group of small, non-enveloped DNA viruses that infect a wide variety of animal species, including many that are of significant medical and veterinary importance. The parvovirus family encompasses **numerous pathogens** affecting humans and domesticated animals, causing diseases such as [canine parvoviral enteritis](https://www.vet.cornell.edu/departments-centers-and-institutes/baker-institute/our-research/canine-parvovirus) and [parvovirus B19](https://www.cdc.gov/parvovirusb19/).
 
 Beyond their role as pathogens, parvoviruses are also **next-generation therapeutic tools**. One group - the **adeno-associated viruses (AAVs)** - have been successfully developed as **[gene therapy vectors](https://doi.org/10.1038/s41573-019-0012-9)** and are at the forefront of advancements in human gene therapy.
 
+* * * * *
+
 ## Flavivirus-GLUE
 
-## Filovirus-GLUE
+* * * * *
+
 
 ## Hepadnavirus-GLUE
 
 **[Hepadnaviruses](https://viralzone.expasy.org/9)** (family *Hepadnaviridae*) are a family of small, enveloped DNA viruses. They are unique among DNA viruses due to their replication process, which involves reverse transcription, a step more commonly associated with retroviruses. The most well-known member of this family is the hepatitis B virus (HBV), which causes hepatitis B in humans. HBV is estimated to infect ~300 million people worldwide, causing substantial morbidity and mortality. Recent studies have revealed that hepadnaviruses infect a diverse range of vertebrate species, ranging from fish to mammals. They are associated with disease in many of these species. 
 
+* * * * *
+
 ## CRESS-GLUE
+
+* * * * *
+
+## Filovirus-GLUE
+
+* * * * *
