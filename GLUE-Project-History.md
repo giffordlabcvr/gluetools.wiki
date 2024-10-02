@@ -10,11 +10,16 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 -   Amino acid variant calling
 -   NCBI extension project incorporates all GenBank
 
-### Project Overview
+### Dengue-GLUE Core Project Overview
 
 | **Virus** | Dengue virus (serotypes 1-4) |
 | --- | --- |
 | **Development Period** | 2023-2024 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
+| **Data Sources** | NCBI, GISAID |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | [GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE) |
 | **Status** | Mature. Actively being developed |
 
 * * * * *
