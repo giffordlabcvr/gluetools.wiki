@@ -11,6 +11,7 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 
 ## ERVdb
 
+ERVdb is a GLUE resource for endogenous retroviruses.
 
 
 * * * * *
