@@ -9,7 +9,7 @@ Projects are grouped into subsets as follows:
 -   [Hepatitis Virus Projects](#Hepatitis-Virus-Projects)
 -   [Animal Virus Projects](#Animal-Virus-Projects)
 -   [Virus Family-Level Projects](#Virus-Family-Level-Projects)
--   [Retrovirus and ERV Projects](#Retrovirus-Projects)
+-   [Retrovirus and ERV Projects](#Retrovirus-And-ERV-Projects)
 -   [Pandemic Preparedness Projects](#Pandemic-Preparedness-Projects)
 
 * * * * *
@@ -56,7 +56,7 @@ Projects are grouped into subsets as follows:
 
 * * * * *
 
-## Retrovirus Projects
+## Retrovirus and ERV Projects
 
 -   Endogenous Retroviruses: ERVdb: [ERVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#ERVdb)
 -   Lentiviruses: [Lentivirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Lentivirus-GLUE)
