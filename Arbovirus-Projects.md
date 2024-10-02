@@ -8,6 +8,7 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 -   West Nile virus: [WNV-GLUE](#WNV-GLUE)
 -   Zika virus: [Zika-GLUE](#Zika-GLUE)
 
+* * * * *
 
 ## CHIKV-GLUE
 
