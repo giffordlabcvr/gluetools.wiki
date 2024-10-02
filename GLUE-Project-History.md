@@ -21,10 +21,6 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 | **Status** | Mature. Actively being developed |
 
 
-### Status
-
-Mature. Actively being developed
-
 ## CHIKV-GLUE
 
 Chikungunya virus (serotypes 1-4).
