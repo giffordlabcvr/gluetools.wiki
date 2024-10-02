@@ -66,3 +66,19 @@ Projects are grouped into subsets as follows:
 -   Feline Leukemia Virus: [FeLV-GLUE](#FeLV-GLUE)
 
 * * * * *
+
+## Pandemic Preparedness Projects
+
+-   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
+-   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
+-   Lassa Virus: [Lassa-GLUE](#Lassa-GLUE)
+-   Zika virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
+
+* * * * *
+
+## Host Gene Projects
+
+
+* * * * *
+
+
