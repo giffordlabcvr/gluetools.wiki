@@ -1,8 +1,5 @@
 # Retrovirus Projects
 
-## ERVdb
-
-* * * * *
 
 ## Lentivirus-GLUE
 
@@ -15,5 +12,11 @@
   - **[Lentivirus-GLUE-EIAV](https://github.com/giffordlabcvr/Lentivirus-GLUE-EIAV)**: equine infectious anemia virus (EIAV), all NCBI sequence data.
   - **[Lentivirus-GLUE-FIV](https://github.com/giffordlabcvr/Lentivirus-GLUE-FIV)**: feline immunodeficiency viruses (FIVs), all NCBI sequence data.
   - **[Lentivirus-GLUE-ERV](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV)**: adds lentivirus sequences that occur as endogenous retroviruses (ERVs).
+
+* * * * *
+
+## ERVdb
+
+
 
 * * * * *
