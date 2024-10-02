@@ -74,11 +74,6 @@ YFV-GLUE provides a broad foundation for comparative genomics studies of yellow 
 
 ### Features
 
-* NCBI extension
-* Genotyping
-
-### Features
-
 -   M49 schema extension (for country/region standardization)
 -   Genotyping tools (MLCA-based assignment of genotypes and lineages)
 -   NCBI extension project incorporates all DENV sequences in GenBank
