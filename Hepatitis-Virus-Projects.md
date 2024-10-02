@@ -1,6 +1,6 @@
 ## Contents
 
-This page provides a comprehensive list of GLUE projects developed for 'hepatitis viruses':
+This page provides a comprehensive list of GLUE projects developed for viruses that cause hepatitis in humans:
 
 -   [HBV-GLUE](#HBV-GLUE)
 -   [HCV-GLUE](#HCV-GLUE)
