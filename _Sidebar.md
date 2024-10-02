@@ -10,7 +10,7 @@
 
 ## GLUE Projects
 
-1. **[[GLUE Projects]]**
+1. **[[GLUE Projects Overview]]**
 2. **[[Arbovirus Projects]]**
 3. **[[Hepatitis Virus Projects]]**
 4. **[[Pandemic Preparedness Projects]]**
