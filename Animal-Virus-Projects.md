@@ -11,8 +11,10 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 
 ### Features
 
-- Segmented genome
-- Merge with pre-existing resources
+-   A database of BTV [sequences](http://btv-glue.cvr.gla.ac.uk/#/project/sequence) linked to [isolates](http://btv-glue.cvr.gla.ac.uk/#/project/isolate), with curated metadata.
+-   An [analysis tool](http://btv-glue.cvr.gla.ac.uk/#/btvFastaAnalysis) providing genotyping, and visualisation of submitted segment 2 sequences.
+-   Pre-built multiple sequence alignments for all 10 segments, which may be downloaded in user-defined sections.\
+    Use the [clade tree](http://btv-glue.cvr.gla.ac.uk/#/project/alignment) to select a clade such as [Segment 2, Genotype 4B](http://btv-glue.cvr.gla.ac.uk/#/project/alignment/AL_S2_GGrA_Gt4B). Then under the Download button select "Alignment".
 
 ### Core Project Overview
 
