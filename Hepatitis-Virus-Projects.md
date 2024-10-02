@@ -6,6 +6,8 @@ This page provides a comprehensive list of GLUE projects developed for viruses t
 -   Hepatitis C Virus: [HCV-GLUE](#HCV-GLUE)
 -   Hepatitis E Virus: [HEV-GLUE](#HEV-GLUE)
 
+* * * * *
+
 ## HBV-GLUE
 
 HBV-GLUE is a bioinformatics resource for HBV genome sequence data. A web version has been developed and an instance of this is hosted by the CVR. The web version can be used for basic analysis. An [offline version](http://hbv-glue.cvr.gla.ac.uk/#aboutGlueProject) of the resource can be installed by bioinformaticians and used for more advanced work.
