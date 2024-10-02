@@ -5,31 +5,6 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 -   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
 -   Rabies virus: [RABV-GLUE](#RABV-GLUE)
 
-* * * * *
-
-## BTV-GLUE
-
-Bluetongue virus (BTV) is a vector-borne virus within the Orbivirus genus of the Reoviridae family. It causes the bluetongue disease in various common domestic ruminant and wild animal species.
-
-### Features
-
--   A database of BTV [sequences](http://btv-glue.cvr.gla.ac.uk/#/project/sequence) linked to [isolates](http://btv-glue.cvr.gla.ac.uk/#/project/isolate), with curated metadata.
--   An [analysis tool](http://btv-glue.cvr.gla.ac.uk/#/btvFastaAnalysis) providing genotyping, and visualisation of submitted segment 2 sequences.
--   Pre-built multiple sequence alignments for all 10 segments, which may be downloaded in user-defined sections.\
-    Use the [clade tree](http://btv-glue.cvr.gla.ac.uk/#/project/alignment) to select a clade such as [Segment 2, Genotype 4B](http://btv-glue.cvr.gla.ac.uk/#/project/alignment/AL_S2_GGrA_Gt4B). Then under the Download button select "Alignment".
-
-### Core Project Overview
-
-| **Virus** | Bluetongue virus (BTV) |
-| --- | --- |
-| **Development Period** | 2016-2020 |
-| **Lead Developer** | Josh Singer |
-| **Main Objectives** | Genotyping, Drug Resistance Analysis |
-| **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Online: [CVR Website](http://btv-glue.cvr.gla.ac.uk/), Offline: ([GitHub Link](https://github.com/giffordlabcvr/BTV-GLUE)) |
-| **Status** | Mature. Not currently being developed |
-
 
 * * * * *
 
@@ -63,6 +38,32 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 ### Extension Projects
 
 -   **[NCBI-RABV-GLUE](https://github.com/giffordlabcvr/NCBI-RABV-GLUE)**: Adds all GenBank sequences. 
+
+* * * * *
+
+## BTV-GLUE
+
+Bluetongue virus (BTV) is a vector-borne virus within the Orbivirus genus of the Reoviridae family. It causes the bluetongue disease in various common domestic ruminant and wild animal species.
+
+### Features
+
+-   A database of BTV [sequences](http://btv-glue.cvr.gla.ac.uk/#/project/sequence) linked to [isolates](http://btv-glue.cvr.gla.ac.uk/#/project/isolate), with curated metadata.
+-   An [analysis tool](http://btv-glue.cvr.gla.ac.uk/#/btvFastaAnalysis) providing genotyping, and visualisation of submitted segment 2 sequences.
+-   Pre-built multiple sequence alignments for all 10 segments, which may be downloaded in user-defined sections.\
+    Use the [clade tree](http://btv-glue.cvr.gla.ac.uk/#/project/alignment) to select a clade such as [Segment 2, Genotype 4B](http://btv-glue.cvr.gla.ac.uk/#/project/alignment/AL_S2_GGrA_Gt4B). Then under the Download button select "Alignment".
+
+### Core Project Overview
+
+| **Virus** | Bluetongue virus (BTV) |
+| --- | --- |
+| **Development Period** | 2016-2020 |
+| **Lead Developer** | Josh Singer |
+| **Main Objectives** | Genotyping, Drug Resistance Analysis |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Online: [CVR Website](http://btv-glue.cvr.gla.ac.uk/), Offline: ([GitHub Link](https://github.com/giffordlabcvr/BTV-GLUE)) |
+| **Status** | Mature. Not currently being developed |
+
 
 * * * * *
 
