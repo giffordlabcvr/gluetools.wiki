@@ -20,8 +20,10 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 
 ### Features
 
-- Segmented genome
-- Merge with pre-existing resources
+-   An [analysis tool](http://rabv-glue.cvr.gla.ac.uk/#rabvFastaAnalysis) providing genotyping, analysis and visualisation of submitted FASTA sequences.
+-   A database of RABV [sequences](http://rabv-glue.cvr.gla.ac.uk/#/project/alignment/AL_MASTER) and metadata from NCBI, updated daily and arranged into major and minor [clades](http://rabv-glue.cvr.gla.ac.uk/#/project/alignment).
+-   Pre-built multiple-sequence alignments of NCBI sequences, which may be downloaded in user-defined sections.\
+    
 
 ### Core Project Overview
 
