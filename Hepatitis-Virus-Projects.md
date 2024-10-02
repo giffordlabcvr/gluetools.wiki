@@ -18,8 +18,11 @@ The circular nature of HBV's genome complicates genomic analysis due to varying 
 
 ### Features
 
-- [HBV-GLUE](https://github.com/giffordlabcvr/HBV-GLUE)
-- [Web Instance](http://hbv-glue.cvr.gla.ac.uk/).
+-   A database of HBV sequences and metadata from NCBI, updated daily and arranged into [clades](http://hbv-glue.cvr.gla.ac.uk/#/project/alignment) (genotypes, subgenotypes).
+-   Pre-built, comprehensive multiple-sequence alignments of NCBI sequences, which may be downloaded in user-defined sections.
+-   An [analysis tool](http://hbv-glue.cvr.gla.ac.uk/#hbvFastaAnalysis) providing phylogenetic genotyping and visualisation of submitted FASTA sequences.
+-   A rich set of bioinformatic functions for exploring the dataset and processing HBV sequence data privately.
+-   Tools for the analysis of deep sequencing data (SAM/BAM files).
 
 ### Core Project Overview
 
