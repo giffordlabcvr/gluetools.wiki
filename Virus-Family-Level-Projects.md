@@ -58,6 +58,19 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 **[Hepadnaviruses](https://viralzone.expasy.org/9)** (family *Hepadnaviridae*) are a family of small, enveloped DNA viruses. They are unique among DNA viruses due to their replication process, which involves reverse transcription, a step more commonly associated with retroviruses. The most well-known member of this family is the hepatitis B virus (HBV), which causes hepatitis B in humans. HBV is estimated to infect ~300 million people worldwide, causing substantial morbidity and mortality. Recent studies have revealed that hepadnaviruses infect a diverse range of vertebrate species, ranging from fish to mammals. They are associated with disease in many of these species. 
 
+| **Virus** | Hepadnaviruses (family *Hepadnaviridae*) |
+| --- | --- |
+| **Development Period** | 2018-Present |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, RAXML |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Hepadnavirus-GLUE)) |
+| **Status** | Mature. Actively being developed |
+| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Hepadnavirus-GLUE/wiki) |
+
+
+
 * * * * *
 
 ## CRESS-GLUE
