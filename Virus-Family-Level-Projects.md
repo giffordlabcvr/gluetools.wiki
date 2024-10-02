@@ -42,4 +42,6 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 
 ## Filovirus-GLUE
 
+The *Filoviridae* comprise enveloped, negative-sense RNA viruses, many of which pose serious risks to human health.
+
 * * * * *
