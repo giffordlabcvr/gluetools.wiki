@@ -5,6 +5,8 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 -   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
 -   Rabies virus: [RABV-GLUE](#RABV-GLUE)
 
+* * * * *
+
 ## BTV-GLUE
 
 ### Features
