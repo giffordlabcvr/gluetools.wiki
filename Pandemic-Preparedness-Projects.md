@@ -6,17 +6,22 @@ This page provides a comprehensive list of GLUE projects developed for viruses t
 -   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
 -   Lassa Virus: [Lassa-GLUE](#Lassa-GLUE)
 
+* * * * *
+
 ## Flu-GLUE
 
 Influenza viruses.
 
+* * * * *
+
 ## CoV-GLUE
 
 Pandemic response project.
+
+* * * * *
 
 ## Lassa-GLUE
 
 Never used but somewhat developed GLUE project.
 
 * * * * *
-
