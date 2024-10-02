@@ -34,10 +34,6 @@ Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/CHIKV-GLUE)) |
 | **Status** | Mature. Actively being developed |
 
-### Extension Projects
-
--   **NCBI-CHIKV-GLUE**: Adds all GenBank sequences. 
-
 
 * * * * *
 
