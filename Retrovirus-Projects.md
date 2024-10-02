@@ -3,6 +3,10 @@
 
 ## Lentivirus-GLUE
 
+Lentivirus-GLUE is a sequence-oriented resource for comparative genomic analysis of lentiviruses (family *Retroviridae*, genus *Lentivirus*), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework. 
+
+
+
 ### Extension Layers
 
 **Lentivirus-GLUE** can be extended with additional layers, openly available via GitHub, including:
