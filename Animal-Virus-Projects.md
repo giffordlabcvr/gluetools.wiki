@@ -14,12 +14,6 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 - Segmented genome
 - Merge with pre-existing resources
 
-
-### Features
-
-- [HBV-GLUE](https://github.com/giffordlabcvr/HBV-GLUE)
-- [Web Instance](http://hbv-glue.cvr.gla.ac.uk/).
-
 ### Core Project Overview
 
 | **Virus** | Bluetongue virus (BTV) |
