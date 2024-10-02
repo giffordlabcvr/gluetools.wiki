@@ -49,7 +49,7 @@ The circular nature of HBV's genome complicates genomic analysis due to varying 
 
 ## HCV-GLUE
 
-HCV-GLUE was developed between 2015 and 2020 in response to an internal need for computational resources to support CVR HCV research. The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has since slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
+HCV-GLUE was developed between 2015 and 2020 in response to an internal need for computational resources to support CVR HCV research. The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has now slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
 
 ### Features
 
@@ -59,6 +59,13 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 -   An [analysis tool](http://hcv-glue.cvr.gla.ac.uk/#hcvFastaAnalysis) providing genotyping, drug resistance analysis and visualisation of submitted FASTA sequences ([example generated report](http://hcv-glue.cvr.gla.ac.uk/exampleReports/resistanceGeno1.html?hcvGlueVersion=0.1.69)).
 -   A rich set of bioinformatic functions for exploring the dataset.
 -   Tools for the analysis of NGS sequences (SAM/BAM files) including drug resistance analysis ([example generated report](http://hcv-glue.cvr.gla.ac.uk/exampleReports/ngsData.html?hcvGlueVersion=0.1.69)).
+-   **GLUE Framework Integration**: Built on the GLUE software framework, HCV-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of HCV.
+-   **Phylogenetic Structure**: The data in HCV-GLUE is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships easily.
+-   **Automated Updates**: HCV-GLUE provides an automatically-updated collection of HCV sequence data, ensuring users have access to the latest information for their analyses.
+-   **Rich Annotations**: Annotated reference sequences enable detailed and rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
+-   **Automated Genotyping**: HCV-GLUE can perform automated genotyping of HCV sequences (including subgenomic sequences) using GLUE's maximum likelihood clade assignment (MLCA) algorithm, as described [here](https://doi.org/10.1186/s12859-018-2459-9).
+-   **Web user interface**: The web user interface that supports online browsing of the HCV-GLUE sequence database, and provides web access to an in-built sequence analysis tool (provides genotyping, analysis and visualisation of submitted FASTA sequences).
+-   **Exploratory and operational**: The GLUE framework allows sequence-based resources to be used for exploratory work in a research setting, as well as operational work in a public or animal health setting. For example, HCV-GLUE can be used to [faciliate HCV research](https://doi.org/10.3389/fimmu.2018.01470), or to generate standardised sequence analysis reports (e.g. [drug resistance analysis](http://hcv-glue.cvr.gla.ac.uk/exampleReports/ngsData.html)). 
 
 ### Core Project Overview
 
