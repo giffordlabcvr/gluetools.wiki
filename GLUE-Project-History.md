@@ -79,6 +79,11 @@ YFV-GLUE provides a broad foundation for comparative genomics studies of yellow 
 
 ### Features
 
+* NCBI extension
+* Genotyping
+
+### Features
+
 -   M49 schema extension (for country/region standardization)
 -   Genotyping tools (MLCA-based assignment of genotypes and lineages
 -   NCBI extension project incorporates all DENV sequences in GenBank
@@ -121,6 +126,8 @@ Separate web layer extension.
 - [HBV-GLUE](https://github.com/giffordlabcvr/HBV-GLUE)
 - [Web Instance](http://hbv-glue.cvr.gla.ac.uk/).
 
+* * * * *
+
 ## HCV-GLUE
 
 HCV-GLUE was developed between 2015 and 2020 in response to an internal need for computational resources to support CVR HCV research. The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has since slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
@@ -134,6 +141,7 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 - Variant Calling (Resistance)
 - Variant Scanning (NaBs project)
 
+* * * * *
 
 ## HEV-GLUE
 
@@ -148,17 +156,9 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 - Translation engine.
 - Genotyping.
 
+* * * * *
 
-
-
-
-# Host Gene Projects
-
-## IFNL-GLUE
-
-First full project build focussed ona host gene.
-
-## ERVdb
+# Virus Family-Level Projects
 
 ## Parvovirus-GLUE
 
@@ -166,19 +166,30 @@ First full project build focussed ona host gene.
 
 ## Hepadnavirus-GLUE
 
-## Lentivirus-GLUE
-
 ## CRESS-GLUE
 
-# CVR Projects
 
-## Lassa-GLUE
 
-Never used but somewhat developed GLUE project.
+# Retrovirus Projects
+
+## ERVdb
+
+* * * * *
+
+## Lentivirus-GLUE
+
+* * * * *
+
+
+
 
 ## CoV-GLUE
 
 Pandemic response project.
+
+## Lassa-GLUE
+
+Never used but somewhat developed GLUE project.
 
 ## BTV-GLUE
 
@@ -186,21 +197,15 @@ Pandemic response project.
 - Merge with pre-existing resources
 
 ### RABV-GLUE
+
 Applied uses
 
 
 
+# Host Gene Projects
 
+## IFNL-GLUE
 
+First full project build focussed on a host gene.
 
-
-
-## YFV-GLUE
-
-Yellow fever virus.
-Developed at **[CERI](https://ceri.org.za/)** from 2023-2024.
-
-### Features
-
-* NCBI extension
-* Genotyping
+* * * * *
