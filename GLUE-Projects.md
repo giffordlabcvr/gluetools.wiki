@@ -4,13 +4,14 @@ This page provides a comprehensive list of GLUE projects that have so far been d
 
 Projects are grouped into subsets as follows:
 
--   [Pandemic Preparedness Projects](#Pandemic-Preparedness-Projects)
+-   [Respiratory Virus Projects](#Respiratory-Virus-Projects)
 -   [Arbovirus Projects](#Arbovirus-Projects)
 -   [Hepatitis Virus Projects](#Hepatitis-Virus-Projects)
 -   [Animal Virus Projects](#Animal-Virus-Projects)
 -   [Virus Family-Level Projects](#Virus-Family-Level-Projects)
 -   [Retrovirus Projects](#Retrovirus-Projects)
 -   [Host Gene Projects](#Host-Gene-Projects)
+-   [Pandemic Preparedness Projects](#Pandemic-Preparedness-Projects)
 
 * * * * *
 
