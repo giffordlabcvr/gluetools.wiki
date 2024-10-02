@@ -15,22 +15,6 @@ This page provides a comprehensive list of GLUE projects developed so far. Proje
 
 * * * * *
 
-# Pandemic Preparedness Projects
-
-## Flu-GLUE
-
-Influenza viruses.
-
-## CoV-GLUE
-
-Pandemic response project.
-
-## Lassa-GLUE
-
-Never used but somewhat developed GLUE project.
-
-* * * * *
-
 
 * * * * *
 
