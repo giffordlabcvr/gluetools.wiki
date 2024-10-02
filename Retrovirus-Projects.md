@@ -18,14 +18,15 @@ ERVdb is a GLUE resource for endogenous retroviruses.
 
 ## Lentivirus-GLUE
 
-Lentivirus-GLUE is a sequence-oriented resource for comparative genomic analysis of lentiviruses (family *Retroviridae*, genus *Lentivirus*), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework. 
-
+**Lentivirus-GLUE** is a specialized resource designed to support the  support comparative genomic and evolutionary analysis of lentiviruses. Lentiviruses are complex retroviruses that cause chronic diseases in humans and animals, with HIV being the most well-known example. Their high variability and ability to evade the immune system make them particularly challenging to manage and treat.
 
 ### Features
 
 -   Translation engine that models ribosomal frameshifting for all retrovirus species
 -   Genotyping tools (MLCA-based assignment of genotypes and lineages)
 -   Species-specific NCBI extension projects add all lentivirus sequences in GenBank
+
+
 
 ### Core Project Overview
 
