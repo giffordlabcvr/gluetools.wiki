@@ -22,7 +22,7 @@ HBV-GLUE was developed from 2016-2019 and was the third GLUE project to be devel
 | **Virus** | Hepatitis B virus (HBV) |
 | --- | --- |
 | **Development Period** | 2016-2019 |
-| **Lead Developers** | Josh Singer |
+| **Lead Developer** | Josh Singer |
 | **Main Objectives** | Genotyping, Drug Resistance Analysis |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
