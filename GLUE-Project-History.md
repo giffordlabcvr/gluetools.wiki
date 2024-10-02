@@ -157,10 +157,10 @@ HBV-GLUE was developed from 2016-2019 and was the third GLUE project to be devel
 | --- | --- |
 | **Development Period** | 2016-2019 |
 | **Lead Developers** | Josh Singer |
-| **Main Objectives** | Genotyping, Drug Resistance Analysis, Vaccine Development |
+| **Main Objectives** | Genotyping, Drug Resistance Analysis |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/WNV-GLUE)) |
+| **Repository/Access** | Online: [CVR Website](http://hbv-glue.cvr.gla.ac.uk/), Offline: ([GitHub Link](https://github.com/giffordlabcvr/HBV-GLUE)) |
 | **Status** | Mature. Not currently being developed |
 
 
@@ -179,6 +179,18 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 - Genotyping.
 - Variant Calling (Resistance)
 - Variant Scanning (NaBs project)
+
+### Core Project Overview
+
+| **Virus** | Hepatitis C virus (HCV) |
+| --- | --- |
+| **Development Period** | 2016-2020 |
+| **Lead Developers** | Josh Singer |
+| **Main Objectives** | Genotyping, Drug Resistance Analysis, Vaccine Development |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/WNV-GLUE)) |
+| **Status** | Mature. Not currently being developed |
 
 * * * * *
 
