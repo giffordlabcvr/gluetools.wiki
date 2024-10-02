@@ -13,7 +13,6 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 ## CHIKV-GLUE
 
 CHIKV-GLUE provides a broad foundation for comparative genomics studies of chikungunya virus (CHIKV).
-Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of CHIKV genomics.
 
 ### Features
 
@@ -70,7 +69,8 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 YFV-GLUE
 -----------
 
-YFV-GLUE provides a broad foundation for comparative genomics studies of yellow fever virus (YFV). It represents the fourth flavivirus-focused project family developed so far. Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of YFV genomics.
+YFV-GLUE provides a broad foundation for comparative genomics studies of yellow fever virus (YFV).
+It represents the fourth flavivirus-focused project family developed so far.
 
 ### Features
 
@@ -95,7 +95,7 @@ YFV-GLUE provides a broad foundation for comparative genomics studies of yellow 
 ## WNV-GLUE
 
 WNV-GLUE provides a broad foundation for comparative genomics studies of West Nile virus (WNV).
-Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of WNV genomics.
+It represents the fifth flavivirus-focused project family developed so far.
 
 ### Features
 
