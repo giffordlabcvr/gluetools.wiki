@@ -12,29 +12,6 @@ This page provides a comprehensive list of GLUE projects developed so far. Proje
 
 
 
-
-* * * * *
-
-
-* * * * *
-
-# Retrovirus Projects
-
-## ERVdb
-
-* * * * *
-
-## Lentivirus-GLUE
-
-
-
-
-
-
-
-
-
-
 # Host Gene Projects
 
 ## IFNL-GLUE
