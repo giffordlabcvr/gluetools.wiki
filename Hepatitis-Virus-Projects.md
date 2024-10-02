@@ -118,7 +118,6 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 | **Main Objectives** | Genotyping |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline: () |
 | **Repository/Access** | Online: [Discontinued](#), Offline: ([GitHub Link](https://github.com/giffordlabcvr/HEV-GLUE)) |
 
 | **Status** | Mature. Not currently being developed |
