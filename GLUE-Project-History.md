@@ -7,7 +7,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 
 -   M49 schema extension (for country/region standardization)
 -   Genotyping tools (MLCA-based assignment of genotypes and lineages
--   Amino acid variant calling
+-   Variant calling (AA substitutions)
 -   NCBI extension project incorporates all GenBank
 
 ### Core Project Overview
