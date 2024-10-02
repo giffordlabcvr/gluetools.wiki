@@ -1,10 +1,27 @@
-## Contents
+## Background
 
-This page provides a comprehensive list of GLUE projects developed for viruses that cause hepatitis in humans:
+A WHO tool distinguishes which diseases pose the greatest public health risk due to their epidemic potential and/or whether there is no or insufficient countermeasures.
+
+At present, the priority viruses are:
+
+-   SARS-CoV2
+-   Crimean-Congo haemorrhagic fever virus
+-   Ebola virus and Marburg virus
+-   Lassa fever virus
+-   Middle East respiratory syndrome coronavirus (MERS-CoV) and Severe Acute Respiratory Syndrome coronavirus (SARS-CoV) 
+-   Nipah virus and other henipaviruses
+-   Rift Valley fever virus
+-   Zika virus
+
+This page provides a list of GLUE projects developed for these viruses:
+
+## Contents
 
 -   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
 -   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
 -   Lassa Virus: [Lassa-GLUE](#Lassa-GLUE)
+-   Zika Virus: [Zika-GLUE](#Lassa-GLUE)
+
 
 * * * * *
 
