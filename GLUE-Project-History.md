@@ -4,7 +4,7 @@ GLUE Projects Developed at CERI
 Dengue-GLUE
 -----------
 
-Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). It represents the third flavivirus-focused project family developed so far (the others being HCV-GLUE and Flaviviridae-GLUE). Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of DENV genomics. The project incorporates the M49 extension for standardizing country names and regions.
+Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). It represents the third flavivirus-focused project family developed so far (the others being HCV-GLUE and Flaviviridae-GLUE). Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of DENV genomics.
 
 ### Features
 
