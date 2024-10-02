@@ -39,6 +39,13 @@ Infection with RABV can occur in all species of mammal, but up to 99% of human r
 RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome sequence data along evolutionary lines. RABV-GLUE aims to leverage new and existing RABV sequences in order to improve our understanding of the epidemiology and pathology of RABV.
 
 
+### Features
+
+- Segmented genome
+- Merge with pre-existing resources
+
+### Core Project Overview
+
 | **Virus** | Rabies virus (RABV) |
 | --- | --- |
 | **Development Period** | 2016-2022 |
