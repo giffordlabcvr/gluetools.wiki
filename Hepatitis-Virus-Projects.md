@@ -53,12 +53,12 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 
 ### Features
 
-- [HCV-GLUE](https://github.com/giffordlabcvr/HCV-GLUE)
-- [Web Instance](http://hcv-glue.cvr.gla.ac.uk/).
-- Extra project layers - internal collaborations. Collaboration with PHE.
-- Genotyping.
-- Variant Calling (Resistance)
-- Variant Scanning (NaBs project)
+-   A database of HCV sequences and metadata from NCBI, updated daily and arranged into [clades](http://hcv-glue.cvr.gla.ac.uk/#/project/alignment) (genotypes, subtypes).
+-   Pre-built multiple-sequence alignments of NCBI sequences, which may be downloaded in user-defined sections.
+-   A database of [DAA-resistant polymorphisms](http://hcv-glue.cvr.gla.ac.uk/#/project/rap), developed in collaboration with the [Virus Reference Department at Public Health England](https://www.gov.uk/government/collections/virus-reference-department-vrd).
+-   An [analysis tool](http://hcv-glue.cvr.gla.ac.uk/#hcvFastaAnalysis) providing genotyping, drug resistance analysis and visualisation of submitted FASTA sequences ([example generated report](http://hcv-glue.cvr.gla.ac.uk/exampleReports/resistanceGeno1.html?hcvGlueVersion=0.1.69)).
+-   A rich set of bioinformatic functions for exploring the dataset.
+-   Tools for the analysis of NGS sequences (SAM/BAM files) including drug resistance analysis ([example generated report](http://hcv-glue.cvr.gla.ac.uk/exampleReports/ngsData.html?hcvGlueVersion=0.1.69)).
 
 ### Core Project Overview
 
