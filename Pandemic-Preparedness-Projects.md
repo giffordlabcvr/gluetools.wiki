@@ -42,6 +42,8 @@ CoV-GLUE, enabled by GLUE, was developed during the early stages of the SARS-COV
 
 ## Lassa-GLUE
 
-Never used but somewhat developed GLUE project.
+Lassa virus (LASV) is an arenavirus responsible for Lassa fever, a viral hemorrhagic illness endemic in West Africa,
+
+Lassa-GLUE is a never used but somewhat developed GLUE project.
 
 * * * * *
