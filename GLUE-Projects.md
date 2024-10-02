@@ -75,9 +75,3 @@ Projects are grouped into subsets as follows:
 
 * * * * *
 
-## Host Gene Projects
-
-
-* * * * *
-
-
