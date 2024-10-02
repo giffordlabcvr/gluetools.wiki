@@ -2,8 +2,9 @@
 
 -   [Arbovirus Projects](#Arbovirus-Projects)
 -   [Respiratory Virus Projects](#Respiratory-Virus-Projects)
--   [Retrovirus Projects](#Retrovirus-Projects)
 -   [Hepatitis Virus Projects](#Hepatitis-Virus-Projects)
+-   [Animal Virus Projects](#Animal-Virus-Projects)
+-   [Retrovirus Projects](#Retrovirus-Projects)
 -   [Virus Family-Level Projects](#Virus-Family-Level-Projects)
 -   [Host Gene Projects](#Host-Gene-Projects)
 
