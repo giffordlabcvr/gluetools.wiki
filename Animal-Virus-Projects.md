@@ -38,7 +38,7 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 
 | **Virus** | Rabies virus (RABV) |
 | --- | --- |
-| **Development Period** | 2016-2024 |
+| **Development Period** | 2016-2022 |
 | **Developers** | Josh Singer, Robert J Gifford |
 | **Main Objectives** | Genotyping, Drug Resistance Analysis |
 | **Data Sources** | NCBI |
