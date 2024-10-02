@@ -34,7 +34,7 @@ Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/CHIKV-GLUE)) |
 | **Status** | Mature. Actively being developed |
 
 ### Extension Projects
@@ -99,7 +99,7 @@ YFV-GLUE provides a broad foundation for comparative genomics studies of yellow 
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/YFV-GLUE)) |
 | **Status** | Mature. Actively being developed |
 
 * * * * *
@@ -131,7 +131,7 @@ Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/WNV-GLUE)) |
 | **Status** | Mature. Actively being developed |
 
 
