@@ -1,8 +1,6 @@
 ## Background
 
-A WHO tool distinguishes which diseases pose the greatest public health risk due to their epidemic potential and/or whether there is no or insufficient countermeasures.
-
-At present, the priority viruses are:
+A WHO tool distinguishes which diseases pose the greatest public health risk due to their epidemic potential and/or whether there is no or insufficient countermeasures. At present, the priority viruses are:
 
 -   SARS-CoV2
 -   Crimean-Congo haemorrhagic fever virus
