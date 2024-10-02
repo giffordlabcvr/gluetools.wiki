@@ -2,7 +2,7 @@
 
 -   [Arbovirus Projects](#Arbovirus-Projects)
 -   [Retrovirus Projects](#Retrovirus-Projects)
--   [Hepatitis Viruses Projects](#Hepatitis-Projects)
+-   [Hepatitis Virus Projects](#Hepatitis-Virus-Projects)
 -   [Virus Family-Level Projects](#Virus-Family-Level-Projects)
 -   [Host Gene Projects](#Host-Gene-Projects)
 
