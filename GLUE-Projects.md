@@ -34,9 +34,9 @@ Projects are grouped into subsets as follows:
 
 ## Hepatitis Virus Projects
 
--   Hepatitis B Virus: [HBV-GLUE](#HBV-GLUE)
--   Hepatitis C Virus: [HCV-GLUE](#HCV-GLUE)
--   Hepatitis E Virus: [HEV-GLUE](#HEV-GLUE)
+-   Hepatitis B Virus: [HBV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HBV-GLUE)
+-   Hepatitis C Virus: [HCV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HCV-GLUE)
+-   Hepatitis E Virus: [HEV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HEV-GLUE)
 
 * * * * *
 
