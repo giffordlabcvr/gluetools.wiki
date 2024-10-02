@@ -32,7 +32,7 @@ CHIKV-GLUE provides a broad foundation for comparative genomics studies of chiku
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/CHIKV-GLUE)) |
 | **Status** | Mature. Actively being developed |
-
+| **User Guide** | None Yet |
 
 * * * * *
 
@@ -59,6 +59,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
 | **Status** | Mature. Actively being developed |
+| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE/wiki) |
 
 ### Extension Projects
 
