@@ -39,7 +39,20 @@ CHIKV-GLUE provides a broad foundation for comparative genomics studies of chiku
 Dengue-GLUE
 -----------
 
-Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). It represents the third flavivirus-focused project family developed so far (the others being HCV-GLUE and Flaviviridae-GLUE). Extension projects developed at **[CERI](https://ceri.org.za/)** focus primarily on the molecular epidemiology aspects of DENV genomics.
+### Description
+
+Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). 
+
+
+### History
+
+Dengue-GLUE is being developed at **[CERI](https://ceri.org.za/)** with a primary focus on the molecular epidemiology aspects of DENV genomics. It is the third flavivirus-focused GLUE project family developed in the Gifford Lab (the others being HCV-GLUE and Flaviviridae-GLUE). 
+
+
+### Extension Projects
+
+-   **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)**: Adds all GenBank sequences. 
+
 
 ### Features
 
@@ -60,10 +73,6 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE/wiki) |
-
-### Extension Projects
-
--   **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)**: Adds all GenBank sequences. 
 
 * * * * *
 
