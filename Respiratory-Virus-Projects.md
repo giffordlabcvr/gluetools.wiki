@@ -1,4 +1,4 @@
-## Background
+## Overview
 
 Respiratory viruses are a diverse group of pathogens that primarily infect the respiratory tract, leading to a range of diseases from mild upper respiratory infections to severe pneumonia. Key respiratory viruses include influenza viruses, respiratory syncytial virus (RSV), coronaviruses (such as SARS-CoV-2), rhinoviruses, and adenoviruses. These viruses are typically transmitted through respiratory droplets, aerosols, or direct contact with contaminated surfaces. The burden of respiratory viral infections is significant, particularly among vulnerable populations, including young children, the elderly, and individuals with underlying health conditions. Seasonal outbreaks and pandemics, such as the COVID-19 pandemic caused by SARS-CoV-2, highlight the potential for respiratory viruses to pose major public health challenges and strain healthcare systems globally.
 
