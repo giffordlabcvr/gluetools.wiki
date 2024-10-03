@@ -176,4 +176,19 @@ The virus's ability to infect neural cells is central to its role in congenital 
 
 Zika-GLUE was commissioned in October 2024 and is currently under construction.
 
+### Core Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Zika virus (ZIKV) |
+| **Development Period** | 2024-present |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Offline only (Private): ([GitHub Link](https://github.com/giffordlabcvr/ZIKV-GLUE)) |
+| **Status** | Incomplete. Version 1 currently being developed |
+| **User Guide** | None Yet |
+
+
 * * * * *
