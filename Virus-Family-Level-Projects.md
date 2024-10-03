@@ -51,7 +51,7 @@ Beyond their role as pathogens, parvoviruses are also **next-generation therapeu
 
 ### Extensions
 
-**Parvovirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)**, which extends Parvovirus-GLUE through the incorporation of endogenous parvoviral elements.
+**[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)**, which extends Parvovirus-GLUE through the incorporation of endogenous parvoviral elements.
 
 * * * * *
 
@@ -89,7 +89,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 ### Extensions
 
-**Flavivirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE)**, which extends Flavivirus-GLUE through the incorporation of endogenous flaviviral elements.
+**[Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE)**, which extends Flavivirus-GLUE through the incorporation of endogenous flaviviral elements.
 
 * * * * *
 
@@ -102,7 +102,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 ### Scope and History
 
-
+**Hepadnavirus-GLUE is a specialized resource designed to facilitate comparative analysis of hepadnavirus genomes. It aims to provide researchers with tools to explore genetic diversity and functional genomics in a standardized, extensible environment. It was developed in the context of evolutionary studies with a paleovirology component.
 
 ### Features
 
