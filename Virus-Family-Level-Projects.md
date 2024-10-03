@@ -26,7 +26,7 @@ Beyond their role as pathogens, parvoviruses are also **next-generation therapeu
 
 3.  **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
 
-3.  **Standardized of the Virus Genome Coordinate Space**:  Parvovirus-GLUE includes fully-annotated reference sequences for all known parvovirus species, providing a robust foundation for comparative research. All sequences use the coordinate space of a chosen reference sequence, maintaining consistency across analyses. Alignments constructed at distinct taxonomic levels are linked via a common set of reference sequences, facilitating genomic comparisons.facilitating genomic comparisons.
+3.  **Standardization of the Virus Genome Coordinate Space**:  Parvovirus-GLUE includes fully-annotated reference sequences for all known parvovirus species, providing a robust foundation for comparative research. All sequences use the coordinate space of a chosen reference sequence, maintaining consistency across analyses. Alignments constructed at distinct taxonomic levels are linked via a common set of reference sequences, facilitating genomic comparisons.facilitating genomic comparisons.
 
 4.  **Built for Comparative Genomics**: Sequence data in Parvovirus-GLUE is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships more completely. Richly anotated reference sequences enable rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
 
