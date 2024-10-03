@@ -4,21 +4,14 @@ This page provides a comprehensive list of GLUE projects that have so far been d
 
 Projects are grouped into subsets as follows:
 
--   [Respiratory Virus Projects](#Respiratory-Virus-Projects)
 -   [Arbovirus Projects](#Arbovirus-Projects)
 -   [Hepatitis Virus Projects](#Hepatitis-Virus-Projects)
 -   [Animal Virus Projects](#Animal-Virus-Projects)
+-   [Respiratory Virus Projects](#Respiratory-Virus-Projects)
 -   [Virus Family-Level Projects](#Virus-Family-Level-Projects)
 -   [Retrovirus and ERV Projects](#Retrovirus-And-ERV-Projects)
 -   [Pandemic Preparedness Projects](#Pandemic-Preparedness-Projects)
 -   [Host Gene Projects](#Host-Gene-Projects)
-
-* * * * *
-
-## Respiratory Virus Projects
-
--   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
--   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
 
 * * * * *
 
@@ -44,6 +37,13 @@ Projects are grouped into subsets as follows:
 
 -   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#RABV-GLUE)
 -   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
+
+* * * * *
+
+## Respiratory Virus Projects
+
+-   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
+-   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
 
 * * * * *
 
