@@ -1,6 +1,6 @@
 This page provides a comprehensive list of GLUE projects that have so far been developed in the [Gifford Lab](https://github.com/giffordlabcvr). For more information about individual projects please follow the links.
 
-## Contents
+## Projects by Category
 
 Project descriptions have been grouped into subsets as follows:
 
