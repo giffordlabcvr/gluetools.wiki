@@ -43,19 +43,11 @@ Dengue-GLUE
 
 Dengue virus (DENV) is a mosquito-borne RNA virus that belongs to the *Flaviviridae* family. It is transmitted primarily by *Aedes aegypti* and *Aedes albopictus* mosquitoes and is responsible for dengue fever, a potentially severe and life-threatening illness that occurs mainly in tropical and subtropical regions. The virus exists as four distinct serotypes (DENV-1 to DENV-4), each capable of causing disease. Infection with one serotype provides lifelong immunity to that specific serotype but not to the others, leading to the possibility of sequential infections that can result in more severe disease outcomes, such as dengue hemorrhagic fever or dengue shock syndrome. The disease burden is significant, with hundreds of millions of cases worldwide annually, making dengue a major global public health concern.
 
-### Scope
+### Scope & History
 
-Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). Extension projects are being developed at **[CERI](https://ceri.org.za/)** with a primary focus on the molecular epidemiology aspects of DENV genomics. 
+Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). It is the third flavivirus-focused GLUE project family developed in the Gifford Lab (the others being HCV-GLUE and Flaviviridae-GLUE). 
 
-### History
-
-Dengue-GLUE is the third flavivirus-focused GLUE project family developed in the Gifford Lab (the others being HCV-GLUE and Flaviviridae-GLUE). 
-
-
-### Extension Projects
-
--   **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)**: Adds all GenBank sequences. 
-
+Extension projects are being developed at **[CERI](https://ceri.org.za/)** with a primary focus on the molecular epidemiology aspects of DENV genomics. 
 
 ### Features
 
@@ -63,6 +55,12 @@ Dengue-GLUE is the third flavivirus-focused GLUE project family developed in the
 -   Genotyping tools (MLCA-based assignment of genotypes and lineages)
 -   Variant calling (AA substitutions)
 -   NCBI extension project incorporates all DENV sequences in GenBank
+
+
+### Extension Projects
+
+-   **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)**: Adds all GenBank sequences. 
+
 
 ### Core Project Overview
 
