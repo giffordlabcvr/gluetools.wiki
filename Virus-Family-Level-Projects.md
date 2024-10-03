@@ -152,6 +152,9 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 | **Status** | Mature. Actively being developed |
 | **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/CRESS-GLUE/wiki) |
 
+### Extensions
+
+**CRESS-GLUE** can be extended with additional layers, openly available via GitHub, including **[CRESS-GLUE-EVE](https://github.com/giffordlabcvr/CRESS-GLUE-EVE)**, which extends CRESS-GLUE through the incorporation of endogenous viral elements.
 
 * * * * *
 
@@ -160,5 +163,10 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 ### Background
 
 The *Filoviridae* comprise enveloped, negative-sense RNA viruses, many of which pose serious risks to human health.
+
+
+### Extensions
+
+**Filovirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Filovirus-GLUE-EVE](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE)**, which extends Filovirus-GLUE through the incorporation of endogenous filoviral elements.
 
 * * * * *
