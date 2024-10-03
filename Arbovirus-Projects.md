@@ -45,7 +45,7 @@ Dengue virus (DENV) is a mosquito-borne RNA virus that belongs to the *Flaviviri
 
 ### Scope & History
 
-Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). It is the third flavivirus-focused GLUE project family developed in the Gifford Lab (the others being HCV-GLUE and Flaviviridae-GLUE). 
+Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). It is the third flavivirus-focused GLUE project family developed by the Gifford Lab (the others being HCV-GLUE and Flaviviridae-GLUE). 
 
 Extension projects are being developed at **[CERI](https://ceri.org.za/)** with a primary focus on the molecular epidemiology aspects of DENV genomics. 
 
