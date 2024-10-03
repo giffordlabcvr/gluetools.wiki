@@ -169,6 +169,8 @@ The virus's ability to infect neural cells is central to its role in congenital 
 -   Variant calling (AA substitutions)
 -   NCBI extension project incorporates all WNV sequences in GenBank
 
+### Scope & History
+
 Zika-GLUE is currently under construction.
 
 * * * * *
