@@ -59,3 +59,11 @@ Deltaretrovirus-GLUE is a sequence-oriented resource for comparative genomic ana
 
 
 * * * * *
+
+
+## FeLV-GLUE
+
+FeLV-GLUE is a sequence-oriented resource for comparative genomic analysis of feline leukemia virus (FeLV), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework. 
+
+
+* * * * *
