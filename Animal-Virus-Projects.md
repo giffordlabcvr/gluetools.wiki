@@ -6,7 +6,8 @@ The impact of animal viruses on public health, food security, and biodiversity i
 
 ## Contents
 
-This page lists **animal virus**-focused GLUE projects developed in the [Gifford lab](https://github.com/giffordlabcvr). These include:
+This page lists **animal virus**-focused GLUE projects developed in the [Gifford lab](https://github.com/giffordlabcvr).
+These include resources developed for:
 
 -   Rabies virus: [RABV-GLUE](#RABV-GLUE)
 -   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
