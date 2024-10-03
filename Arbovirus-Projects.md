@@ -92,7 +92,7 @@ It represents the fourth flavivirus-focused project family developed by the Giff
 
 -   M49 schema extension (for country/region standardization)
 -   Genotyping tools (MLCA-based assignment of genotypes and lineages)
--   NCBI extension project incorporates all DENV sequences in GenBank
+-   Incorporates all YFV sequences in GenBank
 
 ### Core Project Overview
 
