@@ -162,8 +162,7 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 
 ### Background
 
-The *Filoviridae* comprise enveloped, negative-sense RNA viruses, many of which pose serious risks to human health.
-
+The filoviruses (family *Filoviridae*) are enveloped, single-stranded RNA viruses known for their severe pathogenicity in humans and nonhuman primates. The two primary genera, *Ebolavirus* and *Marburgvirus*, include several species responsible for viral hemorrhagic fevers characterized by high mortality rates. Filoviruses are primarily zoonotic, with fruit bats and nonhuman primates identified as potential reservoirs. Transmission occurs through direct contact with infected bodily fluids or contaminated surfaces, leading to outbreaks that pose significant public health threats, particularly in sub-Saharan Africa. 
 
 ### Extensions
 
