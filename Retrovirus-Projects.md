@@ -6,7 +6,7 @@ This interface between infection and host biology positions retroviruses as a fo
 
 ## Contents
 
-This page provides a comprehensive list of GLUE projects so far developed for **retroviruses**:
+This page provides a comprehensive list of GLUE projects developed for **retroviruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
 
 -   Endogenous Retroviruses: ERVdb: [ERVdb](#ERVdb)
 -   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
