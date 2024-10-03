@@ -102,7 +102,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 ### Scope and History
 
-**Hepadnavirus-GLUE is a specialized resource designed to facilitate comparative analysis of hepadnavirus genomes. It aims to provide researchers with tools to explore genetic diversity and functional genomics in a standardized, extensible environment. It was developed in the context of evolutionary studies with a paleovirology component.
+Hepadnavirus-GLUE is a specialized resource designed to facilitate comparative analysis of hepadnavirus genomes. It aims to provide researchers with tools to explore genetic diversity and functional genomics in a standardized, extensible environment. It was developed in the context of evolutionary studies with paleovirological component.
 
 ### Features
 
