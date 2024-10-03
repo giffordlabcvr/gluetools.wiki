@@ -6,7 +6,7 @@ The increasing incidence of arboviral diseases necessitates robust surveillance 
 
 ## Contents
 
-This page provides a comprehensive list of GLUE projects developed for **arboviruses** in the [Gifford Lab]():
+This page provides a comprehensive list of GLUE projects developed for **arboviruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
 
 -   Chikungunya virus: [CHIKV-GLUE](#CHIKV-GLUE)
 -   Dengue virus: [Dengue-GLUE](#Dengue-GLUE)
