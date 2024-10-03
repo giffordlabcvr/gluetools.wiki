@@ -1,4 +1,4 @@
-## Background
+## Overview
 
 Hepatitis viruses are a diverse group of pathogens that primarily affect the liver, leading to inflammation and a range of clinical outcomes, including acute and chronic liver disease, cirrhosis, and hepatocellular carcinoma. The main types of hepatitis viruses include hepatitis A virus (HAV), hepatitis B virus (HBV), hepatitis C virus (HCV), hepatitis D virus (HDV), and hepatitis E virus (HEV). Each virus has distinct transmission routes, with HAV and HEV primarily spread through contaminated food and water, while HBV, HCV, and HDV are transmitted through blood and bodily fluids. The global burden of hepatitis virus infections is significant, with millions of people affected worldwide, particularly in regions with inadequate healthcare infrastructure, increasing the risk of severe liver complications and posing substantial public health challenges.
 
