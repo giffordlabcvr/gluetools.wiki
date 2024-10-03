@@ -64,8 +64,9 @@ Extension projects are being developed at **[CERI](https://ceri.org.za/)** with 
 
 ### Core Project Overview
 
-| **Virus** | Dengue virus (serotypes 1-4) |
+| **Property** | Description |
 | --- | --- |
+| **Scope** | Dengue virus (serotypes 1-4) |
 | **Development Period** | 2023-2024 |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
