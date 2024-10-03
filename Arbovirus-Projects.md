@@ -41,7 +41,7 @@ Dengue-GLUE
 
 ### Description
 
-Dengue virus (DENV) is a mosquito-borne RNA virus that belongs to the *Flaviviridae* family. It is transmitted primarily by *Aedes aegypti* and *Aedes albopictus* mosquitoes and is responsible for dengue fever, a potentially severe and life-threatening illness that occurs mainly in tropical and subtropical regions. The virus exists as four distinct serotypes (DENV-1 to DENV-4), each capable of causing disease. Infection with one serotype provides lifelong immunity to that specific serotype but not to the others, leading to the possibility of sequential infections that can result in more severe disease outcomes, such as dengue hemorrhagic fever or dengue shock syndrome. The disease burden is significant, with hundreds of millions of cases worldwide annually, making dengue a major global public health concern.
+The Dengue-GLUE project focuses on dengue virus (DENV) is a mosquito-borne RNA virus that belongs to the *Flaviviridae* family. It is transmitted primarily by *Aedes aegypti* and *Aedes albopictus* mosquitoes and is responsible for dengue fever, a potentially severe and life-threatening illness that occurs mainly in tropical and subtropical regions. The virus exists as four distinct serotypes (DENV-1 to DENV-4), each capable of causing disease. Infection with one serotype provides lifelong immunity to that specific serotype but not to the others, leading to the possibility of sequential infections that can result in more severe disease outcomes, such as dengue hemorrhagic fever or dengue shock syndrome. The disease burden is significant, with hundreds of millions of cases worldwide annually, making dengue a major global public health concern.
 
 ### Scope & History
 
