@@ -7,6 +7,7 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 -   Yellow fever virus: [YFV-GLUE](#YFV-GLUE)
 -   West Nile virus: [WNV-GLUE](#WNV-GLUE)
 -   Zika virus: [Zika-GLUE](#Zika-GLUE)
+-   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
 
 * * * * *
 
