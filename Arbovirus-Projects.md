@@ -171,6 +171,6 @@ The virus's ability to infect neural cells is central to its role in congenital 
 
 ### Scope & History
 
-Zika-GLUE is currently under construction.
+Zika-GLUE was comissioned in October 2024 and is currently under construction.
 
 * * * * *
