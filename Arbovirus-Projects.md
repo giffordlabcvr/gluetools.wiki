@@ -34,6 +34,7 @@ CHIKV-GLUE provides a broad foundation for comparative genomics studies of chiku
 
 | **Property** | Description |
 | --- | --- |
+| **Scope** | Chikungunya virus (CHIKV) |
 | **Development Period** | 2023-2024 |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
@@ -105,8 +106,9 @@ It represents the fourth flavivirus-focused project family developed by the Giff
 
 ### Core Project Overview
 
-| **Virus** | Yellow Fever Virus |
+| **Property** | Description |
 | --- | --- |
+| **Virus** | Yellow Fever Virus |
 | **Development Period** | 2023-2024 |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
@@ -141,8 +143,9 @@ It represents the fifth flavivirus-focused project family developed in the Giffo
 
 ### Core Project Overview
 
-| **Virus** | West Nile virus (WNV) |
+| **Property** | Description |
 | --- | --- |
+| **Virus** | West Nile virus (WNV) |
 | **Development Period** | 2023-2024 |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
