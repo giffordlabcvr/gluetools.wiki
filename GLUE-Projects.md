@@ -9,7 +9,7 @@ Project descriptions have been grouped into subsets as follows:
 -   [Animal Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/#Animal-Virus-Projects)
 -   [Respiratory Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/#Respiratory-Virus-Projects)
 -   [Virus Family-Level Projects](https://github.com/giffordlabcvr/gluetools/wiki/#Virus-Family-Level-Projects)
--   [Retrovirus and ERV Projects](#https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-And-ERV-Projects)
+-   [Retrovirus and ERV Projects](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)
 -   [Pandemic Preparedness Projects](https://github.com/giffordlabcvr/gluetools/wiki/#Pandemic-Preparedness-Projects)
 -   [Host Gene Projects](https://github.com/giffordlabcvr/gluetools/wiki/#Host-Gene-Projects)
 
