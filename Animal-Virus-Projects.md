@@ -48,7 +48,9 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 
 ### Background
 
-Bluetongue virus (BTV) is a vector-borne virus within the Orbivirus genus of the Reoviridae family. It causes the bluetongue disease in various common domestic ruminant and wild animal species.
+Bluetongue virus (BTV) is a non-enveloped, double-stranded RNA virus from the *Reoviridae* family, and it is the causative agent of bluetongue disease, primarily affecting domestic and wild ruminants, particularly sheep. The virus is transmitted by biting midges (*Culicoides* species), which serve as vectors in the spread of the disease. Bluetongue disease is characterized by fever, excessive salivation, swelling of the face and tongue, and cyanosis of the tongue, which can turn blue in severe cases, giving the virus its name. While cattle and goats often experience subclinical infections, sheep are more severely affected, with high mortality rates in susceptible breeds. Bluetongue outbreaks can lead to significant economic losses due to livestock morbidity, mortality, and trade restrictions.
+
+BTV has a segmented genome composed of 10 double-stranded RNA segments, which encode seven structural and four non-structural proteins. Its segmented nature allows for genetic reassortment, contributing to the emergence of new strains. There are over 25 known serotypes of BTV, complicating the development of vaccines and control measures. The virus does not infect humans, but its transmission and impact on livestock are of major veterinary and economic concern. Control strategies focus on vaccination of livestock, vector control, and movement restrictions in outbreak areas. Ongoing research aims to develop better vaccines, including those that can protect against multiple serotypes, and to improve understanding of BTV's transmission dynamics and its interactions with its insect vectors.
 
 ### Features
 
