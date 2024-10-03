@@ -15,9 +15,11 @@ At present, the World Health Organisation (WHO) priority viruses are:
 -   Rift Valley fever virus
 -   Zika virus
 
-This page provides a list of GLUE projects developed for these viruses:
+* * * * *
 
 ## Contents
+
+This page provides a list of GLUE projects developed in the [Gifford Lab](https://github.com/giffordlabcvr) for these virus included on the WHO priority list:
 
 -   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
 -   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
