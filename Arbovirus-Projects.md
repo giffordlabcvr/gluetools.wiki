@@ -39,15 +39,13 @@ CHIKV-GLUE provides a broad foundation for comparative genomics studies of chiku
 Dengue-GLUE
 -----------
 
-### Description
+### Background
 
-The Dengue-GLUE project focuses on dengue virus (DENV) is a mosquito-borne RNA virus that belongs to the *Flaviviridae* family. It is transmitted primarily by *Aedes aegypti* and *Aedes albopictus* mosquitoes and is responsible for dengue fever, a potentially severe and life-threatening illness that occurs mainly in tropical and subtropical regions. The virus exists as four distinct serotypes (DENV-1 to DENV-4), each capable of causing disease. Infection with one serotype provides lifelong immunity to that specific serotype but not to the others, leading to the possibility of sequential infections that can result in more severe disease outcomes, such as dengue hemorrhagic fever or dengue shock syndrome. The disease burden is significant, with hundreds of millions of cases worldwide annually, making dengue a major global public health concern.
+Dengue virus (DENV) is a mosquito-borne RNA virus that belongs to the *Flaviviridae* family. It is transmitted primarily by *Aedes aegypti* and *Aedes albopictus* mosquitoes and is responsible for dengue fever, a potentially severe and life-threatening illness that occurs mainly in tropical and subtropical regions. The virus exists as four distinct serotypes (DENV-1 to DENV-4), each capable of causing disease. Infection with one serotype provides lifelong immunity to that specific serotype but not to the others, leading to the possibility of sequential infections that can result in more severe disease outcomes, such as dengue hemorrhagic fever or dengue shock syndrome. The disease burden is significant, with hundreds of millions of cases worldwide annually, making dengue a major global public health concern.
 
 ### Scope & History
 
-Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). It is the third flavivirus-focused GLUE project family developed by the Gifford Lab (after HCV-GLUE and Flaviviridae-GLUE). 
-
-Extension projects are being developed at **[CERI](https://ceri.org.za/)** with a primary focus on the molecular epidemiology aspects of DENV genomics. 
+Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). It is the third flavivirus-focused GLUE project family developed by the Gifford Lab (after HCV-GLUE and Flaviviridae-GLUE). Extension projects are being developed at **[CERI](https://ceri.org.za/)** with a primary focus on the molecular epidemiology aspects of DENV genomics. 
 
 ### Features
 
@@ -139,6 +137,17 @@ It represents the fifth flavivirus-focused project family developed so far.
 * * * * *
 
 ## Zika-GLUE
+
+### Background
+
+Zika virus (ZIKV) is a mosquito-borne RNA virus from the *Flaviviridae* family, primarily transmitted by *Aedes aegypti* and *Aedes albopictus* mosquitoes. First identified in Uganda in 1947, Zika remained relatively obscure until a series of large outbreaks in the 2010s, notably in the Americas, highlighted its public health impact. Zika infection often causes mild symptoms, such as fever, rash, joint pain, and conjunctivitis. However, during the 2015-2016 epidemic, the virus was linked to severe complications, particularly microcephaly and other congenital abnormalities in newborns, as well as Guillain-Barré syndrome in adults. ZIKV can also be transmitted sexually and from mother to fetus, adding complexity to its epidemiology.
+
+### Features
+
+-   M49 schema extension (for country/region standardization)
+-   Genotyping tools (MLCA-based assignment of genotypes and lineages)
+-   Variant calling (AA substitutions)
+-   NCBI extension project incorporates all WNV sequences in GenBank
 
 Zika-GLUE is currently under construction.
 
