@@ -108,7 +108,7 @@ It represents the fourth flavivirus-focused project family developed by the Giff
 
 | **Property** | Description |
 | --- | --- |
-| **Virus** | Yellow Fever Virus |
+| **Scope** | Yellow Fever Virus |
 | **Development Period** | 2023-2024 |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
@@ -145,7 +145,7 @@ It represents the fifth flavivirus-focused project family developed in the Giffo
 
 | **Property** | Description |
 | --- | --- |
-| **Virus** | West Nile virus (WNV) |
+| **Scope** | West Nile virus (WNV) |
 | **Development Period** | 2023-2024 |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
