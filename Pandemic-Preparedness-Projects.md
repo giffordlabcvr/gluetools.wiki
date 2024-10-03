@@ -1,6 +1,10 @@
 ## Background
 
-A WHO tool distinguishes which diseases pose the greatest public health risk due to their epidemic potential and/or whether there is no or insufficient countermeasures. At present, the priority viruses are:
+Pandemic preparedness in the context of viruses is a critical global priority, as viral outbreaks can quickly escalate into pandemics with devastating public health, social, and economic consequences. A key aspect of preparedness involves robust surveillance systems for early detection of emerging or re-emerging viruses, allowing for rapid response to contain their spread. Genomic technologies play a central role in this effort by enabling the real-time sequencing and analysis of viral genomes, providing critical information on virus transmission, mutation rates, and evolutionary dynamics. By characterizing viral genetic diversity, scientists can identify potential pandemic threats, monitor viral adaptation to new hosts, and detect the emergence of drug-resistant strains. This genomic information is also essential for guiding vaccine development, identifying antigenic drift or shift in viruses like influenza, and ensuring vaccines are updated accordingly to maintain efficacy.
+
+Genomics resources for viruses are fundamental to pandemic preparedness, providing the infrastructure for collecting, analyzing, and sharing viral sequence data globally. GLUE resources can facilitate the open exchange of viral genomic data, promoting collaboration across research institutions and public health organizations.
+
+At present, the World Health Organisation (WHO) priority viruses are:
 
 -   SARS-CoV2
 -   Crimean-Congo haemorrhagic fever virus
