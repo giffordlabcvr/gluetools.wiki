@@ -76,6 +76,9 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 5. **Extensible Platform**: Flavivirus-GLUE is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
 6. **Reproducible Workflows**: Designed to ensure reproducibility, Flavivirus-GLUE provides a platform for sharing standardised analyses, allowing for collaboration and transparent research practices.
 
+## Extensions
+
+**Flavivirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE)**, which extends Flavivirus-GLUE through the incorporation of endogenous flaviviral elements.
 
 ### Core Project Overview
 
@@ -111,6 +114,11 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 4. **Customizable Comparative Genomics Tools**: Researchers can perform customizable genomic analyses, such as evolutionary studies, phylogenetic reconstruction, and genome feature comparisons, tailored to their specific research questions.
 5. **Extensible Platform**: The resource is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
 6. **Reproducible Workflows**: Designed to ensure reproducibility, Hepadnavirus-GLUE enables users to save and share their analyses, allowing for collaboration and transparent research practices.
+
+## Extensions
+
+**Hepadnavirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Hepadnavirus-GLUE-EVE](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE)**, which extends Hepadnavirus-GLUE through the incorporation of endogenous hepadnaviral elements.
+
 
 ### Core Project Overview
 
