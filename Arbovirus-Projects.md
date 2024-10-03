@@ -13,6 +13,12 @@ This page provides a comprehensive list of GLUE projects so far developed for **
 
 ## CHIKV-GLUE
 
+# Background
+
+Chikungunya virus (CHIKV) is a mosquito-borne RNA virus from the *Togaviridae* family, primarily transmitted to humans by *Aedes aegypti* and *Aedes albopictus* mosquitoes. First identified during an outbreak in Tanzania in 1952, CHIKV is now globally distributed, with significant outbreaks in Africa, Asia, the Americas, and Europe. Chikungunya fever, the disease caused by CHIKV, is characterized by sudden onset of fever, severe joint pain, muscle aches, rash, and headache. While the disease is rarely fatal, joint pain can persist for months or even years in some cases, severely affecting the quality of life for those affected.
+
+# Scope & History
+
 CHIKV-GLUE provides a broad foundation for comparative genomics studies of chikungunya virus (CHIKV).
 
 ### Features
