@@ -74,3 +74,8 @@ Projects are grouped into subsets as follows:
 
 * * * * *
 
+## Host Gene Projects
+
+-   Interferon Lambda: [IFNL-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Host-Gene-Projects#IFNL-GLUE)
+
+
