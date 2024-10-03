@@ -21,3 +21,13 @@
 6. **[[Virus Family-Level Projects]]**
 7. **[Retroviruses](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)**
 8. **[Pandemic Preparedness](https://github.com/giffordlabcvr/gluetools/wiki/Pandemic-Preparedness-Projects)**
+
+## GLUE Themes
+
+1. **[[Open Science]]**
+2. **[[Reproducibility]]**
+3. **[[Decentralised Networks]]**
+4. **[[Transparency]]**
+
+
+
