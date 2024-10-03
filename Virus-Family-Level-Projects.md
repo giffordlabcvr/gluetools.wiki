@@ -49,7 +49,7 @@ Beyond their role as pathogens, parvoviruses are also **next-generation therapeu
 | **Status** | Mature. Actively being developed |
 | **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki) |
 
-## Extensions
+### Extensions
 
 **Parvovirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)**, which extends Parvovirus-GLUE through the incorporation of endogenous parvoviral elements.
 
@@ -87,7 +87,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 | **Status** | Mature. Not currently being developed |
 | **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki) |
 
-## Extensions
+### Extensions
 
 **Flavivirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE)**, which extends Flavivirus-GLUE through the incorporation of endogenous flaviviral elements.
 
@@ -126,7 +126,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 | **Status** | Mature. Actively being developed |
 | **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Hepadnavirus-GLUE/wiki) |
 
-## Extensions
+### Extensions
 
 **Hepadnavirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Hepadnavirus-GLUE-EVE](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE)**, which extends Hepadnavirus-GLUE through the incorporation of endogenous hepadnaviral elements.
 
@@ -139,7 +139,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 CRESS-GLUE is a specialized resource designed to support the comparative genomic analysis of circular Rep-encoding single-stranded DNA (CRESS DNA) viruses (phylum Cressdnaviricota), developed using the [GLUE software framework](https://github.com/giffordlabcvr/gluetools).
 
 
-## Core Project Overview
+### Core Project Overview
 
 | **Virus** | CRESS DNA Viruses (phylum Cressdnaviricota) |
 | --- | --- |
