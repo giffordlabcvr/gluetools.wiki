@@ -100,9 +100,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 5. **Extensible Platform**: The resource is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
 6. **Reproducible Workflows**: Designed to ensure reproducibility, Hepadnavirus-GLUE enables users to save and share their analyses, allowing for collaboration and transparent research practices.
 
-**Note**: Those specifically interested in **HBV** may want to investigate [**HBV-GLUE**](https://github.com/giffordlabcvr/HBV-GLUE) and [**NCBI-HBV-GLUE**](https://github.com/giffordlabcvr/NCBI-HBV-GLUE). This family of GLUE projects was developed specifically for HBV and incorporates a **graphical user interface (GUI)** ([**HBV-GLUE-WEB**](https://github.com/giffordlabcvr/HBV-GLUE-WEB)), which allows users to browse and interrogate the underlying GLUE database via a web browser. The University of Glasgow hosts a web instance of the [**GUI version of HBV-GLUE**](http://hbv-glue.cvr.gla.ac.uk/).
-
-
+### Core Project Overview
 
 | **Virus** | Hepadnaviruses (family *Hepadnaviridae*) |
 | --- | --- |
