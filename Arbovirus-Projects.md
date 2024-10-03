@@ -121,7 +121,7 @@ The virus's ability to spread via bird migration and its adaptability in mosquit
 ### Scope & History
 
 WNV-GLUE provides a broad foundation for comparative genomics studies of West Nile virus (WNV).
-It represents the fifth flavivirus-focused project family developed so far.
+It represents the fifth flavivirus-focused project family developed in the Gifford Lab (after HCV-GLUE, Flaviviridae-GLUE, Dengue-GLUE, and YFV-GLUE).
 
 ### Features
 
