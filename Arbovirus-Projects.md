@@ -81,8 +81,14 @@ Extension projects are being developed at **[CERI](https://ceri.org.za/)** with 
 YFV-GLUE
 -----------
 
+### Description
+
+Yellow fever virus (YFV) is a mosquito-borne RNA virus that belongs to the *Flaviviridae* family and is the causative agent of yellow fever, a severe viral hemorrhagic disease. It is primarily transmitted by *Aedes aegypti* mosquitoes, with monkeys serving as the main reservoir in sylvatic (jungle) cycles. The virus is endemic in tropical regions of Africa and South America, where periodic outbreaks can lead to significant mortality. Symptoms of yellow fever range from mild flu-like illness to severe jaundice, bleeding, and organ failure, with high fatality rates in severe cases. Despite the availability of a highly effective vaccine, yellow fever remains a public health threat due to low vaccination coverage, increasing urbanization, and the expanding range of mosquito vectors.
+
+### Scope & History
+
 YFV-GLUE provides a broad foundation for comparative genomics studies of yellow fever virus (YFV).
-It represents the fourth flavivirus-focused project family developed so far.
+It represents the fourth flavivirus-focused project family developed by the Gifford Lab (after HCV-GLUE, Flaviviridae-GLUE, and Dengue-GLUE). Extension projects are being developed at **[CERI](https://ceri.org.za/)** with a primary focus on the molecular epidemiology aspects of DENV genomics. 
 
 ### Features
 
