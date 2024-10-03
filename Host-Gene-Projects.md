@@ -1,6 +1,6 @@
 ## IFNL-GLUE
 
-First full project build focussed on a host gene.
+Interferon Lambda gene family.
 
 ### Features
 
