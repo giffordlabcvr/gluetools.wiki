@@ -4,16 +4,16 @@ The tutorial covers most of the key aspects of using the interpreter, interspers
 
 In this tutorial we will use the [example GLUE project](http://glue-tools.cvr.gla.ac.uk/#exampleProject) so you should download and build this project if you have not already done so.
 
-1.  Mode navigation
-2.  Automatic command completion
-3.  Example commands: Data query
-4.  Command syntax
-5.  Example commands: Sequence analysis
-6.  Command history and other useful keystrokes
-7.  Example commands: Exporting alignments
-8.  Mode wrapping
-9.  Console options
-10. Next steps
+- [Mode navigation](#mode-navigation)
+- [Automatic command completion](#automatic-command-completion)
+- [Example commands: Data query](#example-commands-data-query)
+- [Command syntax](#command-syntax)
+- [Example commands: Sequence analysis](#example-commands-sequence-analysis)
+- [Command history and other useful keystrokes](#command-history-and-other-useful-keystrokes)
+- [Example commands: Exporting alignments](#example-commands-exporting-alignments)
+- [Mode wrapping](#mode-wrapping)
+- [Console options](#console-options)
+- [Next steps](#next-steps)
 
 ### Mode navigation
 
