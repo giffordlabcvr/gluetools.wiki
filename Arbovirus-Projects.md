@@ -34,7 +34,7 @@ CHIKV-GLUE provides a broad foundation for comparative genomics studies of chiku
 -   M49 schema extension (for country/region standardization)
 -   Genotyping tools (MLCA-based assignment of genotypes and lineages)
 -   Variant calling (AA substitutions)
--   NCBI extension project incorporates all CHIKV sequences in GenBank
+-   Incorporates all CHIKV sequences in GenBank
 
 ### Core Project Overview
 
