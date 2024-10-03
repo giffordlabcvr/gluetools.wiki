@@ -1,4 +1,10 @@
-# Contents
+## Background
+
+Hepatitis viruses are a diverse group of pathogens that primarily affect the liver, leading to inflammation and a range of clinical outcomes, including acute and chronic liver disease, cirrhosis, and hepatocellular carcinoma. The main types of hepatitis viruses include hepatitis A virus (HAV), hepatitis B virus (HBV), hepatitis C virus (HCV), hepatitis D virus (HDV), and hepatitis E virus (HEV). Each virus has distinct transmission routes, with HAV and HEV primarily spread through contaminated food and water, while HBV, HCV, and HDV are transmitted through blood and bodily fluids. The global burden of hepatitis virus infections is significant, with millions of people affected worldwide, particularly in regions with inadequate healthcare infrastructure, increasing the risk of severe liver complications and posing substantial public health challenges.
+
+Control and prevention strategies for hepatitis viruses are critical in mitigating their impact on global health. Vaccination is effective for hepatitis A and B, significantly reducing the incidence of these infections in vaccinated populations. For hepatitis C, antiviral therapies have advanced significantly, with direct-acting antivirals achieving high cure rates in infected individuals. Despite these advancements, many hepatitis virus infections remain undiagnosed and untreated, particularly in low-resource settings. Continued research is essential to enhance understanding of hepatitis viruses, their epidemiology, and the development of new diagnostic tools and therapeutic options. By improving awareness and access to care, public health initiatives can address the growing challenge of hepatitis virus infections, ultimately reducing the burden of liver disease globally.
+
+## Contents
 
 This page provides a comprehensive list of GLUE projects developed for viruses that cause hepatitis in humans:
 
