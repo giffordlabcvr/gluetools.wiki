@@ -11,6 +11,8 @@ Effective surveillance, prevention, and treatment strategies are essential for m
 
 ## Flu-GLUE
 
+This page provides a comprehensive list of GLUE projects developed for **respiratory viruses** in the [Gifford Lab]():
+
 Flu-GLUE is a sequence-oriented resource for comparative genomic analysis of influenza viruses, developed using the GLUE software framework. It provides a freely accessible, public-facing platform that offers a phylogenetically-structured collection of all publicly available influenza sequence data.
 
 Sequence data are richly annotated with gene features and isolate-associated information. Flu-GLUE also contains reference sequences for all influenzavirus species and subtypes, multiple sequence alignments, and clade defintions for all influenza virus segments.
