@@ -12,11 +12,13 @@ This page provides a comprehensive list of GLUE projects so far developed in the
 
 ## Parvovirus-GLUE
 
+### Background
+
 Parvoviruses are a diverse group of small, non-enveloped DNA viruses that infect a wide variety of animal species, including many that are of significant medical and veterinary importance. The parvovirus family encompasses **numerous pathogens** affecting humans and domesticated animals, causing diseases such as [canine parvoviral enteritis](https://www.vet.cornell.edu/departments-centers-and-institutes/baker-institute/our-research/canine-parvovirus) and [parvovirus B19](https://www.cdc.gov/parvovirusb19/).
 
 Beyond their role as pathogens, parvoviruses are also **next-generation therapeutic tools**. One group - the **adeno-associated viruses (AAVs)** - have been successfully developed as **[gene therapy vectors](https://doi.org/10.1038/s41573-019-0012-9)** and are at the forefront of advancements in human gene therapy.
 
-### Key Features
+### Features
 
 1.  **Comprehensive Genomic Database**: Parvovirus-GLUE integrates a curated collection of parvovirus genome sequences from various species, providing a robust foundation for comparative genomics research.
 
@@ -85,7 +87,22 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 ## Hepadnavirus-GLUE
 
+### Background
+
 **[Hepadnaviruses](https://viralzone.expasy.org/9)** (family *Hepadnaviridae*) are a family of small, enveloped DNA viruses. They are unique among DNA viruses due to their replication process, which involves reverse transcription, a step more commonly associated with retroviruses. The most well-known member of this family is the hepatitis B virus (HBV), which causes hepatitis B in humans. HBV is estimated to infect ~300 million people worldwide, causing substantial morbidity and mortality. Recent studies have revealed that hepadnaviruses infect a diverse range of vertebrate species, ranging from fish to mammals. They are associated with disease in many of these species. 
+
+### Features
+
+1. **Comprehensive Genomic Database**: Hepadnavirus-GLUE provides a robust foundation for comparative genomics research. It integrates a curated collection of hepadnavirus sequences from all known species, and can be extended to incorporate sequences from endogenous hepadnaviruses.
+2. **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
+3. **Relational Data Structure**: The GLUE framework links sequences with complex metadata, allowing for rich, context-driven queries and analyses while minimizing manual pre-processing of datasets.
+4. **Customizable Comparative Genomics Tools**: Researchers can perform customizable genomic analyses, such as evolutionary studies, phylogenetic reconstruction, and genome feature comparisons, tailored to their specific research questions.
+5. **Extensible Platform**: The resource is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
+6. **Reproducible Workflows**: Designed to ensure reproducibility, Hepadnavirus-GLUE enables users to save and share their analyses, allowing for collaboration and transparent research practices.
+
+**Note**: Those specifically interested in **HBV** may want to investigate [**HBV-GLUE**](https://github.com/giffordlabcvr/HBV-GLUE) and [**NCBI-HBV-GLUE**](https://github.com/giffordlabcvr/NCBI-HBV-GLUE). This family of GLUE projects was developed specifically for HBV and incorporates a **graphical user interface (GUI)** ([**HBV-GLUE-WEB**](https://github.com/giffordlabcvr/HBV-GLUE-WEB)), which allows users to browse and interrogate the underlying GLUE database via a web browser. The University of Glasgow hosts a web instance of the [**GUI version of HBV-GLUE**](http://hbv-glue.cvr.gla.ac.uk/).
+
+
 
 | **Virus** | Hepadnaviruses (family *Hepadnaviridae*) |
 | --- | --- |
