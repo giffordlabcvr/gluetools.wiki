@@ -1,14 +1,12 @@
 ## Overview
 
-* * * * *
-
 Arboviruses, or arthropod-borne viruses, represent a diverse group of pathogens transmitted to humans and animals primarily through the bites of infected arthropods, such as mosquitoes and ticks. These viruses are responsible for a range of diseases, some of which can result in severe morbidity and mortality. The public health significance of arboviral diseases has escalated due to factors such as climate change, urbanization, and globalization, which enhance the geographic distribution and transmission risk of these viruses.
 
 The increasing incidence of arboviral diseases necessitates robust surveillance and control measures to mitigate their impact on public health. Effective strategies include vector control initiatives, personal protective measures, and the development of vaccines, with successful vaccines available for certain arboviruses like yellow fever. Research is crucial for developing innovative approaches to control arboviral diseases and addressing the challenges they pose to global health.
 
-## Contents
-
 * * * * *
+
+## Contents
 
 This page provides a comprehensive list of GLUE projects developed for **arboviruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
 
@@ -19,9 +17,9 @@ This page provides a comprehensive list of GLUE projects developed for **arbovir
 -   Zika virus: [Zika-GLUE](#Zika-GLUE)
 -   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
 
-## CHIKV-GLUE
-
 * * * * *
+
+## CHIKV-GLUE
 
 ### Background
 
