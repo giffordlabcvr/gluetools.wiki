@@ -32,14 +32,14 @@ Infection with RABV can occur in all species of mammal, but up to 99% of human r
 RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome sequence data along evolutionary lines. RABV-GLUE aims to leverage new and existing RABV sequences in order to improve our understanding of the epidemiology and pathology of RABV.
 
 
-### Features
+#### Features
 
 -   An [analysis tool](http://rabv-glue.cvr.gla.ac.uk/#rabvFastaAnalysis) providing genotyping, analysis and visualisation of submitted FASTA sequences.
 -   A database of RABV [sequences](http://rabv-glue.cvr.gla.ac.uk/#/project/alignment/AL_MASTER) and metadata from NCBI, updated daily and arranged into major and minor [clades](http://rabv-glue.cvr.gla.ac.uk/#/project/alignment).
 -   Pre-built multiple-sequence alignments of NCBI sequences, which may be downloaded in user-defined sections.
     
 
-### Core Project Overview
+#### Core Project Overview
 
 | **Virus** | Rabies virus (RABV) |
 | --- | --- |
@@ -51,7 +51,7 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 | **Repository/Access** | Online: [CVR Website](http://rabv-glue.cvr.gla.ac.uk/), Offline: ([GitHub Link](https://github.com/giffordlabcvr/RABV-GLUE)) |
 | **Status** | Mature. Not currently being developed |
 
-### Extension Projects
+#### Extension Projects
 
 -   **[NCBI-RABV-GLUE](https://github.com/giffordlabcvr/NCBI-RABV-GLUE)**: Adds all GenBank sequences. 
 
