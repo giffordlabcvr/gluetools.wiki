@@ -15,11 +15,11 @@ These include resources developed for:
 -   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
 
 
-
-
-### RABV-GLUE
-
 * * * * *
+
+## RABV-GLUE
+
+
 
 ### Background
 
