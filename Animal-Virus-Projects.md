@@ -53,10 +53,12 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 
 -   **[NCBI-RABV-GLUE](https://github.com/giffordlabcvr/NCBI-RABV-GLUE)**: Adds all GenBank sequences. 
 
-
-### BTV-GLUE
-
 * * * * * 
+
+
+## BTV-GLUE
+
+
 
 ### Background
 
