@@ -1,14 +1,12 @@
 ## Overview
 
-* * * * *
-
 Animal viruses encompass a diverse array of pathogens that infect wildlife and livestock, leading to significant health impacts, economic losses, and challenges in veterinary medicine and wildlife conservation. This category includes various virus families, such as Herpesviridae, Paramyxoviridae, and Orthomyxoviridae, which cause diseases in domesticated animals like cattle, pigs, and poultry, as well as in wildlife species. Notable examples include foot-and-mouth disease virus (FMDV) in cloven-hoofed animals, and rabies virus in mammals. The transmission of these viruses often occurs through direct contact, contaminated environments, or vectors, with wildlife acting as reservoirs for some pathogens, facilitating cross-species transmission and introducing diseases into livestock populations.
 
 The impact of animal viruses on public health, food security, and biodiversity is substantial. Outbreaks of viral diseases can lead to severe economic repercussions in the agriculture sector, with implications for livestock production, trade, and food supply. Additionally, some animal viruses, such as zoonotic viruses, have the potential to spill over into human populations, posing emerging infectious disease risks. Effective surveillance, vaccination, and biosecurity measures are crucial for managing animal viral diseases, with ongoing research focusing on understanding virus-host interactions, transmission dynamics, and the development of vaccines and therapeutics. By addressing these challenges, public health and veterinary initiatives can mitigate the impact of animal viruses on wildlife and livestock, ultimately contributing to global health security and agricultural sustainability.
 
-### Contents
-
 * * * * *
+
+## Contents
 
 This page lists **animal virus**-focused GLUE projects developed in the [Gifford lab](https://github.com/giffordlabcvr).
 These include resources developed for:
