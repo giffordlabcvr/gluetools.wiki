@@ -39,7 +39,7 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 -   Pre-built multiple-sequence alignments of NCBI sequences, which may be downloaded in user-defined sections.
     
 
-#### Core Project Overview
+### Core Project Overview
 
 | **Virus** | Rabies virus (RABV) |
 | --- | --- |
@@ -51,7 +51,7 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 | **Repository/Access** | Online: [CVR Website](http://rabv-glue.cvr.gla.ac.uk/), Offline: ([GitHub Link](https://github.com/giffordlabcvr/RABV-GLUE)) |
 | **Status** | Mature. Not currently being developed |
 
-#### Extension Projects
+### Extension Projects
 
 -   **[NCBI-RABV-GLUE](https://github.com/giffordlabcvr/NCBI-RABV-GLUE)**: Adds all GenBank sequences. 
 
