@@ -4,6 +4,8 @@ Arboviruses, or arthropod-borne viruses, represent a diverse group of pathogens 
 
 The increasing incidence of arboviral diseases necessitates robust surveillance and control measures to mitigate their impact on public health. Effective strategies include vector control initiatives, personal protective measures, and the development of vaccines, with successful vaccines available for certain arboviruses like yellow fever. Research is crucial for developing innovative approaches to control arboviral diseases and addressing the challenges they pose to global health.
 
+* * * * *
+
 ## Contents
 
 This page provides a comprehensive list of GLUE projects developed for **arboviruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
