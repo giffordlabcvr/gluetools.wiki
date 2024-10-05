@@ -36,4 +36,4 @@ GLUE projects can be hosted in public repositories, making research findings and
 
 By adhering to these open science principles, GLUE not only enhances the efficiency of genomic research but also contributes to the advancement of collaborative, transparent, and inclusive scientific practices.
 
-## Overview
+* * * * *
