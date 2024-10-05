@@ -1,3 +1,7 @@
+Welcome to the **GLUE** User Guide!
+
+## Overview
+
 GLUE is a data-centric bioinformatics environment for virus sequence data, with a focus on variation, evolution and sequence interpretation
 
 -   Stored virus nucleotide sequences are organised along evolutionary lines
