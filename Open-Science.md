@@ -1,5 +1,4 @@
-Open Science
-------------
+## Open Science
 
 The GLUE software framework embodies the principles of open science, promoting transparency, accessibility, and collaboration in scientific research. By leveraging modern technologies and practices, GLUE enhances the research ecosystem and aligns with the broader movement towards open science. Key themes include:
 
@@ -36,3 +35,5 @@ The collaborative aspects of GLUE are intertwined with GitHub, which serves as a
 GLUE projects can be hosted in public repositories, making research findings and data openly accessible. This transparency promotes the sharing of scientific knowledge and supports informed decision-making in policy and practice.
 
 By adhering to these open science principles, GLUE not only enhances the efficiency of genomic research but also contributes to the advancement of collaborative, transparent, and inclusive scientific practices.
+
+## Overview
