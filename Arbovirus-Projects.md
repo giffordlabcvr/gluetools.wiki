@@ -29,7 +29,7 @@ The virus's ability to spread rapidly in areas where its mosquito vectors are pr
 
 ### Scope & History
 
-CHIKV-GLUE provides a broad foundation for comparative genomics studies of chikungunya virus (CHIKV).
+CHIKV-GLUE provides a broad foundation for comparative genomics studies of chikungunya virus (CHIKV). Its development was initiated at [CERI](https://ceri.org.za/) in September 2023 and a mature version of the project was published 2 months later.  
 
 ### Features
 
