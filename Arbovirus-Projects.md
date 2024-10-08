@@ -72,12 +72,6 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 -   Variant calling (AA substitutions)
 -   NCBI extension project incorporates all DENV sequences in GenBank
 
-
-### Extension Projects
-
--   **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)**: Adds all GenBank sequences. 
-
-
 ### Core Project Overview
 
 | **Property** | Description |
@@ -91,6 +85,11 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE/wiki) |
+
+### Extension Layers
+
+-   **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)**: Adds all GenBank sequences. 
+
 
 * * * * *
 
@@ -130,7 +129,6 @@ It represents the fourth flavivirus-focused project family developed by the Giff
 
 ## WNV-GLUE
 
-
 ### Background
 
 West Nile virus (WNV) is a mosquito-borne RNA virus from the *Flaviviridae* family, primarily transmitted to humans through the bite of *Culex* mosquitoes. Birds serve as the main reservoir for the virus, with occasional spillover to humans and other mammals, particularly horses, acting as dead-end hosts. First identified in Uganda in 1937, WNV has since spread globally, with significant outbreaks occurring in North America, Europe, and parts of the Middle East. While most human infections are asymptomatic or cause mild flu-like symptoms, a small percentage of cases develop into severe neuroinvasive diseases such as encephalitis, meningitis, or acute flaccid paralysis, particularly in older adults or those with weakened immune systems.
@@ -139,8 +137,8 @@ The virus's ability to spread via bird migration and its adaptability in mosquit
 
 ### Scope & History
 
-WNV-GLUE provides a broad foundation for comparative genomics studies of West Nile virus (WNV).
-It represents the fifth flavivirus-focused project family developed in the Gifford Lab (after HCV-GLUE, Flaviviridae-GLUE, Dengue-GLUE, and YFV-GLUE).
+WNV-GLUE provides a broad foundation for comparative genomics studies of West Nile virus (WNV). It was developed at [CERI](https://ceri.org.za/) from May-July 2024, and represents the fifth flavivirus-focused project family developed in the Gifford Lab (after HCV-GLUE, Flaviviridae-GLUE, Dengue-GLUE, and YFV-GLUE).
+  
 
 ### Features
 
