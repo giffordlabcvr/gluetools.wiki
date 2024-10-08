@@ -137,7 +137,7 @@ The virus's ability to spread via bird migration and its adaptability in mosquit
 
 ### Scope & History
 
-WNV-GLUE provides a broad foundation for comparative genomics studies of West Nile virus (WNV). It was developed at [CERI](https://ceri.org.za/) from May-July 2024, and represents the fifth flavivirus-focused project family developed in the Gifford Lab (after [HCV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HCV-GLUE), [Flaviviridae-GLUE](#), [Dengue-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Dengue-GLUE), and [YFV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#YFV-GLUE)).
+WNV-GLUE provides a broad foundation for comparative genomics studies of West Nile virus (WNV). It was developed at [CERI](https://ceri.org.za/) from May-July 2024, and represents the fifth flavivirus-focused project family developed in the Gifford Lab (after [HCV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HCV-GLUE), [Flaviviridae-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Flavivirus-GLUE), [Dengue-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Dengue-GLUE), and [YFV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#YFV-GLUE)).
   
 
 ### Features
