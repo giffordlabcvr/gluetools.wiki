@@ -1,8 +1,4 @@
-### Enhancing Transparency in Comparative Genomics for Virus Outbreak and Pandemic Control: The Role of GLUE
-
 Transparency is a foundational principle in open science, crucial for ensuring that data, methods, and results in scientific research are accessible, reproducible, and reliable. In the field of comparative genomics, transparency is even more critical, as it plays a significant role in understanding genetic diversity, evolutionary relationships, and the genetic basis of traits across species. In the context of virus outbreak and pandemic control, the stakes are higher, and transparency-related issues can directly impact the global response to public health emergencies.
-
-This article explores the importance of transparency in comparative genomics, the challenges it faces in virus outbreak and pandemic control, and how the GLUE (Genealogical Lineage Understanding Engine) software framework can address these challenges effectively.
 
 ### The Importance of Transparency in Comparative Genomics
 
