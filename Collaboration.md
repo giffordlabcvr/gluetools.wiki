@@ -1,0 +1,1 @@
+Hosting of GLUE projects in an openly accessible online version control system (e.g., GitHub) provides a mechanism for managing their ongoing development by multiple collaborators, following practices established in the software industry. 
