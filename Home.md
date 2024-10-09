@@ -1,5 +1,4 @@
-Welcome to the GLUE User Guide!
-
+**Welcome to the GLUE User Guide!**
 
 <img src="images/glue-logo.png" align="right" alt="" width="280" />
 
