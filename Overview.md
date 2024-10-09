@@ -22,3 +22,5 @@ Under construction
 
 7.  **Collaboration Platforms**:\
     GLUE can serve as a collaborative platform where researchers can share data, analyses, and workflows. This fosters interdisciplinary collaboration, allowing teams to combine expertise and resources in tackling complex genomic research questions.
+
+* * * * *
