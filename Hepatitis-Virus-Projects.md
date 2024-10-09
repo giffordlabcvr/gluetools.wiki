@@ -39,7 +39,8 @@ HBV-GLUE addresses a key challenge to the development of HBV genomics resources:
 | **Main Objectives** | Genotyping, Drug Resistance Analysis |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Online: [CVR Website](http://hbv-glue.cvr.gla.ac.uk/), Offline: ([GitHub Link](https://github.com/giffordlabcvr/HBV-GLUE)) |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/HBV-GLUE)** |
+| **Online Access** | **[University of Glasgow CVR](http://hbv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
 
 
