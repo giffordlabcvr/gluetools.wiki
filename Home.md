@@ -27,7 +27,7 @@ Key Features of GLUE:
 Why Use GLUE?
 -------------
 
-GLUE empowers researchers by providing a standardized yet customizable platform for genomic analyses. It enhances collaboration within research teams, supports reproducibility in analyses, and enables integration with existing bioinformatics workflows. Whether you're working on comparative genomics, phylogenetic analysis, or custom data processing, GLUE offers the tools necessary to streamline your research.
+GLUE provides a standardized yet customizable platform for genomic analyses. It enhances collaboration within research teams, supports reproducibility in analyses, and enables integration with existing bioinformatics workflows. Whether you're working on comparative genomics, phylogenetic analysis, or custom data processing, GLUE offers the tools necessary to streamline your research.
 
 Getting Started
 ---------------
