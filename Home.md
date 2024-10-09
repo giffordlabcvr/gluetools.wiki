@@ -19,12 +19,6 @@ Key Features of GLUE:
 
 -   **Data and functionality can be quickly developed offline, then published as part of a web service.**
 
--   **Command Layer:** The heart of GLUE's functionality, the Command Layer allows users and client systems to interact seamlessly with the GLUE database. It supports a wide range of operations, such as adding, deleting, and modifying database objects, along with querying data using a flexible language.
-
--   **Module-Based Functionality:** GLUE offers extensive module-based capabilities, providing built-in functionalities that can be customized for specific projects. Users can import and normalize data from sources like NCBI and GenBank, compute new alignments, assign genotypes, and export data for external use. Modules also integrate popular bioinformatics tools, including BLAST, RAxML, and MAFFT, into your workflows.
-
--   **Scripting Layer:** For advanced users, the Scripting Layer enables the addition of custom logic to GLUE projects via JavaScript. This flexibility allows for dynamic project builds and analyses tailored to specific research questions.
-
 Why Use GLUE?
 -------------
 
