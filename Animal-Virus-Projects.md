@@ -46,7 +46,8 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 | **Main Objectives** | Genotyping, Drug Resistance Analysis |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Online: [CVR Website](http://rabv-glue.cvr.gla.ac.uk/), Offline: ([GitHub Link](https://github.com/giffordlabcvr/RABV-GLUE)) |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RABV-GLUE)** |
+| **Online Access** | **[University of Glasgow CVR](http://rabv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
 
 ### Extension Projects
@@ -82,7 +83,8 @@ BTV has a segmented genome composed of 10 double-stranded RNA segments, which en
 | **Main Objectives** | Genotyping, Drug Resistance Analysis |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Online: [CVR Website](http://btv-glue.cvr.gla.ac.uk/), Offline: ([GitHub Link](https://github.com/giffordlabcvr/BTV-GLUE)) |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/BTV-GLUE)** |
+| **Online Access** | **[University of Glasgow CVR](http://btv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
 
 
