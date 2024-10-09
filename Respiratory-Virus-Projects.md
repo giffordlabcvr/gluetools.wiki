@@ -28,7 +28,6 @@ Sequence data are richly annotated with gene features and isolate-associated inf
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/Flu-GLUE)** |
-| **Online Access** | **University of Glasgow CVR, (Discontinued)** |
 | **Status** | Mature. Currently being developed |
 
 
