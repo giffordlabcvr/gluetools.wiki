@@ -11,13 +11,13 @@ GLUE provides a framework for the development of sequence data-oriented 'project
 Key Features of GLUE:
 ---------------------
 
--   **Stored virus nucleotide sequences are organized along evolutionary lines.**
+-   Stored virus nucleotide sequences are organized along evolutionary lines.
 
--   **Common bioinformatics operations are supported as standard.**
+-   Common bioinformatics operations are supported as standard.
 
--   **The data schema and bioinformatics functionality can be customized and extended.**
+-   The data schema and bioinformatics functionality can be customized and extended.
 
--   **Data and functionality can be quickly developed offline, then published as part of a web service.**
+-   Data and functionality can be quickly developed offline, then published as part of a web service.
 
 Why Use GLUE?
 -------------
