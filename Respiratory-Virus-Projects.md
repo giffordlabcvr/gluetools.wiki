@@ -27,7 +27,8 @@ Sequence data are richly annotated with gene features and isolate-associated inf
 | **Main Objectives** | Comparative Genomics, Epidemiological Monitoring, Variation Analysis |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline: ([GitHub Link](https://github.com/giffordlabcvr/Flu-GLUE)) |
+| **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/Flu-GLUE)** |
+| **Online Access** | **University of Glasgow CVR, (Discontinued)** |
 | **Status** | Mature. Currently being developed |
 
 
