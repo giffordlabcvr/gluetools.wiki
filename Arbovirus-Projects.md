@@ -82,7 +82,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
 | **Data Sources** | NCBI, GISAID |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE)) |
+| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/Dengue-GLUE)** |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE/wiki) |
 
@@ -121,7 +121,7 @@ It represents the fourth flavivirus-focused project family developed by the Giff
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/YFV-GLUE)) |
+| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/YFV-GLUE)** |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | None Yet |
 
@@ -157,7 +157,7 @@ WNV-GLUE provides a broad foundation for comparative genomics studies of West Ni
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/WNV-GLUE)) |
+| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/WNV-GLUE)** |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | None Yet |
 
