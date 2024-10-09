@@ -2,11 +2,11 @@
 
 This page provides a comprehensive list of GLUE projects so far developed in the Gifford lab to focus on **virus families**:
 
--   Parvoviruses: [Parvovirus-GLUE](#Parvovirus-GLUE)
--   Flaviviruses: [Flavivirus-GLUE](#Flavivirus-GLUE)
--   Filoviruses: [Filovirus-GLUE](#Filovirus-GLUE)
--   Hepadnaviruses: [Hepadnavirus-GLUE](#Hepadnavirus-GLUE)
 -   CRESS DNA viruses: [CRESS-GLUE](#CRESS-GLUE)
+-   Filoviruses: [Filovirus-GLUE](#Filovirus-GLUE)
+-   Flaviviruses: [Flavivirus-GLUE](#Flavivirus-GLUE)
+-   Hepadnaviruses: [Hepadnavirus-GLUE](#Hepadnavirus-GLUE)
+-   Parvoviruses: [Parvovirus-GLUE](#Parvovirus-GLUE)
 
 * * * * *
 
@@ -90,6 +90,20 @@ The filoviruses (family *Filoviridae*) are enveloped, single-stranded RNA viruse
 ### Extensions
 
 **Filovirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Filovirus-GLUE-EVE](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE)**, which extends Filovirus-GLUE through the incorporation of endogenous filoviral elements.
+
+### Core Project Overview
+
+| **Virus** | Filoviruses (family *Filoviridae*) |
+| --- | --- |
+| **Development Period** | 2018-2022 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, RAXML |
+| **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Filovirus-GLUE)** |
+| **Status** | Mature. Not currently being developed |
+| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki) |
+
 
 * * * * *
 
