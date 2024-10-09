@@ -10,7 +10,7 @@
 1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
 2. **[[Command Line Interpreter]]**
 3. **[[Schema Extensions]]**
-4. **[Alignment Tree Concept](https://github.com/giffordlabcvr/gluetools/wiki/Alignment-Tree)**
+4. **[[Alignment Tree]]**
 5. **[[Variations]]**
 5. **[[Scripting Layer]]**
 
