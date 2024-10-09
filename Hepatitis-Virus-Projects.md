@@ -126,7 +126,7 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 | **Main Objectives** | Genotyping |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | [GitHub Link](https://github.com/giffordlabcvr/HEV-GLUE) |
+| **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/HEV-GLUE)** |
 | **Online Access** | **University of Glasgow CVR, (Discontinued)** |
 | **Status** | Mature. Not currently being developed |
 
