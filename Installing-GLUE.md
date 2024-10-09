@@ -1,4 +1,4 @@
-There are two alternative modes for installing command-line GLUE, Docker-based installation and Native installation.
+There are two alternative modes for installing command-line GLUE, [Docker-based](#Docker-based-installation) installation and [Native installation](#Native-installation).
 
 ## Docker-based installation
 
