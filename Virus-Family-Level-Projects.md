@@ -36,51 +36,6 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 
 * * * * *
 
-## Parvovirus-GLUE
-
-### Background
-
-Parvoviruses are a diverse group of small, non-enveloped DNA viruses that infect a wide variety of animal species, including many that are of significant medical and veterinary importance. The parvovirus family encompasses **numerous pathogens** affecting humans and domesticated animals, causing diseases such as **[canine parvoviral enteritis](https://www.vet.cornell.edu/departments-centers-and-institutes/baker-institute/our-research/canine-parvovirus)** and **[parvovirus B19](https://www.cdc.gov/parvovirusb19/)**.
-
-Beyond their role as pathogens, parvoviruses are also **next-generation therapeutic tools**. One group - the **adeno-associated viruses (AAVs)** - have been successfully developed as **[gene therapy vectors](https://doi.org/10.1038/s41573-019-0012-9)** and are at the forefront of advancements in human gene therapy.
-
-
-### Scope and History
-
-
-### Features
-
-1.  **Comprehensive Genomic Database**: Parvovirus-GLUE integrates a curated collection of parvovirus genome sequences from various species, providing a robust foundation for comparative genomics research.
-
-2.  **GLUE Framework Integration**: Built on the GLUE software framework, Parvovirus-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of parvoviruses. The GLUE framework links sequences with complex metadata, allowing for rich, context-driven queries and analyses. It supports customizable genomic analyses tailored to specific research questions, allowing flexibility in research design.
-
-3.  **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
-
-3.  **Standardization of the Virus Genome Coordinate Space**:  Parvovirus-GLUE includes fully-annotated reference sequences for all known parvovirus species, providing a robust foundation for comparative research. All sequences use the coordinate space of a chosen reference sequence, maintaining consistency across analyses. Alignments constructed at distinct taxonomic levels are linked via a common set of reference sequences, facilitating genomic comparisons.facilitating genomic comparisons.
-
-4.  **Built for Comparative Genomics**: Sequence data in Parvovirus-GLUE is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships more completely. Richly anotated reference sequences enable rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
-
-5.  **Efficient and Reproducible Data Management**: Parvovirus-GLUE enhances efficiency through the reuse of high-value data items, such as multiple sequence alignments, while ensuring reproducibility by providing a platform for sharing standardized analyses.
-
-### Core Project Overview
-
-| **Virus** | Parvoviruses (family *Parvoviridae*) |
-| --- | --- |
-| **Development Period** | 2018-2024 |
-| **Lead Developers** | Robert J. Gifford |
-| **Main Objectives** | Comparative genomics |
-| **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, RAXML |
-| **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Parvovirus-GLUE)** |
-| **Status** | Mature. Actively being developed |
-| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki) |
-
-### Extensions
-
-**[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)**, which extends Parvovirus-GLUE through the incorporation of endogenous parvoviral elements.
-
-* * * * *
-
 ## Filovirus-GLUE
 
 ### Background
@@ -184,3 +139,47 @@ Hepadnavirus-GLUE is a specialized resource designed to facilitate comparative a
 
 * * * * *
 
+## Parvovirus-GLUE
+
+### Background
+
+Parvoviruses are a diverse group of small, non-enveloped DNA viruses that infect a wide variety of animal species, including many that are of significant medical and veterinary importance. The parvovirus family encompasses **numerous pathogens** affecting humans and domesticated animals, causing diseases such as **[canine parvoviral enteritis](https://www.vet.cornell.edu/departments-centers-and-institutes/baker-institute/our-research/canine-parvovirus)** and **[parvovirus B19](https://www.cdc.gov/parvovirusb19/)**.
+
+Beyond their role as pathogens, parvoviruses are also **next-generation therapeutic tools**. One group - the **adeno-associated viruses (AAVs)** - have been successfully developed as **[gene therapy vectors](https://doi.org/10.1038/s41573-019-0012-9)** and are at the forefront of advancements in human gene therapy.
+
+
+### Scope and History
+
+
+### Features
+
+1.  **Comprehensive Genomic Database**: Parvovirus-GLUE integrates a curated collection of parvovirus genome sequences from various species, providing a robust foundation for comparative genomics research.
+
+2.  **GLUE Framework Integration**: Built on the GLUE software framework, Parvovirus-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of parvoviruses. The GLUE framework links sequences with complex metadata, allowing for rich, context-driven queries and analyses. It supports customizable genomic analyses tailored to specific research questions, allowing flexibility in research design.
+
+3.  **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
+
+3.  **Standardization of the Virus Genome Coordinate Space**:  Parvovirus-GLUE includes fully-annotated reference sequences for all known parvovirus species, providing a robust foundation for comparative research. All sequences use the coordinate space of a chosen reference sequence, maintaining consistency across analyses. Alignments constructed at distinct taxonomic levels are linked via a common set of reference sequences, facilitating genomic comparisons.facilitating genomic comparisons.
+
+4.  **Built for Comparative Genomics**: Sequence data in Parvovirus-GLUE is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships more completely. Richly anotated reference sequences enable rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
+
+5.  **Efficient and Reproducible Data Management**: Parvovirus-GLUE enhances efficiency through the reuse of high-value data items, such as multiple sequence alignments, while ensuring reproducibility by providing a platform for sharing standardized analyses.
+
+### Core Project Overview
+
+| **Virus** | Parvoviruses (family *Parvoviridae*) |
+| --- | --- |
+| **Development Period** | 2018-2024 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, RAXML |
+| **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Parvovirus-GLUE)** |
+| **Status** | Mature. Actively being developed |
+| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki) |
+
+### Extensions
+
+**[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)**, which extends Parvovirus-GLUE through the incorporation of endogenous parvoviral elements.
+
+* * * * *
