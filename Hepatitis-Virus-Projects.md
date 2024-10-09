@@ -86,7 +86,8 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 | **Main Objectives** | Genotyping, Drug Resistance Analysis, Vaccine Development |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Online: [CVR Website](http://hcv-glue.cvr.gla.ac.uk/), Offline: ([GitHub Link](https://github.com/giffordlabcvr/HCV-GLUE)) |
+| **Offline Project** | [GitHub Link](https://github.com/giffordlabcvr/HCV-GLUE) |
+| **Online Access** | **[University of Glasgow CVR](http://hcv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
 
 HCV-GLUE can be extended with additional layers, openly available via GitHub, including:
@@ -124,7 +125,8 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 | **Main Objectives** | Genotyping |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Online: **University of Glasgow CVR, (Discontinued)**, Offline: ([GitHub Link](https://github.com/giffordlabcvr/HEV-GLUE)) |
+| **Offline Project** | [GitHub Link](https://github.com/giffordlabcvr/HEV-GLUE) |
+| **Online Access** | **University of Glasgow CVR, (Discontinued)** |
 | **Status** | Mature. Not currently being developed |
 
 
