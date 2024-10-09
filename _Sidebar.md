@@ -27,8 +27,9 @@
 
 1. **[[Open Science]]**
 2. **[[Reproducibility]]**
-3. **[[Decentralised Networks]]**
-4. **[[Transparency]]**
-5. **[[Containerisation]]**
+3. **[[Transparency]]**
+4. **[[Containerisation]]**
+5. **[[Collaboration]]**
 
+* * * * * 
 
