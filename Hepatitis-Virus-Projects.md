@@ -111,7 +111,7 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 
 ### Features
 
--   A curated database of NCBI HEV sequences, with metadata.
+-   A curated database of HEV sequences from NCBI Nucleotide (GenBank), with metadata.
 -   A curated database of HEV clades (genotypes, subtypes) and reference sequences.
 -   Curated multiple-sequence alignments for all the NCBI sequences assigned to each clade.
 -   An analysis tool supporting genotyping and interpretation of submitted consensus (FASTA) sequences.
