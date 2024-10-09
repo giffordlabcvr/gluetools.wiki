@@ -48,7 +48,7 @@ CHIKV-GLUE provides a broad foundation for comparative genomics studies of **chi
 | **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/CHIKV-GLUE)) |
+| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/CHIKV-GLUE)** |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | None Yet |
 
