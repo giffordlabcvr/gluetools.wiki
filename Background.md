@@ -1,4 +1,4 @@
-### The Data Deluge
+## The Data Deluge
 
 The broad-scale availability of virus sequence data is transforming the way that viruses are studied and monitored. With billions of bases generated from sequencing technologies, there is unprecedented potential for advancing knowledge in the field. Sequence data support critical functions, including:
 
@@ -8,11 +8,11 @@ The broad-scale availability of virus sequence data is transforming the way that
 
 Despite these advancements, it remains challenging for researchers to make productive use of this data. The complexity of the underlying data, the rapid accumulation of new genome sequences, and the fast pace of technological advances create significant hurdles.
 
-### Virus Databases
+## Virus Databases
 
 Virus databases are pivotal in enabling researchers to examine viral properties and epidemic patterns in innovative ways. These databases combine genomic data with other critical information, such as epidemiological data, to provide a more complete view of viral ecology and evolution. Sequencing data is particularly valuable as it not only captures the viral genetic code but also links closely to the evolutionary history of the virus, facilitating the tracking of viral lineages and mutation rates.
 
-### History of Sequence Databases
+## History of Sequence Databases
 
 The development of sequence databases has a rich history, beginning with early examples of highly sequenced viruses such as Influenza A virus and HIV-1. These viruses served as proving grounds for comparative and phylogenetic approaches, showcasing the potential of genomic analysis in understanding viral behavior.
 
@@ -22,7 +22,7 @@ The development of sequence databases has a rich history, beginning with early e
 
 Despite the advancements, many species-focused databases have been developed but often lack maintenance, leading to significant gaps in resources for viruses such as measles and respiratory syncytial virus (RSV). As sequencing technologies continue to advance, the need for well-maintained databases will only grow.
 
-### The Need for Specialized Systems
+## The Need for Specialized Systems
 
 Given the unique challenges posed by viruses, there is a pressing need for specialized systems like GLUE. Viruses exhibit greater diversity and higher mutation rates than other organisms, making it essential to have tailored approaches for their study. The rapid capacity for evolution among viruses not only complicates their management but also presents opportunities for real-time tracking of viral epidemics.
 
