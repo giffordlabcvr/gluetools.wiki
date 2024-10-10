@@ -1,6 +1,4 @@
-### Contextual Background
-
-#### The Data Deluge
+### The Data Deluge
 
 The broad-scale availability of virus sequence data is transforming the way that viruses are studied and monitored. With billions of bases generated from sequencing technologies, there is unprecedented potential for advancing knowledge in the field. Sequence data support critical functions, including:
 
@@ -10,7 +8,7 @@ The broad-scale availability of virus sequence data is transforming the way that
 
 Despite these advancements, it remains challenging for researchers to make productive use of this data. The complexity of the underlying data, the rapid accumulation of new genome sequences, and the fast pace of technological advances create significant hurdles.
 
-#### Virus Databases
+### Virus Databases
 
 Virus databases are pivotal in enabling researchers to examine viral properties and epidemic patterns in innovative ways. These databases combine genomic data with other critical information, such as epidemiological data, to provide a holistic view of viral behavior and evolution. Sequencing data is particularly valuable as it not only captures the viral genetic code but also links closely to the evolutionary history of the virus, facilitating the tracking of viral lineages and mutation rates.
 
