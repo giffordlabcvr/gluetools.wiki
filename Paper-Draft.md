@@ -5,6 +5,32 @@ Overview of GLUE
 
 GLUE (Genes Linked by Underlying Evolution) is a flexible software system designed specifically for virus genomics. It provides comprehensive tools for storing, managing, and analyzing genetic data related to infectious agents. In recent years, profound advances in DNA sequencing technologies have transformed biological research, enabling the generation of vast amounts of molecular sequence data at unprecedented speeds and low costs. However, the effective utilization of this data presents significant challenges. GLUE aims to bridge this gap by enabling researchers to efficiently harness the wealth of information embedded in molecular sequence data, facilitating comparative analysis of genes and genomes across a wide array of viral species.
 
+### The Transformative Power of Genomic Data in Virus Research
+
+The increasingly broad-scale availability of genomic data is revolutionizing the study and monitoring of viruses. Despite these advancements, genomics researchers continue to face significant challenges in efficiently sharing computational resources, especially in contexts involving rapid gene evolution, as is common in many viruses. These challenges arise from several factors, including the complexity of the underlying data, the rapid accumulation of new data (e.g., sequence data from new species and endogenous viral elements [EVEs]), and the swift pace of technological progress in genomics and related fields.
+
+To keep pace with these developments, it is crucial to develop scalable approaches for handling genomic data. These approaches must not only be capable of managing larger datasets but also facilitate collaboration among researchers working in different areas who use related data and domain knowledge. By doing so, we can maximize the collective benefits of genomic discoveries.
+
+### Challenges in Utilizing Virus Sequence Data for Comparative Analysis
+
+Virus sequence data hold immense potential for informing various aspects of virology, from within-host studies to population-level analyses. However, several operational challenges hinder their efficient use. The high mutation rates and genetic diversity of virus genomes complicate efforts to develop standardized bioinformatics approaches. These obstacles limit the ability to make meaningful comparisons between sequence datasets obtained from independent studies, which is crucial for a comprehensive understanding of viral evolution and transmission.
+
+### Advances in Sequencing Technologies and Their Implications
+
+Recent breakthroughs in the affordability and power of DNA sequencing methods have led to a rapid accumulation of virus sequence data from both human and animal infections. These datasets represent a valuable source of information, particularly when viral sequences are linked with additional data types, such as spatiotemporal or clinical information. Numerous studies have demonstrated the utility of viral sequence data for monitoring epidemic trends, tracing the origins of viral outbreaks, and estimating key epidemiological parameters, such as the rate and pattern of virus spread, viral population growth, and the minimum time between transmission events.
+
+### The Need for Scalable Data Analysis Frameworks
+
+The rise of new sequencing technologies has empowered even small research groups to generate massive sequence datasets at relatively low cost. As a result, virologists are increasingly tasked with handling, comparing, and extracting meaningful insights from millions of sequences. Historical or archival sequences can significantly enhance analyses, even if they are relatively few in number. Furthermore, sequence data collected in one context often provide valuable insights in different contexts, underlining the need for careful inclusion or exclusion of specific sequences based on research objectives.
+
+### Establishing Openly Accessible Resources for Comparative Genomics
+
+To address these challenges, there is a pressing need to develop computational frameworks that support openly accessible resources for the comparative genomic analysis of viruses. Such frameworks would enable researchers not only to reproduce existing analyses but also to build upon them, fostering a collaborative environment where shared insights and innovations drive forward the field of virology.
+
+
+
+
+
 ### Contextual Background
 
 #### The Data Deluge
