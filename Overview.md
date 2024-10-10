@@ -1,5 +1,4 @@
-**GLUE (Genes Linked by Underlying Evolution)** is a flexible software system for genomics. It provides comprehensive tools for storing, managing, and analyzing genetic data related to infectious agents. By leveraging advanced DNA sequencing technologies, GLUE aims to unlock the wealth of information embedded in molecular sequence data, facilitating comparative analysis of genes and genomes across various viral species.
-
+**GLUE (Genes Linked by Underlying Evolution)** is a flexible software system for genomics. It provides comprehensive tools for storing, managing, and analyzing genetic data. By leveraging advanced DNA sequencing technologies, GLUE aims facilitate comparative genomic analysis and unlock the wealth of information embedded in molecular sequence data
 
 ## What can GLUE be used for?
 
