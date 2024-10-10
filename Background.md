@@ -12,6 +12,14 @@ Despite these advancements, it remains challenging for researchers to make produ
 
 Virus databases are pivotal in enabling researchers to examine viral properties and epidemic patterns in innovative ways. These databases combine genomic data with other critical information, such as epidemiological data, to provide a more complete view of viral ecology and evolution. Sequencing data is particularly valuable as it not only captures the viral genetic code but also links closely to the evolutionary history of the virus, facilitating the tracking of viral lineages and mutation rates.
 
+## Types of Database-Associated Tools
+
+The tools associated with virus databases are essential for conducting comparative analyses of viral genomes. Key tools include:
+
+-   **Comparative Analysis Tools**: These tools enable researchers to perform pairwise and multiple sequence alignments, which are critical for understanding the genetic relationships between different viral strains. Alignments serve as the currency of most sequence analyses, allowing for the identification of patterns such as mutations and conserved motifs.
+
+-   **Phylogenetic Reconstruction**: Phylogenetic tree reconstruction tools facilitate the visualization of evolutionary relationships among viral strains, helping researchers understand how viruses evolve over time and in response to environmental pressures.
+
 ## History of Sequence Databases
 
 The development of sequence databases has a rich history, beginning with early examples of highly sequenced viruses such as Influenza A virus and HIV-1. These viruses served as proving grounds for comparative and phylogenetic approaches, showcasing the potential of genomic analysis in understanding viral behavior.
