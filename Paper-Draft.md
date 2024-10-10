@@ -9,7 +9,13 @@ GLUE (Genes Linked by Underlying Evolution) is a flexible software system design
 
 #### The Data Deluge
 
-The rapid accumulation of molecular sequence data, often referred to as the data deluge, poses both opportunities and challenges for researchers. Today, sequencing technologies can generate billions of bases in a single experiment, providing an extensive repository of genomic information. This unprecedented availability of data opens the door to groundbreaking discoveries in the fields of virology, epidemiology, and beyond. However, the sheer volume of data can be overwhelming, necessitating sophisticated tools and methodologies to extract meaningful insights.
+The broad-scale availability of virus sequence data is transforming the way that viruses are studied and monitored. With billions of bases generated from sequencing technologies, there is unprecedented potential for advancing knowledge in the field. Sequence data support critical functions, including:
+
+-   **Surveillance, Control, and Reporting**: Facilitating the monitoring of viral diseases and outbreaks.
+-   **Vaccine Development and Diagnostics**: Supporting the design and evaluation of vaccines and diagnostic tools.
+-   **Understanding Pathogenesis and Transmissibility**: Identifying factors influencing how viruses spread and cause disease.
+
+Despite these advancements, it remains challenging for researchers to make productive use of this data. The complexity of the underlying data, the rapid accumulation of new genome sequences, and the fast pace of technological advances create significant hurdles.
 
 #### Virus Databases
 
@@ -35,7 +41,9 @@ The tools associated with virus databases are essential for conducting comparati
 
 ### The Need for Specialized Systems
 
-Given the unique challenges posed by viruses, there is a pressing need for specialized systems like GLUE. Viruses exhibit greater diversity and higher mutation rates than other organisms, making it essential to have tailored approaches for their study. The rapid capacity for evolution among viruses not only complicates their management but also presents opportunities for real-time tracking of viral epidemics. A robust system like GLUE can enable researchers to analyze these dynamics more effectively.
+Given the unique challenges posed by viruses, there is a pressing need for specialized systems like GLUE. Viruses exhibit greater diversity and higher mutation rates than other organisms, making it essential to have tailored approaches for their study. The rapid capacity for evolution among viruses not only complicates their management but also presents opportunities for real-time tracking of viral epidemics.
+
+The complexity of viral genomes, particularly RNA virus genomes, serves as a reminder of the intricate ways these entities manipulate host cells for replication. To realize the full value of virus genome sequencing, sequence data should be processed within 'sequence-oriented resources' like GLUE. These scalable software systems encapsulate domain knowledge relevant to various analysis objectives, enabling researchers to work collaboratively across related fields of study.
 
 Unique Features of GLUE
 -----------------------
@@ -76,5 +84,3 @@ Conclusion
 ----------
 
 GLUE represents a transformative approach to handling viral genomic data, offering a unified environment for virus genomics that is critical for advancing research and public health monitoring. By leveraging a modular architecture and emphasizing data-centric design, GLUE equips researchers with the tools necessary to navigate the complexities of viral genomics effectively.
-
-* * * * * 
