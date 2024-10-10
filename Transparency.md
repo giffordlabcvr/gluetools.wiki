@@ -1,6 +1,6 @@
 Transparency is a foundational principle in open science, crucial for ensuring that data, methods, and results in scientific research are accessible, reproducible, and reliable. In the field of comparative genomics, transparency is even more critical, as it plays a significant role in understanding genetic diversity, evolutionary relationships, and the genetic basis of traits across species. In the context of virus outbreak and pandemic control, the stakes are higher, and transparency-related issues can directly impact the global response to public health emergencies.
 
-### The Importance of Transparency in Comparative Genomics
+## The Importance of Transparency in Comparative Genomics
 
 Transparency in comparative genomics ensures that data, methods, and results are open, reproducible, and credible. It plays a vital role in advancing research and maximizing the reliability of findings in the following ways:
 
@@ -11,7 +11,7 @@ Transparency in comparative genomics ensures that data, methods, and results are
 5.  **Collaboration and Innovation**: Open access to data and analysis tools fosters collaboration across disciplines, accelerating scientific discoveries.
 6.  **Informed Decision-Making**: Reliable genomic information supports decision-making in areas like personalized medicine, agriculture, and biotechnology.
 
-### Transparency-Related Issues in Virus Outbreak and Pandemic Control
+## Transparency-Related Issues in Virus Outbreak and Pandemic Control
 
 Despite the importance of transparency in comparative genomics, several issues can hinder its application in virus outbreak and pandemic control:
 
@@ -25,7 +25,7 @@ Despite the importance of transparency in comparative genomics, several issues c
 8.  **Misinformation and Miscommunication**: Misinterpretation of genomic data, if shared without context, can contribute to misinformation during an outbreak.
 9.  **Equitable Data Access**: Disparities in access to data between high-income and low-income countries limit participation in outbreak control efforts.
 
-### How GLUE Addresses Transparency-Related Issues
+## How GLUE Addresses Transparency-Related Issues
 
 GLUE offers a robust set of features that directly tackle these transparency-related challenges in virus outbreak and pandemic control, enhancing the use of comparative genomics in public health:
 
