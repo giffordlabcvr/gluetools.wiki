@@ -27,7 +27,7 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, RAXML |
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/CRESS-GLUE)) |
-| **Status** | Mature. Actively being developed |
+| **Status** | Mature. Not currently being developed |
 | **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/CRESS-GLUE/wiki) |
 
 ### Extensions
@@ -91,7 +91,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, RAXML |
 | **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE)** |
-| **Status** | Mature. Not currently being developed |
+| **Status** | Mature. Actively being developed |
 | **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki) |
 
 ### Extensions
