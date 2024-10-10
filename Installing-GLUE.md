@@ -430,3 +430,5 @@ To integrate RAxML into GLUE, load the XML file `gluetools/conf/gluetools-config
 ### Next steps
 
 If you are new to GLUE we strongly recommend downloading and building the [example GLUE project](http://glue-tools.cvr.gla.ac.uk/#exampleProject) as the next step.
+
+* * * * *
