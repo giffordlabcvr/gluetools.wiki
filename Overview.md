@@ -41,7 +41,7 @@ As the volume of genomic data continues to grow, the importance of robust, well-
 
 
 
-### What can GLUE be used for?
+## What can GLUE be used for?
 
 1.  **Research Projects**:\
     GLUE provides a powerful framework for managing and analyzing genomic data, enabling researchers to focus on specific biological questions and conduct comparative genomics studies across various viral genomes or other sequence data.
