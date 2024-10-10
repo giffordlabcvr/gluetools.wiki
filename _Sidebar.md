@@ -6,6 +6,14 @@
 3. **[[Installing GLUE]]**
 4. **[[Usage Overview]]**
 
+## GLUE Themes
+
+1. **[[Open Science]]**
+2. **[[Reproducibility]]**
+3. **[[Transparency]]**
+4. **[[Containerisation]]**
+5. **[[Collaboration]]**
+
 ## GLUE Concepts
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
@@ -26,13 +34,6 @@
 7. **[Retroviruses](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)**
 8. **[Pandemic Preparedness](https://github.com/giffordlabcvr/gluetools/wiki/Pandemic-Preparedness-Projects)**
 
-## GLUE Themes
-
-1. **[[Open Science]]**
-2. **[[Reproducibility]]**
-3. **[[Transparency]]**
-4. **[[Containerisation]]**
-5. **[[Collaboration]]**
 
 * * * * * 
 
