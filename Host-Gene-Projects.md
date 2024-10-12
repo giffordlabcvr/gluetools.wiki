@@ -18,11 +18,9 @@ Work on IFNL-GLUE began in October 2020. Pending release of an associated public
 | **Main Objectives** | Comparative genomics |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only (Private): ([GitHub Link](https://github.com/giffordlabcvr/IFNL-GLUE)) |
+| **Offline Access** | Offline only (Private): ([GitHub Link](https://github.com/giffordlabcvr/IFNL-GLUE)) |
+| **Online Access** | Not planned |
 | **Status** | Alpha Version |
 | **User Guide** | None Yet |
-
-
-* * * * *
 
 * * * * *
