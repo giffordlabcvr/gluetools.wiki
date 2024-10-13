@@ -51,7 +51,5 @@ Project descriptions have been grouped into subsets as follows:
 
 -   Endogenous Retroviruses: [ERVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#ERVdb)
 -   Lentiviruses: [Lentivirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Lentivirus-GLUE)
--   Deltaretroviruses: [Deltaretrovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Deltaretrovirus-GLUE)
--   Feline Leukemia Virus: [FeLV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#FeLV-GLUE)
 
 * * * * *
