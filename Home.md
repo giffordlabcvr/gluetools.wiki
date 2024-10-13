@@ -23,8 +23,8 @@ GLUE provides a framework for the development of sequence data-oriented 'project
 -   **Collaborative Project Management**: GLUE's tight integration with GitHub enables decentralized project development, allowing teams to work independently and merge data or analysis workflows when necessary.
 
 -   **Integrated Phylogenetics & Sequence Analysis**: Phylogenetic tree generation, sequence variation analyses, and metadata-driven querying provide powerful tools for evolutionary and epidemiological investigations, supported by standardized and custom datasets.
-Why Use GLUE?
--------------
+
+## Why Use GLUE?
 
 GLUE provides a standardized yet customizable platform for genomic analyses. It enhances collaboration within research teams, supports reproducibility in analyses, and enables integration with existing bioinformatics workflows. Whether you're working on comparative genomics, phylogenetic analysis, or custom data processing, GLUE offers the tools necessary to streamline your research.
 
