@@ -32,7 +32,6 @@
 5. **[Animal Viruses](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects)**
 6. **[[Virus Family-Level Projects]]**
 7. **[Retroviruses](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)**
-8. **[Pandemic Preparedness](https://github.com/giffordlabcvr/gluetools/wiki/Pandemic-Preparedness-Projects)**
 
 ## Reference Documentation
 
