@@ -44,7 +44,8 @@ The **GLUE software framework** is designed to address these reproducibility cha
 1.  **Data Management and Accessibility**
 
     -   **Centralized Data Repositories:** GLUE facilitates centralized storage of genomic data, allowing researchers to access standardized datasets easily, ensuring consistency in data quality.
-    -   **Version Control for Data:** The framework allows users to track changes in datasets over time, ensuring reproducibility with specific data versions.
+    -   **Version Control for Data:** GLUE projects can be hosted in an online version control system, such as **GitHub**. This allows users to track changes in datasets over time, ensuring reproducibility with specific data versions.
+
 2.  **Standardization of Analytical Methods**
 
     -   **Pre-defined Workflows:** GLUE offers pre-defined workflows for various analyses, promoting standardization across studies and reducing variability.
