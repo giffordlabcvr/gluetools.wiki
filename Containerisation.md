@@ -4,7 +4,7 @@ The flexible data model and command-driven architecture of GLUE make it well-sui
 
 ### Addressing Accessibility Challenges in Resource-Limited Regions
 
-Despite GLUE's capabilities, deploying bioinformatics tools in resource-limited regions presents significant challenges. The complexity of installing academic software, combined with often limited infrastructure, can hinder the implementation of genomic surveillance tools like GLUE. Without accessible software, researchers in these areas may struggle to participate in genomic epidemiology efforts and to leverage these tools for managing local health challenges.
+Deploying bioinformatics tools in resource-limited regions presents significant challenges. The complexity of installing academic software, combined with often limited infrastructure, can hinder the implementation of genomic surveillance tools like GLUE. Without accessible software, researchers in these areas may struggle to participate in genomic epidemiology efforts and to leverage these tools for managing local health challenges.
 
 ### How Docker Enhances GLUE's Accessibility
 
