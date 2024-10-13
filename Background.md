@@ -1,4 +1,4 @@
-## The Data Deluge
+## The Sequence Data Deluge
 
 The broad-scale availability of virus sequence data is transforming the way that viruses are studied and monitored. With billions of bases generated from sequencing technologies, there is unprecedented potential for advancing knowledge in the field. Sequence data support critical functions, including:
 
