@@ -1,12 +1,8 @@
-### Reproducibility in Open Science and Comparative Genomics
-
-* * * * *
+## Reproducibility in Open Science and Comparative Genomics
 
 **Reproducibility** is a fundamental principle of scientific research, essential for validating findings and ensuring the reliability of results. It refers to the ability of an independent researcher to achieve the same results using the same methods and data. In the context of **open science**, reproducibility takes on added significance, as the open sharing of data, methods, and protocols fosters transparency, collaboration, and trust in scientific findings. However, several challenges can complicate reproducibility, particularly in specialized fields like **comparative genomics**.
 
-### Challenges to Reproducibility in Comparative Genomics
-
-* * * * *
+## Challenges to Reproducibility in Comparative Genomics
 
 In comparative genomics, reproducibility is crucial for understanding evolutionary relationships, genetic variation, and functional genomics. However, the field faces several specific challenges:
 
@@ -35,9 +31,7 @@ In comparative genomics, reproducibility is crucial for understanding evolutiona
     -   **Environment and Dependencies:** Variability in computational environments can affect reproducibility, as different setups may yield different results even with the same code.
     -   **Lack of Version Control:** Without proper version control for software and scripts, it can be difficult to replicate analyses accurately.
 
-### The GLUE Software Framework and Reproducibility
-
-* * * * *
+## The GLUE Software Framework and Reproducibility
 
 The **GLUE software framework** is designed to address these reproducibility challenges in comparative genomics through various features and practices:
 
@@ -75,9 +69,7 @@ The **GLUE software framework** is designed to address these reproducibility cha
 
     -  **Accessible, Reproducible Alignments:** GLUE addresses several challenges related to multiple sequence alignments (MSAs). MSAs are foundational for many analyses but can be difficult to distribute, reuse, or ensure consistency due to format issues and undocumented changes. GLUE provides a robust solution that ensures alignments are reproducible, accessible, and well-documented.
 
-* * * * *
-
-### GLUE and Multiple Sequence Alignment Reproducibility
+## GLUE and Multiple Sequence Alignment Reproducibility
 
 
 1.  **Comprehensive Alignment Generation and Management**\
