@@ -66,7 +66,7 @@ GLUE's architecture allows for deployment within standard web servers, exposing 
 
 -   **Programmatic Services**: GLUE can be integrated into broader computational infrastructures as part of a microservices architecture, facilitating machine-to-machine interactions and supporting automated workflows in research and clinical settings.
 
-### Future Directions
+## Future Directions
 
 As the volume of genomic data continues to grow, the importance of robust, well-maintained databases and tools like GLUE will become increasingly evident. The potential for industrializing virus analysis as a service, alongside the monetization of these services, highlights the need for continuous innovation in bioinformatics resources.
 
