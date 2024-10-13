@@ -21,8 +21,8 @@ At present, the World Health Organisation (WHO) priority viruses are:
 
 This page provides a list of GLUE projects developed in the [Gifford Lab](https://github.com/giffordlabcvr) for these virus included on the WHO priority list:
 
--   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
--   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
+-   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
+-   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
 -   Lassa Virus: [Lassa-GLUE](#Lassa-GLUE)
 -   Zika Virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
 
