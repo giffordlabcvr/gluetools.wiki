@@ -1,6 +1,6 @@
 ### The Role of GLUE in Genomic Epidemiology
 
-GLUE (Genes Linked by Underlying Evolution) is a powerful framework for genomic analysis, designed to support the comparative study of viral genomes, facilitate genetic variation exploration, and provide tools for constructing phylogenetic relationships. Its flexible data model and command-driven architecture make it well-suited for public health applications, where precise genomic data analysis is critical for tracking pathogens, guiding therapeutic interventions, and informing epidemiological strategies.
+The flexible data model and command-driven architecture of GLUE make it well-suited for public health applications, where precise genomic data analysis is critical for tracking pathogens, guiding therapeutic interventions, and informing epidemiological strategies.
 
 ### Addressing Accessibility Challenges in Resource-Limited Regions
 
