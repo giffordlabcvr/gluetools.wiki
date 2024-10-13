@@ -48,19 +48,23 @@ The **GLUE software framework** is designed to address these reproducibility cha
 
 2.  **Standardization of Analytical Methods**
 
-    -   **Pre-defined Workflows:** GLUE offers pre-defined workflows for various analyses, promoting standardization across studies and reducing variability.
     -   **Consistent Command Syntax:** A consistent command structure minimizes the risk of user error and enhances reproducibility.
+    -   **Pre-defined Workflows:** GLUE offers pre-defined workflows for various analyses, promoting standardization across studies and reducing variability.
+
 3.  **Comprehensive Documentation and Reporting**
 
     -   **Detailed Documentation:** Extensive documentation supports transparency and provides guidelines for users, enhancing reproducibility.
     -   **Parameter Tracking:** Users can document and track parameters used in analyses, making it easier to replicate study conditions.
+
 4.  **Support for Computational Reproducibility**
 
     -   **Environment Management:** GLUE can be deployed using containerization methods like Docker, ensuring a consistent computational environment across users.
     -   **Code Versioning:** The framework supports version control for analysis scripts, allowing users to manage changes effectively.
+
 5.  **Integration with External Tools**
 
     -   **Interoperability with Established Software:** GLUE integrates with widely used bioinformatics tools, enabling researchers to leverage established methods while ensuring reproducibility.
+ 
 6.  **Facilitating Collaboration and Community Engagement**
 
     -   **Shared Resources:** GLUE encourages the development of shared resources and collaborative projects, promoting method and dataset exchange among researchers.
