@@ -59,7 +59,7 @@ The **GLUE software framework** is designed to address these reproducibility cha
 4.  **Support for Computational Reproducibility**
 
     -   **Environment Management:** GLUE can be deployed using containerization methods like Docker, ensuring a consistent computational environment across users.
-    -   **Code Versioning:** The framework supports version control for analysis scripts, allowing users to manage changes effectively.
+    -   **Code Versioning:** Version control for analysis scripts (e.g. via GitHub) allows users to manage changes effectively.
 
 5.  **Integration with External Tools**
 
@@ -69,6 +69,7 @@ The **GLUE software framework** is designed to address these reproducibility cha
 
     -   **Shared Resources:** GLUE encourages the development of shared resources and collaborative projects, promoting method and dataset exchange among researchers.
     -   **Community-driven Enhancements:** Its open-source nature allows the research community to contribute to its development, leading to continuous improvements in reproducibility standards.
+
 7.  **Flexibility for Diverse Analyses**
 
     -   **Customizable Framework:** Users can build extensions and customize GLUE to suit specific research needs while maintaining core reproducibility standards.
