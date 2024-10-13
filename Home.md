@@ -30,7 +30,7 @@ GLUE provides a standardized yet customizable platform for genomic analyses. It 
 
 ## Getting Started
 
-This user guide is designed to help you navigate GLUE's features, from basic commands to advanced scripting. You'll find detailed documentation on core functionalities, module usage, and examples of common workflows. As you explore GLUE, we encourage you to leverage the resources available in this guide to enhance your research capabilities.
+This user guide is designed to help you navigate GLUE's features, from basic commands to advanced scripting. You'll find detailed documentation on core functionalities and module usage. As you explore GLUE, we encourage you to leverage the resources available in this guide to enhance your research capabilities.
 
 For more information, please visit the GLUE website: <http://tools.glue.cvr.ac.uk>.
 
