@@ -67,7 +67,7 @@ The **GLUE software framework** is designed to address these reproducibility cha
 
 8.  **Multiple Sequence Alignment**
 
-    -  **Accessible, Reproducible Alignments:** GLUE addresses several challenges related to multiple sequence alignments (MSAs). MSAs are foundational for many analyses but can be difficult to distribute, reuse, or ensure consistency due to format issues and undocumented changes. GLUE provides a robust solution that ensures alignments are reproducible, accessible, and well-documented.
+    -  **Version-controlled, Re-usable Alignments:** GLUE addresses several challenges related to multiple sequence alignments (MSAs). MSAs are foundational for many analyses but can be difficult to distribute, reuse, or ensure consistency due to format issues and undocumented changes. GLUE provides a robust solution that ensures alignments are reproducible, accessible, and well-documented.
 
 ## GLUE and Multiple Sequence Alignment Reproducibility
 
