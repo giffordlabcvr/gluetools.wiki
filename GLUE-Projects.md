@@ -54,15 +54,4 @@ Project descriptions have been grouped into subsets as follows:
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Deltaretrovirus-GLUE)
 -   Feline Leukemia Virus: [FeLV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#FeLV-GLUE)
 
-### Pandemic Preparedness Projects
-
--   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
--   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
--   Lassa Virus: [Lassa-GLUE](#Lassa-GLUE)
--   Zika virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
-
-### Host Gene Projects
-
--   Interferon Lambda: [IFNL-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Host-Gene-Projects#IFNL-GLUE)
-
 * * * * *
