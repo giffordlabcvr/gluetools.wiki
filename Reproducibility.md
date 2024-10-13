@@ -51,10 +51,10 @@ The **GLUE software framework** is designed to address these reproducibility cha
     -   **Consistent Command Syntax:** A consistent command structure minimizes the risk of user error and enhances reproducibility.
     -   **Pre-defined Workflows:** GLUE offers pre-defined workflows for various analyses, promoting standardization across studies and reducing variability.
 
-3.  **Comprehensive Documentation and Reporting**
+3.  **Flexibility for Diverse Analyses**
 
-    -   **Detailed Documentation:** Extensive documentation supports transparency and provides guidelines for users, enhancing reproducibility.
-    -   **Parameter Tracking:** Users can document and track parameters used in analyses, making it easier to replicate study conditions.
+    -   **Customizable Framework:** Users can build extensions and customize GLUE to suit specific research needs while maintaining core reproducibility standards.
+    -   **Support for Comprehensive Analyses:** GLUE enables encapsulation of complex processes within command files, simplifying the execution of analyses.
 
 4.  **Support for Computational Reproducibility**
 
@@ -70,9 +70,32 @@ The **GLUE software framework** is designed to address these reproducibility cha
     -   **Shared Resources:** GLUE encourages the development of shared resources and collaborative projects, promoting method and dataset exchange among researchers.
     -   **Community-driven Enhancements:** Its open-source nature allows the research community to contribute to its development, leading to continuous improvements in reproducibility standards.
 
-7.  **Flexibility for Diverse Analyses**
 
-    -   **Customizable Framework:** Users can build extensions and customize GLUE to suit specific research needs while maintaining core reproducibility standards.
-    -   **Support for Comprehensive Analyses:** GLUE enables encapsulation of complex processes within command files, simplifying the execution of analyses.
+8.  **Multiple Sequence Alignment**
+
+    -  **Accessible, Reproducible Alignments:** GLUE addresses several challenges related to multiple sequence alignments (MSAs). MSAs are foundational for many analyses but can be difficult to distribute, reuse, or ensure consistency due to format issues and undocumented changes. GLUE provides a robust solution that ensures alignments are reproducible, accessible, and well-documented.
+
+* * * * *
+
+### GLUE and Multiple Sequence Alignment Reproducibility
+
+
+1.  **Comprehensive Alignment Generation and Management**\
+    GLUE facilitates the creation, import, and export of alignments using standardized tools such as **BLAST** and **MAFFT**, as well as importing raw (unaligned) sequence data from **GenBank XML** or **FASTA** formats. This flexibility in data input ensures that researchers can generate reproducible alignments using consistent, well-established methods. Additionally, GLUE supports the export of alignments in **FASTA** format, ensuring that data can be shared seamlessly across different platforms.
+
+2.  **Reference-Constrained Alignments for Data Integrity**\
+    GLUE supports **reference-constrained alignments**, where sequences are aligned to a reference, preserving the relationships between nucleotide sequences and their corresponding amino acid translations. The mapping of coding features within the reference ensures that both nucleotide and amino acid alignments are consistent, preventing errors in translation or feature positioning. This feature ensures that both types of alignments can be used flexibly for different types of analyses while maintaining data integrity.
+
+3.  **Relational Database Storage of Alignments**\
+    GLUE stores alignments in a **relational database**, where they are represented as lists of sequence segments (start and stop coordinates) and their relationships to a reference sequence. This structure allows GLUE to retain all alignment data without loss, even when certain regions are excluded from specific analyses. The database-driven approach guarantees that all information, including edited regions, can be retrieved and reused in future studies, enhancing reproducibility and traceability.
+
+4.  **Nucleotide and Protein Alignment Interconversion**\
+    GLUE supports the conversion of protein alignments back into nucleotide alignments using the **blastProteinFastaAlignmentImporter** module. This feature allows researchers to work flexibly with protein-level alignments while maintaining compatibility with downstream nucleotide-based analyses. By enabling codon-aware BLAST alignment back to nucleotide sequences, GLUE ensures that both nucleotide and protein alignments are interchangeable, offering more comprehensive analysis options and ensuring reproducibility across different data formats.
+
+5.  **No Data Loss Through Alignment Tracking and Documentation**\
+    GLUE tracks all modifications made to alignments programmatically, ensuring that any edits, such as column removal or sequence trimming, are documented without data loss. Since the alignment structure is stored relationally, researchers can revert to original sequences or adjust edits without permanently losing any information. This documentation ensures that no potentially informative regions are discarded and can be reintroduced in future analyses.
+
+6.  **Reproducible Alignment Processes**\
+    GLUE allows researchers to encapsulate complex alignment workflows, including alignment creation, import, export, and filtering, into command files. These files can be shared across research groups, ensuring that identical processes are followed, thus promoting reproducibility. GLUE's modules, such as **alignmentColumnsSelector** (for filtering alignment regions) and **blastFastaAlignmentImporter**, ensure that all stages of the alignment process are transparent and repeatable.
 
 * * * * *
