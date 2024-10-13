@@ -58,7 +58,7 @@ Alignments are critical to the analysis of virus sequence data, yet creating hig
 
 -   **Efficient MSA Management**: Given the high genetic variation within viral genomes, developing a robust approach to MSA management is essential. GLUE has introduced new software methods to facilitate the creation and refinement of MSAs, minimizing redundant efforts and ensuring that high-quality alignments can be achieved more efficiently.
 
-### Deployment and Integration
+## Deployment and Integration
 
 GLUE's architecture allows for deployment within standard web servers, exposing its functionalities via web service protocols. This capability enables:
 
