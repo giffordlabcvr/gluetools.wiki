@@ -6,10 +6,6 @@ The GLUE software framework embodies the principles of open science, promoting t
 
 GLUE is developed as open-source software, allowing researchers to access, modify, and distribute the code freely. This openness encourages collaboration and the collective improvement of the framework, fostering a community-driven approach to scientific research.
 
-### 2\. Comprehensive Documentation
-
-GLUE features extensive documentation, including user guides and wikis, ensuring users can effectively utilize the framework. This commitment to transparency in methodologies and protocols aligns with the open science principle of sharing knowledge.
-
 ### 3\. Standardized Data Formats
 
 Utilizing standardized data structures and formats facilitates data sharing and interoperability among diverse systems and projects. This practice promotes open data initiatives by simplifying collaboration and integration of various datasets.
