@@ -10,7 +10,7 @@ GLUE provides a framework for the development of sequence data-oriented 'project
 
 ## Key Features of GLUE:
 
--   **Evolutionary Data Organization**: Virus nucleotide and protein sequences are structured along evolutionary lines, facilitating comparative genomics and systematic studies of viral diversity.
+-   **Evolutionary Data Organisation**: Stored virus nucleotide sequences are organised along evolutionary lines, facilitating comparative genomics and systematic studies of viral diversity.
 
 -   **Customizable Bioinformatics Workflows**: GLUE supports integration with standard bioinformatics tools such as BLAST, RAxML, and MAFFT, and users can create custom analysis workflows tailored to specific research needs, from simple analyses to complex pipelines.
 
@@ -23,6 +23,7 @@ GLUE provides a framework for the development of sequence data-oriented 'project
 -   **Collaborative Project Management**: GLUE's tight integration with GitHub enables decentralized project development, allowing teams to work independently and merge data or analysis workflows when necessary.
 
 -   **Integrated Phylogenetics & Sequence Analysis**: Phylogenetic tree generation, sequence variation analyses, and metadata-driven querying provide powerful tools for evolutionary and epidemiological investigations, supported by standardized and custom datasets.
+
 
 ## Why Use GLUE?
 
