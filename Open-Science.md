@@ -24,7 +24,7 @@ The collaborative aspects of GLUE are intertwined with GitHub, which serves as a
 
 -   **Forking and Pull Requests**: Researchers can create forks of GLUE repositories to develop their own versions and propose changes, promoting innovation and contribution.
 
--   **Community Engagement**: The platform allows researchers from diverse backgrounds to collaborate on GLUE projects, leading to robust solutions and ideas.
+-   **Community Engagement**: The platform allows researchers working in distinct analysis contexts to benefit from one another’s work and to collaborate.
 
 ### 6\. Public Availability of Research Outputs
 
