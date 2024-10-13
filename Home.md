@@ -11,13 +11,20 @@ GLUE provides a framework for the development of sequence data-oriented 'project
 Key Features of GLUE:
 ---------------------
 
--   Stored virus nucleotide sequences are organized along evolutionary lines.
+    -   **Evolutionary Data Organization**: Virus nucleotide and protein sequences are structured along evolutionary lines, facilitating comparative genomics and systematic studies of viral diversity.
 
--   Common bioinformatics operations are supported as standard.
+    -   **Customizable Bioinformatics Workflows**: GLUE supports integration with standard bioinformatics tools such as BLAST, RAxML, and MAFFT, and users can create custom analysis workflows tailored to specific research needs, from simple analyses to complex pipelines.
 
--   The data schema and bioinformatics functionality can be customized and extended.
+    -   **Flexible Data Schema**: The underlying data schema can be extended to represent additional biological, epidemiological, or clinical data. GLUE allows custom annotations, metadata integration, and comprehensive data queries through its powerful command layer.
 
--   Data and functionality can be quickly developed offline, then published as part of a web service.
+    -   **Reference-Constrained Alignments**: GLUE offers robust handling of reference-constrained alignments, capturing coding features at the nucleotide and amino acid levels, providing high precision for evolutionary and structural analyses.
+
+    -   **Seamless Containerization & Web Services**: Projects can be rapidly developed offline and published as part of web services or microservices architectures, benefiting from GLUE's containerization support for ease of deployment and reproducibility.
+
+    -   **Collaborative Project Management**: GLUE's tight integration with GitHub enables decentralized project development, allowing teams to work independently and merge data or analysis workflows when necessary.
+
+    -   **Integrated Phylogenetics & Sequence Analysis**: Phylogenetic tree generation, sequence variation analyses, and metadata-driven querying provide powerful tools for evolutionary and epidemiological investigations, supported by standardized and custom datasets.
+
 
 Why Use GLUE?
 -------------
