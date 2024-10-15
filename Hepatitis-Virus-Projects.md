@@ -42,7 +42,7 @@ HBV-GLUE addresses a key challenge to the development of HBV genomics resources:
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/HBV-GLUE)** |
 | **Online Access** | **[University of Glasgow CVR](http://hbv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
-
+| **User Guide** | None yet |
 
 ### Extension Projects
 
@@ -90,6 +90,7 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/HCV-GLUE)** |
 | **Online Access** | **[University of Glasgow CVR](http://hcv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
+| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/HCV-GLUE/wiki) |
 
 HCV-GLUE can be extended with additional layers, openly available via GitHub, including:
 
@@ -127,6 +128,6 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 | **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/HEV-GLUE)** |
 | **Online Access** | **University of Glasgow CVR, (Discontinued)** |
 | **Status** | Mature. Not currently being developed |
-
+| **User Guide** | None yet |
 
 * * * * *
