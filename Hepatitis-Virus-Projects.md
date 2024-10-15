@@ -38,11 +38,11 @@ HBV-GLUE addresses a key challenge to the development of HBV genomics resources:
 
 ### Features
 
--   A database of HBV sequences and metadata from NCBI, updated daily and arranged into [clades](http://hbv-glue.cvr.gla.ac.uk/#/project/alignment) (genotypes, subgenotypes).
--   Pre-built, comprehensive multiple-sequence alignments of NCBI sequences, which may be downloaded in user-defined sections.
--   An [analysis tool](http://hbv-glue.cvr.gla.ac.uk/#hbvFastaAnalysis) providing phylogenetic genotyping and visualisation of submitted FASTA sequences.
--   A rich set of bioinformatic functions for exploring the dataset and processing HBV sequence data privately.
--   Tools for the analysis of deep sequencing data (SAM/BAM files).
+-   A continuously updated database of HBV sequences and metadata from NCBI, organized into clades (genotypes, subgenotypes) for easy exploration and analysis.
+-   Pre-built, comprehensive multiple-sequence alignments of NCBI sequences, available for download in customizable sections, offering flexibility for specific research needs.
+-   An advanced phylogenetic genotyping tool.
+-   Visualizations for user-submitted FASTA sequences.
+-   Specialized tools for the analysis of deep sequencing data (SAM/BAM files), enabling high-throughput studies and detailed variant detection.
 
 ### Core Project Overview
 
