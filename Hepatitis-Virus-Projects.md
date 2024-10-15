@@ -4,9 +4,9 @@ Hepatitis viruses are a diverse group of pathogens that primarily affect the liv
 
 Control and prevention strategies for hepatitis viruses are critical in mitigating their impact on global health. Vaccination is effective for hepatitis A and B, significantly reducing the incidence of these infections in vaccinated populations. For hepatitis C, antiviral therapies have advanced significantly, with direct-acting antivirals achieving high cure rates in infected individuals. Despite these advancements, many hepatitis virus infections remain undiagnosed and untreated, particularly in low-resource settings. Continued research is essential to enhance understanding of hepatitis viruses, their epidemiology, and the development of new diagnostic tools and therapeutic options. By improving awareness and access to care, public health initiatives can address the growing challenge of hepatitis virus infections, ultimately reducing the burden of liver disease globally.
 
-* * * * *
-
 <br>
+
+* * * * *
 
 ## Contents
 
@@ -56,7 +56,7 @@ HBV-GLUE addresses a key challenge to the development of HBV genomics resources:
   - **[HBV-DRUG-RESISTANCE ](https://github.com/giffordlabcvr/HBV_DRUG_RESISTANCE)**: a drug resistance-focused extension incorporating an analysis tool that provides genotypic assessment of drug resistance/susceptibility.
   - **[HBV-GLUE-WEB](https://github.com/giffordlabcvr/HBV-GLUE-WEB)**: a web interface that can be used to create a HBV-GLUE web-server.
 
-
+<br>
 
 * * * * *
 
@@ -104,6 +104,8 @@ HCV-GLUE can be extended with additional layers, openly available via GitHub, in
   - **[PHE-HCV-DRUG-RESISTANCE](https://github.com/giffordlabcvr/PHE-HCV-DRUG-RESISTANCE)**: a drug resistance-focused extension incorporating an analysis tool that provides genotypic assessment of drug resistance/susceptibility.
   - **[HCV-NABS](https://github.com/giffordlabcvr/HCV-NABS)**: an extension for analysing neutralising antibody binding sites in HCV.
 
+<br>
+
 * * * * *
 
 ## HEV-GLUE
@@ -135,5 +137,7 @@ The project led to the implementation of a web-based **HEV-GLUE resource**, whic
 | **Online Access** | **University of Glasgow CVR, (Discontinued)** |
 | **Status** | Mature. Not currently being developed |
 | **User Guide** | None yet |
+
+<br>
 
 * * * * *
