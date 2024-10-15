@@ -2,67 +2,12 @@
 
 This page provides a comprehensive list of GLUE projects so far developed in the Gifford lab to focus on **virus families**:
 
--   CRESS DNA viruses: [CRESS-GLUE](#CRESS-GLUE)
 -   Filoviruses: [Filovirus-GLUE](#Filovirus-GLUE)
 -   Flaviviruses: [Flavivirus-GLUE](#Flavivirus-GLUE)
 -   Hepadnaviruses: [Hepadnavirus-GLUE](#Hepadnavirus-GLUE)
 -   Parvoviruses: [Parvovirus-GLUE](#Parvovirus-GLUE)
+-   CRESS DNA viruses: [CRESS-GLUE](#CRESS-GLUE)
 
-<br>
-
-* * * * *
-
-## CRESS-GLUE
-
-### Background
-
-CRESS-GLUE is a specialized resource designed to support the comparative genomic analysis of circular Rep-encoding single-stranded DNA (CRESS DNA) viruses (phylum Cressdnaviricota), developed using the [GLUE software framework](https://github.com/giffordlabcvr/gluetools).
-
-
-### Core Project Overview
-
-| **Virus** | CRESS DNA Viruses (phylum Cressdnaviricota) |
-| --- | --- |
-| **Development Period** | 2018-2021 |
-| **Lead Developers** | Robert J. Gifford |
-| **Main Objectives** | Comparative genomics |
-| **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/CRESS-GLUE)) |
-| **Status** | Mature. Not currently being developed |
-| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/CRESS-GLUE/wiki) |
-
-### Extensions
-
-**CRESS-GLUE** can be extended with additional layers, openly available via GitHub, including **[CRESS-GLUE-EVE](https://github.com/giffordlabcvr/CRESS-GLUE-EVE)**, which extends CRESS-GLUE through the incorporation of endogenous viral elements.
-
-
-<br>
-
-* * * * *
-
-## Filovirus-GLUE
-
-### Background
-
-The filoviruses (family *Filoviridae*) are enveloped, single-stranded RNA viruses known for their severe pathogenicity in humans and nonhuman primates. The two primary genera, *Ebolavirus* and *Marburgvirus*, include several species responsible for viral hemorrhagic fevers characterized by high mortality rates. Filoviruses are primarily zoonotic, with fruit bats and nonhuman primates identified as potential reservoirs. Transmission occurs through direct contact with infected bodily fluids or contaminated surfaces, leading to outbreaks that pose significant public health threats, particularly in sub-Saharan Africa. 
-
-### Extensions
-
-**Filovirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Filovirus-GLUE-EVE](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE)**, which extends Filovirus-GLUE through the incorporation of endogenous filoviral elements.
-
-### Core Project Overview
-
-| **Virus** | Filoviruses (family *Filoviridae*) |
-| --- | --- |
-| **Development Period** | 2018-2022 |
-| **Lead Developers** | Robert J. Gifford |
-| **Main Objectives** | Comparative genomics |
-| **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, RAXML |
-| **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Filovirus-GLUE)** |
-| **Status** | Mature. Not currently being developed |
-| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki) |
 
 <br>
 
@@ -194,3 +139,61 @@ Beyond their role as pathogens, parvoviruses are also **next-generation therapeu
 <br>
 
 * * * * *
+
+## CRESS-GLUE
+
+### Background
+
+CRESS-GLUE is a specialized resource designed to support the comparative genomic analysis of circular Rep-encoding single-stranded DNA (CRESS DNA) viruses (phylum Cressdnaviricota), developed using the [GLUE software framework](https://github.com/giffordlabcvr/gluetools).
+
+
+### Core Project Overview
+
+| **Virus** | CRESS DNA Viruses (phylum Cressdnaviricota) |
+| --- | --- |
+| **Development Period** | 2018-2021 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, RAXML |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/CRESS-GLUE)) |
+| **Status** | Mature. Not currently being developed |
+| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/CRESS-GLUE/wiki) |
+
+### Extensions
+
+**CRESS-GLUE** can be extended with additional layers, openly available via GitHub, including **[CRESS-GLUE-EVE](https://github.com/giffordlabcvr/CRESS-GLUE-EVE)**, which extends CRESS-GLUE through the incorporation of endogenous viral elements.
+
+
+<br>
+
+* * * * *
+
+## Filovirus-GLUE
+
+### Background
+
+The filoviruses (family *Filoviridae*) are enveloped, single-stranded RNA viruses known for their severe pathogenicity in humans and nonhuman primates. The two primary genera, *Ebolavirus* and *Marburgvirus*, include several species responsible for viral hemorrhagic fevers characterized by high mortality rates. Filoviruses are primarily zoonotic, with fruit bats and nonhuman primates identified as potential reservoirs. Transmission occurs through direct contact with infected bodily fluids or contaminated surfaces, leading to outbreaks that pose significant public health threats, particularly in sub-Saharan Africa. 
+
+### Extensions
+
+**Filovirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Filovirus-GLUE-EVE](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE)**, which extends Filovirus-GLUE through the incorporation of endogenous filoviral elements.
+
+### Core Project Overview
+
+| **Virus** | Filoviruses (family *Filoviridae*) |
+| --- | --- |
+| **Development Period** | 2018-2022 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, RAXML |
+| **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Filovirus-GLUE)** |
+| **Status** | Mature. Not currently being developed |
+| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki) |
+
+
+<br>
+
+* * * * *
+
