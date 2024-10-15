@@ -45,20 +45,22 @@ Sequence data are richly annotated with gene features and isolate-associated inf
 
 ## CoV-GLUE
 
-CoV-GLUE, enabled by GLUE, was developed rapidly in response to the COVID-19 pandemic, an online version hosted by the University of Glasgow Centre for Virus Research (CVR) went live on February 5th, 2020.
+CoV-GLUE was developed and implemented quickly in response to the COVID-19 pandemic, going live on February 5, 2020. Hosted by the University of Glasgow Centre for Virus Research, it served as a key resource for analyzing SARS-CoV-2 genome sequences with a focus on tracking amino acid replacements and coding region indels. Users could submit their own sequences to receive interactive reports, which included visualizations of phylogenetic classification and highlighted potentially significant genomic variations, such as primer mismatches. CoV-GLUE also maintained a browsable database of observed amino acid variations across SARS-CoV-2 sequences from the pandemic.
 
-The aim of CoV-GLUE was supporting rapid deployment of virus analysis resources, assisting researchers in understanding SARS-COV2 sequence variation and its potential functional impacts. The platform allowed users to access and analyze SARS-CoV-2 data through an online interface. CoV-GLUE was also integrated into the COVID-19 Genomics UK (COG-UK) infrastructure, where users could access a broader range of data and functionality via CLIMB, including scriptable tools for accessing both GISAID and COG-UK datasets.
-
-CoV-GLUE's flexibility and early deployment made it indispensable for many research groups and public health efforts during the pandemic's initial phase. However, as the pandemic progressed and the number of sequenced genomes reached into the millions, the platform's architecture struggled to scale efficiently. The limitations in handling such large volumes of data eventually led to a reduction in its utility.
+Integrated with the COVID-19 Genomics UK (COG-UK) infrastructure, CoV-GLUE allowed broader access to GISAID and COG-UK datasets through a command-line interface on CLIMB, enabling scriptable analysis. In the earlier stages of the pandemic, CoV-GLUE was heavily utilized for tracking mutations and aiding molecular epidemiology efforts. However, as the pandemic progressed and millions of sequences became available, CoV-GLUE’s architecture could not scale to meet the growing demand.
 
 The discontinuation of CoV-GLUE's development was closely tied to the departure of Josh Singer from the CVR, after which the project was no longer actively maintained. Despite its limitations in the later stages of the pandemic, CoV-GLUE played a critical role in early COVID-19 genomic research, especially for managing and analyzing SARS-CoV-2 sequences in the initial stages of the global response.
 
 ### Key Features
 
--   Database of amino acid replacements and coding region indels from pandemic sequences.
--   Users can submit their sequences for analysis, receiving interactive reports with visualizations of phylogenetic classifications and variations, highlighting potential high-impact changes (e.g., primer mismatches).
--   Tracks variation in viral proteins based on SARS-CoV-2 genome data from GISAID.
--   Provides functionality for tracking viral mutations that may impact drug resistance or vaccine escape.
+-   Comprehensive database of amino acid replacements and coding region indels from SARS-CoV-2 sequences, continuously updated with data from GISAID and COG-UK.
+-   Allows users to submit their own SARS-CoV-2 sequences for analysis, generating detailed, interactive reports with visualizations of phylogenetic classification, lineage assignment, and detection of significant genomic variations (e.g., primer mismatches, drug resistance mutations).
+-   Tracks genetic variation across all viral proteins and regions, enabling real-time monitoring of mutations with potential implications for viral transmission, vaccine escape, and antiviral resistance.
+-   Supports high-resolution queries, allowing users to filter sequence variations by protein, codon position, geographic region, collection date, or phylogenetic lineage.
+-   Integrated with global data repositories (GISAID, COG-UK), enabling large-scale, comparative genomic analyses across a vast number of viral sequences.
+-   Provides a robust command-line interface on CLIMB infrastructure for advanced, scriptable analysis of SARS-CoV-2 sequences, expanding its functionality beyond the web interface.
+-   Facilitates molecular epidemiology studies by helping to identify emerging lineages, assess regional and temporal patterns in sequence variation, and track the global spread of mutations.
+
 
 ### Core Project Overview
 
