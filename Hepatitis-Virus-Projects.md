@@ -32,8 +32,6 @@ Efforts to control HBV have been aided by the availability of a highly effective
 
 HBV-GLUE is a bioinformatics resource for HBV genome sequence data. A web version has been developed and an instance of this is hosted by the [University of Glasgow CVR](http://hbv-glue.cvr.gla.ac.uk/). The web version can be used for basic analysis, while the [offline version](http://hbv-glue.cvr.gla.ac.uk/#aboutGlueProject) can be installed by bioinformaticians and used for more advanced work.
 
-HBV-GLUE was developed from 2016-2019 and was the third GLUE project to be developed at the CVR.
-
 HBV-GLUE addresses a key challenge to the development of HBV genomics resources: the **circular genome**. The circular nature of HBV's genome complicates genomic analysis due to varying definitions of the "start" position, leading to inconsistencies in nucleotide numbering across different studies. This lack of standardization makes sequence alignment, mutation mapping, and gene annotation more difficult, especially given the genome's overlapping genes and compact structure. Tools designed for circular genomes and standardized reference sequences help address these issues by providing a common framework for consistent nucleotide numbering and accurate comparisons across datasets. GLUE provides commands for rotating sequences that can address the complications arising from different "start" positions.
 
 ### Features
