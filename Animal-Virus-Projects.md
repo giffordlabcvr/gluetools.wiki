@@ -4,6 +4,8 @@ Animal viruses encompass a diverse array of pathogens that infect wildlife and l
 
 The impact of animal viruses on public health, food security, and biodiversity is substantial. Outbreaks of viral diseases can lead to severe economic repercussions in the agriculture sector, with implications for livestock production, trade, and food supply. Additionally, some animal viruses, such as zoonotic viruses, have the potential to spill over into human populations, posing emerging infectious disease risks. Effective surveillance, vaccination, and biosecurity measures are crucial for managing animal viral diseases, with ongoing research focusing on understanding virus-host interactions, transmission dynamics, and the development of vaccines and therapeutics. By addressing these challenges, public health and veterinary initiatives can mitigate the impact of animal viruses on wildlife and livestock, ultimately contributing to global health security and agricultural sustainability.
 
+<br>
+
 * * * * *
 
 ## Contents
@@ -14,6 +16,7 @@ These include resources developed for:
 -   Rabies virus: [RABV-GLUE](#RABV-GLUE)
 -   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
 
+<br>
 
 * * * * *
 
@@ -54,12 +57,11 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 
 -   **[NCBI-RABV-GLUE](https://github.com/giffordlabcvr/NCBI-RABV-GLUE)**: Adds all GenBank sequences. 
 
+<br>
+
 * * * * * 
 
-
 ## BTV-GLUE
-
-
 
 ### Background
 
@@ -87,6 +89,6 @@ BTV has a segmented genome composed of 10 double-stranded RNA segments, which en
 | **Online Access** | **[University of Glasgow CVR](http://btv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
 
+<br>
 
 * * * * *
-
