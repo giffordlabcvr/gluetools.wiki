@@ -22,6 +22,8 @@ Rabies virus (RABV) is a neglected zoonotic disease that causes around 59,000 hu
 
 Infection with RABV can occur in all species of mammal, but up to 99% of human rabies cases arise from bites from infected domestic dogs. Vaccinating dogs to interrupt transmission is therefore paramount, and a major focus of the 'Zero by 30' global strategy to eliminate human deaths from dog-mediated rabies by 2030.
 
+### Scope & History
+
 RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome sequence data along evolutionary lines. RABV-GLUE aims to leverage new and existing RABV sequences in order to improve our understanding of the epidemiology and pathology of RABV.
 
 
