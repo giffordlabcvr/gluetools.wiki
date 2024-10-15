@@ -2,11 +2,11 @@
 
 This page provides a comprehensive list of GLUE projects so far developed in the Gifford lab to focus on **virus families**:
 
--   Filoviruses: [Filovirus-GLUE](#Filovirus-GLUE)
+-   Parvoviruses: [Parvovirus-GLUE](#Parvovirus-GLUE)
 -   Flaviviruses: [Flavivirus-GLUE](#Flavivirus-GLUE)
 -   Hepadnaviruses: [Hepadnavirus-GLUE](#Hepadnavirus-GLUE)
--   Parvoviruses: [Parvovirus-GLUE](#Parvovirus-GLUE)
 -   CRESS DNA viruses: [CRESS-GLUE](#CRESS-GLUE)
+-   Filoviruses: [Filovirus-GLUE](#Filovirus-GLUE)
 
 
 <br>
