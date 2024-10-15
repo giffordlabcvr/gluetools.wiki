@@ -21,7 +21,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 ### Scope and History
 
-**Flavivirus-GLUE is a specialized resource designed to support the comparative analysis of [flavivirid](https://ictv.global/report/chapter/flaviviridae/flaviviridae) genomes**.
+**Flavivirus-GLUE** is a specialized resource designed to support the comparative analysis of [flavivirid](https://ictv.global/report/chapter/flaviviridae/flaviviridae) genomes.
 
 ### Features 
 
