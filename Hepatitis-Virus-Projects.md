@@ -22,6 +22,10 @@ This page provides a comprehensive list of GLUE projects developed for viruses t
 
 ## HBV-GLUE
 
+### Background
+
+### Scope & History
+
 HBV-GLUE is a bioinformatics resource for HBV genome sequence data. A web version has been developed and an instance of this is hosted by the CVR. The web version can be used for basic analysis. An [offline version](http://hbv-glue.cvr.gla.ac.uk/#aboutGlueProject) of the resource can be installed by bioinformaticians and used for more advanced work.
 
 HBV-GLUE was developed from 2016-2019 and was the third GLUE project to be developed at the CVR.
@@ -62,7 +66,11 @@ HBV-GLUE addresses a key challenge to the development of HBV genomics resources:
 
 ## HCV-GLUE
 
+### Background
+
 Hepatitis C virus (HCV) is a bloodborne RNA virus that primarily targets the liver, causing both acute and chronic hepatitis. Classified under the *Hepacivirus* genus within the *Flaviviridae* family, HCV is mainly transmitted through contact with infected blood. If left untreated, infection can lead to serious liver complications, such as cirrhosis and liver cancer. Direct-acting antiviral medications have dramatically improved cure rates and hold the potential to eliminate the virus. However, achieving global elimination faces significant challenges
+
+### Scope & History
 
 HCV-GLUE was developed between 2015 and 2020 in response to an internal need for computational resources to support CVR HCV research. The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has now slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
 
