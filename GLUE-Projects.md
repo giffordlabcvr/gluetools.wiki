@@ -29,18 +29,18 @@ Project descriptions have been grouped into subsets as follows:
 -   West Nile virus: [WNV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#WNV-GLUE)
 -   Zika virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
 
-### Animal Virus Projects
+### Respiratory Virus Projects
 
--   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
+-   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
+-   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
 
 ### Spillover Virus Projects
 
 -   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#RABV-GLUE)
 
-### Respiratory Virus Projects
+### Animal Virus Projects
 
--   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
--   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
+-   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
 
 ### Virus Family-Level Projects
 
