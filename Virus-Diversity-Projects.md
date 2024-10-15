@@ -8,6 +8,8 @@ This page provides a comprehensive list of GLUE projects so far developed in the
 -   Hepadnaviruses: [Hepadnavirus-GLUE](#Hepadnavirus-GLUE)
 -   Parvoviruses: [Parvovirus-GLUE](#Parvovirus-GLUE)
 
+<br>
+
 * * * * *
 
 ## CRESS-GLUE
@@ -34,6 +36,9 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 
 **CRESS-GLUE** can be extended with additional layers, openly available via GitHub, including **[CRESS-GLUE-EVE](https://github.com/giffordlabcvr/CRESS-GLUE-EVE)**, which extends CRESS-GLUE through the incorporation of endogenous viral elements.
 
+
+<br>
+
 * * * * *
 
 ## Filovirus-GLUE
@@ -59,6 +64,7 @@ The filoviruses (family *Filoviridae*) are enveloped, single-stranded RNA viruse
 | **Status** | Mature. Not currently being developed |
 | **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki) |
 
+<br>
 
 * * * * *
 
@@ -98,8 +104,9 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 **[Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE)**, which extends Flavivirus-GLUE through the incorporation of endogenous flaviviral elements.
 
-* * * * *
+<br>
 
+* * * * *
 
 ## Hepadnavirus-GLUE
 
@@ -136,6 +143,8 @@ Hepadnavirus-GLUE is a specialized resource designed to facilitate comparative a
 ### Extensions
 
 **Hepadnavirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Hepadnavirus-GLUE-EVE](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE)**, which extends Hepadnavirus-GLUE through the incorporation of endogenous hepadnaviral elements.
+
+<br>
 
 * * * * *
 
@@ -181,5 +190,7 @@ Beyond their role as pathogens, parvoviruses are also **next-generation therapeu
 ### Extensions
 
 **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)**, which extends Parvovirus-GLUE through the incorporation of endogenous parvoviral elements.
+
+<br>
 
 * * * * *
