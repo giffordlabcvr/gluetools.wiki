@@ -4,7 +4,7 @@ Respiratory viruses are a diverse group of pathogens that primarily infect the r
 
 Effective surveillance, prevention, and treatment strategies are essential for managing respiratory viral infections, while ongoing research is critical to enhance our understanding of respiratory viruses, including their transmission dynamics, pathogenic mechanisms, and the development of novel therapeutics and vaccines. Genomic data has an important role to play in addressing these issues, toward the goal of reducing the impact of respiratory viruses impact on global health.
 
-Two resources each Developed in different contexts
+GLUE projects have been developed for both influenza viruses and SARS-CoV-2, though each with distinct motivations. The SARS-CoV-2 resource was created in response to the urgent need for rapid deployment of tools during the COVID-19 pandemic. It provided researchers and public health agencies with critical genomic analysis capabilities to track the virus's spread and evolution in real time. In contrast, Flu-GLUE addresses a long-standing need in the influenza virus research community, where existing resources are built around a centralized "hub and spoke" model of data sharing. Flu-GLUE aims to shift toward a more decentralized approach, empowering researchers to share and analyze influenza genomic data more independently, fostering greater collaboration and accessibility across global research networks.
 
 <br>
 
