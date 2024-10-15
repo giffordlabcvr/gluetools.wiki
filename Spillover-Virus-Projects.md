@@ -38,7 +38,7 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 | --- | --- |
 | **Development Period** | 2016-2022 |
 | **Developers** | Josh Singer, Robert J Gifford |
-| **Main Objectives** | Genotyping, Drug Resistance Analysis |
+| **Main Objectives** | Surveillance, Outbreak Response, Genotyping |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RABV-GLUE)** |
