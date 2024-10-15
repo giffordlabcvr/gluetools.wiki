@@ -38,6 +38,8 @@ HBV-GLUE addresses a key challenge to the development of HBV genomics resources:
 
 ### Features
 
+**Features**
+
 -   **HBV Sequence Database:**
 
     -   Daily updated database of HBV sequences and metadata from NCBI, organized by clades (genotypes, subgenotypes).
@@ -49,19 +51,19 @@ HBV-GLUE addresses a key challenge to the development of HBV genomics resources:
 
     -   **Automated Genotyping:** Performs automated genotyping of HBV sequences, including subgenomic regions, using GLUE's maximum likelihood clade assignment (MLCA) algorithm.
     -   **Deep Sequencing Data Analysis:** Supports the analysis of next-generation sequencing (NGS) data (SAM/BAM files), enabling high-resolution analysis of sequence variation and drug resistance.
-    -   **Phylogenetic Analysis:** Tools for visualizing evolutionary relationships of submitted FASTA sequences, supporting genotyping and comparative genomic studies.
+    -   **Phylogenetic Analysis:** Tools for exploring evolutionary relationships of HBV sequences, supporting genotyping and comparative genomic studies.
 -   **Exploratory Bioinformatics Tools:**
 
-    -   A rich set of bioinformatics functions for private data exploration, including tools for filtering, querying, and visualizing metadata and sequence data.
+    -   A rich set of bioinformatics functions for private data exploration, including tools for filtering, querying, and analyzing HBV sequence and metadata.
 -   **Automated Data Updates:**
 
-    -   Continuously updated HBV sequence data, ensuring access to the latest information for accurate genomic and evolutionary analysis.
--   **Web User Interface:**
+    -   Continuously updated HBV sequence data, ensuring access to the latest information for genomic and evolutionary analysis.
+-   **Web User Interface (Optional):**
 
-    -   A user-friendly web interface for browsing the HBV sequence database, running sequence analysis tasks (e.g., genotyping, drug resistance analysis), and visualizing results in real-time.
+    -   A web-based interface for browsing the HBV sequence database, running sequence analysis tasks (e.g., genotyping, drug resistance analysis), and **visualizing phylogenetic relationships** and other results online in real-time.
 -   **Operational Applications:**
 
-    -   Designed for use in both research and operational settings, providing standardized sequence analysis reports (e.g., genotyping, drug resistance analysis) and supporting HBV-related research and public health initiatives.
+    -   Designed for both research and operational settings, providing standardized sequence analysis reports (e.g., genotyping, drug resistance analysis) and supporting HBV-related research and public health initiatives.
 
 ### Core Project Overview
 
