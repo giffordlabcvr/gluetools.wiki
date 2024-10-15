@@ -20,46 +20,6 @@ This page provides a comprehensive list of GLUE projects so far developed in the
 
 * * * * *
 
-## Flavivirus-GLUE
-
-### Background
-
-Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic acid (RNA) viruses that pose serious risks to human and animal health on a global scale. These viruses are responsible for a wide range of diseases, including several that are transmitted by blood-feeding insects, and can lead to severe outbreaks, particularly in tropical and subtropical regions. Their impact is compounded by factors like climate change and global travel, making them a critical focus for public health efforts and scientific research.
-
-### Scope and History
-
-**Flavivirus-GLUE** is a specialized resource designed to support the comparative analysis of [flavivirid](https://ictv.global/report/chapter/flaviviridae/flaviviridae) genomes.
-
-### Features 
-
-1. **Comprehensive Genomic Database**: Flavivirus-GLUE integrates a curated collection of flavivirid genome sequences from various species, providing a robust foundation for comparative genomics research.
-2. **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
-3. **Relational Data Structure**: The GLUE framework links sequences with complex metadata, allowing for rich, context-driven queries and analyses.
-4. **Customizable Comparative Genomics Tools**: Flavivirus-GLUE supports customizable genomic analyses tailored to specific research questions.
-5. **Extensible Platform**: Flavivirus-GLUE is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
-6. **Reproducible Workflows**: Designed to ensure reproducibility, Flavivirus-GLUE provides a platform for sharing standardised analyses, allowing for collaboration and transparent research practices.
-
-### Core Project Overview
-
-| **Virus** | Flavivirids (family *Flaviviridae*) |
-| --- | --- |
-| **Development Period** | 2018-2022 |
-| **Lead Developers** | Robert J. Gifford |
-| **Main Objectives** | Comparative genomics |
-| **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, RAXML |
-| **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE)** |
-| **Status** | Mature. Actively being developed |
-| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki) |
-
-### Extensions
-
-**[Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE)**, which extends Flavivirus-GLUE through the incorporation of endogenous flaviviral elements.
-
-<br>
-
-* * * * *
-
 ## Parvovirus-GLUE
 
 ### Background
@@ -102,6 +62,48 @@ Beyond their role as pathogens, parvoviruses are also **next-generation therapeu
 ### Extensions
 
 **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)**, which extends Parvovirus-GLUE through the incorporation of endogenous parvoviral elements.
+
+<br>
+
+* * * * *
+
+
+
+## Flavivirus-GLUE
+
+### Background
+
+Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic acid (RNA) viruses that pose serious risks to human and animal health on a global scale. These viruses are responsible for a wide range of diseases, including several that are transmitted by blood-feeding insects, and can lead to severe outbreaks, particularly in tropical and subtropical regions. Their impact is compounded by factors like climate change and global travel, making them a critical focus for public health efforts and scientific research.
+
+### Scope and History
+
+**Flavivirus-GLUE** is a specialized resource designed to support the comparative analysis of [flavivirid](https://ictv.global/report/chapter/flaviviridae/flaviviridae) genomes.
+
+### Features 
+
+1. **Comprehensive Genomic Database**: Flavivirus-GLUE integrates a curated collection of flavivirid genome sequences from various species, providing a robust foundation for comparative genomics research.
+2. **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
+3. **Relational Data Structure**: The GLUE framework links sequences with complex metadata, allowing for rich, context-driven queries and analyses.
+4. **Customizable Comparative Genomics Tools**: Flavivirus-GLUE supports customizable genomic analyses tailored to specific research questions.
+5. **Extensible Platform**: Flavivirus-GLUE is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
+6. **Reproducible Workflows**: Designed to ensure reproducibility, Flavivirus-GLUE provides a platform for sharing standardised analyses, allowing for collaboration and transparent research practices.
+
+### Core Project Overview
+
+| **Virus** | Flavivirids (family *Flaviviridae*) |
+| --- | --- |
+| **Development Period** | 2018-2022 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, RAXML |
+| **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE)** |
+| **Status** | Mature. Actively being developed |
+| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki) |
+
+### Extensions
+
+**[Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE)**, which extends Flavivirus-GLUE through the incorporation of endogenous flaviviral elements.
 
 <br>
 
