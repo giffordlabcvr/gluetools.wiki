@@ -4,6 +4,10 @@ Hepatitis viruses are a diverse group of pathogens that primarily affect the liv
 
 Control and prevention strategies for hepatitis viruses are critical in mitigating their impact on global health. Vaccination is effective for hepatitis A and B, significantly reducing the incidence of these infections in vaccinated populations. For hepatitis C, antiviral therapies have advanced significantly, with direct-acting antivirals achieving high cure rates in infected individuals. Despite these advancements, many hepatitis virus infections remain undiagnosed and untreated, particularly in low-resource settings. Continued research is essential to enhance understanding of hepatitis viruses, their epidemiology, and the development of new diagnostic tools and therapeutic options. By improving awareness and access to care, public health initiatives can address the growing challenge of hepatitis virus infections, ultimately reducing the burden of liver disease globally.
 
+* * * * *
+
+<br>
+
 ## Contents
 
 This page provides a comprehensive list of GLUE projects developed for viruses that cause hepatitis in humans:
@@ -11,6 +15,8 @@ This page provides a comprehensive list of GLUE projects developed for viruses t
 -   Hepatitis B Virus: [HBV-GLUE](#HBV-GLUE)
 -   Hepatitis C Virus: [HCV-GLUE](#HCV-GLUE)
 -   Hepatitis E Virus: [HEV-GLUE](#HEV-GLUE)
+
+<br>
 
 * * * * *
 
