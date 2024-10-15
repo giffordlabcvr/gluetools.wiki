@@ -27,6 +27,8 @@ Bluetongue virus (BTV) is a non-enveloped, double-stranded RNA virus from the *R
 
 BTV has a segmented genome composed of 10 double-stranded RNA segments, which encode seven structural and four non-structural proteins. Its segmented nature allows for genetic reassortment, contributing to the emergence of new strains. There are over 25 known serotypes of BTV, complicating the development of vaccines and control measures. The virus does not infect humans, but its transmission and impact on livestock are of major veterinary and economic concern. Control strategies focus on vaccination of livestock, vector control, and movement restrictions in outbreak areas. Ongoing research aims to develop better vaccines, including those that can protect against multiple serotypes, and to improve understanding of BTV's transmission dynamics and its interactions with its insect vectors.
 
+### Scope & History
+
 ### Features
 
 -   A database of BTV [sequences](http://btv-glue.cvr.gla.ac.uk/#/project/sequence) linked to [isolates](http://btv-glue.cvr.gla.ac.uk/#/project/isolate), with curated metadata.
