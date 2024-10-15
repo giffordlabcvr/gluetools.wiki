@@ -15,6 +15,12 @@ Project descriptions have been grouped into subsets as follows:
 
 ## Complete List of Projects
 
+### Hepatitis Virus Projects
+
+-   Hepatitis B Virus: [HBV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HBV-GLUE)
+-   Hepatitis C Virus: [HCV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HCV-GLUE)
+-   Hepatitis E Virus: [HEV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HEV-GLUE)
+
 ### Arbovirus Projects
 
 -   Chikungunya virus: [CHIKV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#CHIKV-GLUE)
@@ -23,16 +29,13 @@ Project descriptions have been grouped into subsets as follows:
 -   West Nile virus: [WNV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#WNV-GLUE)
 -   Zika virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
 
-### Hepatitis Virus Projects
-
--   Hepatitis B Virus: [HBV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HBV-GLUE)
--   Hepatitis C Virus: [HCV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HCV-GLUE)
--   Hepatitis E Virus: [HEV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HEV-GLUE)
-
 ### Animal Virus Projects
 
--   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#RABV-GLUE)
 -   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
+
+### Spillover Virus Projects
+
+-   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#RABV-GLUE)
 
 ### Respiratory Virus Projects
 
