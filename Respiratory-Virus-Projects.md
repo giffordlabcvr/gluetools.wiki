@@ -4,12 +4,20 @@ Respiratory viruses are a diverse group of pathogens that primarily infect the r
 
 Effective surveillance, prevention, and treatment strategies are essential for managing respiratory viral infections, while ongoing research is critical to enhance our understanding of respiratory viruses, including their transmission dynamics, pathogenic mechanisms, and the development of novel therapeutics and vaccines. Genomic data has an important role to play in addressing these issues, toward the goal of reducing the impact of respiratory viruses impact on global health.
 
+<br>
+
+* * * * *
+
 ## Contents
 
 This page provides a comprehensive list of GLUE projects developed for **respiratory viruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
 
 -   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
 -   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
+
+<br>
+
+* * * * *
 
 ## Flu-GLUE
 
@@ -29,7 +37,9 @@ Sequence data are richly annotated with gene features and isolate-associated inf
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/Flu-GLUE)** |
 | **Status** | Mature. Currently being developed |
+| **User Guide** | None yet |
 
+<br>
 
 * * * * *
 
@@ -59,6 +69,8 @@ A web resource was created and hosted at the University of Glasgow Centre for Vi
 | **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/COV-GLUE)** |
 | **Online Access** | **University of Glasgow CVR, (Discontinued)** |
 | **Status** | Mature. Discontinued & not currently being developed |
+| **User Guide** | None yet |
 
+<br>
 
 * * * * *
