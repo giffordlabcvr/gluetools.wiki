@@ -4,6 +4,8 @@ Respiratory viruses are a diverse group of pathogens that primarily infect the r
 
 Effective surveillance, prevention, and treatment strategies are essential for managing respiratory viral infections, while ongoing research is critical to enhance our understanding of respiratory viruses, including their transmission dynamics, pathogenic mechanisms, and the development of novel therapeutics and vaccines. Genomic data has an important role to play in addressing these issues, toward the goal of reducing the impact of respiratory viruses impact on global health.
 
+Two resources each Developed in different contexts
+
 <br>
 
 * * * * *
