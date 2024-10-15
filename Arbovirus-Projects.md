@@ -4,6 +4,8 @@ Arboviruses, or arthropod-borne viruses, represent a diverse group of pathogens 
 
 The increasing incidence of arboviral diseases necessitates robust surveillance and control measures to mitigate their impact on public health. Effective strategies include vector control initiatives, personal protective measures, and the development of vaccines, with successful vaccines available for certain arboviruses like yellow fever. Research is crucial for developing innovative approaches to control arboviral diseases and addressing the challenges they pose to global health.
 
+The arbovirus projects were developed at the [Centre for Epidemic Response and Innovation (CERI)](https://ceri.org.za/), a multidisciplinary research centre within Stellenbosch University. The arbovirus projects form part of CERI's involvement in CLIMADE (Climate Amplified Diseases and Epidemics), a global consortium focused on predicting, tracking, and controlling diseases amplified by climate change. These efforts are supported by CERI's state-of-the-art Genomics Centre at Stellenbosch's Faculty of Health and Medical Sciences, and its collaboration with the KwaZulu-Natal Research Innovation and Sequencing Platform (KRISP), aimed at creating a multi-institutional institute for genomic research in Africa.
+
 <br>
 
 * * * * *
