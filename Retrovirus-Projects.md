@@ -12,21 +12,9 @@ This interface between infection and host biology positions retroviruses as a fo
 
 This page provides a comprehensive list of GLUE projects developed for **retroviruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
 
--   Endogenous Retroviruses: ERVdb: [ERVdb](#ERVdb)
 -   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](#Deltaretrovirus-GLUE)
-
-<br>
-
-* * * * *
-
-## ERVdb
-
-### Background
-
-ERVdb is a GLUE resource for endogenous retroviruses.
-
-### Features
+-   Endogenous Retroviruses: ERVdb: [ERVdb](#ERVdb)
 
 <br>
 
@@ -85,6 +73,18 @@ Deltaretrovirus-GLUE is a sequence-oriented resource for comparative genomic ana
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE)) |
 | **Status** | Mature. Actively being developed |
+
+<br>
+
+* * * * *
+
+## ERVdb
+
+### Background
+
+ERVdb is a GLUE resource for endogenous retroviruses.
+
+### Features
 
 <br>
 
