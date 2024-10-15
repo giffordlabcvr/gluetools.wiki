@@ -144,6 +144,8 @@ Beyond their role as pathogens, parvoviruses are also **next-generation therapeu
 
 ### Background
 
+### Scope & History
+
 CRESS-GLUE is a specialized resource designed to support the comparative genomic analysis of circular Rep-encoding single-stranded DNA (CRESS DNA) viruses (phylum Cressdnaviricota), developed using the [GLUE software framework](https://github.com/giffordlabcvr/gluetools).
 
 
