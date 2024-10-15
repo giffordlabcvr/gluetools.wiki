@@ -64,7 +64,7 @@ The discontinuation of CoV-GLUE's development was closely tied to the departure 
 
 ### Core Project Overview
 
-| **Virus** | SARS coronavirus (SARS-COV2) |
+| **Virus** | SARS coronavirus 2 (SARS-COV2) |
 | --- | --- |
 | **Development Period** | 2019-2022 |
 | **Lead Developer** | Josh Singer |
