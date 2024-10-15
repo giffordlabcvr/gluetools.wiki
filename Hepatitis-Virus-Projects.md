@@ -126,9 +126,7 @@ Hepatitis E virus (HEV)is an important cause of viral hepatitis, primarily trans
 
 ## Scope & History
 
-HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research (CVR)** from 2015-2016. HEV was the first virus to which the GLUE software framework was applied. It provided a test of GLUE's capabilities, following the release of an early version of the framework.
-
-The project led to the implementation of a web-based **HEV-GLUE resource**, which was hosted by the CVR, but has now been discontinued. 
+HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research (CVR)** from 2015-2016. HEV was the first virus to which the GLUE software framework was applied. It provided a test of GLUE's capabilities, following the release of an early version of the framework. The project led to the implementation of a web-based **HEV-GLUE resource**, which was hosted by the CVR, but has now been discontinued. 
 
 ### Features
 
