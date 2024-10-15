@@ -30,7 +30,7 @@
 3. **[Arboviruses](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects)**
 4. **[Respiratory Viruses](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects)**
 5. **[Animal Viruses](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects)**
-6. **[Spillover Viruses](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Projects)**
+6. **[Spillover Viruses](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects)**
 7. **[[Virus Diversity Projects]]**
 8. **[Retroviruses](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)**
 
