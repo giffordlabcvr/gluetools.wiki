@@ -45,8 +45,6 @@ Sequence data are richly annotated with gene features and isolate-associated inf
 
 ## CoV-GLUE
 
-CoV-GLUE, enabled by GLUE, was developed during the early stages of the SARS-COV2 pandemic. 
-
 CoV-GLUE, enabled by GLUE, was developed rapidly in response to the COVID-19 pandemic, an online version hosted by the University of Glasgow Centre for Virus Research (CVR) went live on February 5th, 2020.
 
 The aim of CoV-GLUE was supporting rapid deployment of virus analysis resources, assisting researchers in understanding SARS-COV2 sequence variation and its potential functional impacts. The platform allowed users to access and analyze SARS-CoV-2 data through an online interface. CoV-GLUE was also integrated into the COVID-19 Genomics UK (COG-UK) infrastructure, where users could access a broader range of data and functionality via CLIMB, including scriptable tools for accessing both GISAID and COG-UK datasets.
