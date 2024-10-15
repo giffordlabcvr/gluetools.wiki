@@ -21,6 +21,10 @@ This page provides a comprehensive list of GLUE projects developed for **respira
 
 ## Flu-GLUE
 
+### Background
+
+### Scope & History
+
 Flu-GLUE is a sequence-oriented resource for comparative genomic analysis of influenza viruses, developed using the GLUE software framework. It provides a freely accessible, public-facing platform that offers a phylogenetically-structured collection of all publicly available influenza sequence data.
 
 Sequence data are richly annotated with gene features and isolate-associated information. Flu-GLUE also contains reference sequences for all influenzavirus species and subtypes, multiple sequence alignments, and clade defintions for all influenza virus segments.
@@ -44,6 +48,10 @@ Sequence data are richly annotated with gene features and isolate-associated inf
 * * * * *
 
 ## CoV-GLUE
+
+### Background
+
+### Scope & History
 
 CoV-GLUE was developed and implemented quickly in response to the COVID-19 pandemic, going live on February 5, 2020. Hosted by the University of Glasgow Centre for Virus Research, it served as a key resource for analyzing SARS-CoV-2 genome sequences with a focus on tracking amino acid replacements and coding region indels. Users could submit their own sequences to receive interactive reports, which included visualizations of phylogenetic classification and highlighted potentially significant genomic variations, such as primer mismatches. CoV-GLUE also maintained a browsable database of observed amino acid variations across SARS-CoV-2 sequences from the pandemic.
 
