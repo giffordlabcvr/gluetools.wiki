@@ -38,8 +38,6 @@ HBV-GLUE addresses a key challenge to the development of HBV genomics resources:
 
 ### Features
 
-**Features**
-
 -   **HBV Sequence Database:**
 
     -   Daily updated database of HBV sequences and metadata from NCBI, organized by clades (genotypes, subgenotypes).
