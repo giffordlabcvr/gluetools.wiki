@@ -7,8 +7,8 @@ Project descriptions have been grouped into subsets as follows:
 -   [Hepatitis Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects)
 -   [Arbovirus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects)
 -   [Respiratory Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects)
--   [Spillover Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/#Spillover-Virus-Projects)
--   [Animal Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/#Animal-Virus-Projects)
+-   [Spillover Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects)
+-   [Animal Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects)
 -   [Virus Family-Level Projects](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects)
 -   [Retrovirus and ERV Projects](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)
 
