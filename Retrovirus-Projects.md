@@ -1,4 +1,4 @@
-## Background
+## Overview
 
 Retroviruses are a unique group of RNA viruses that replicate through a process of reverse transcription, integrating their genetic material into the host genome. This integration allows them to persist as proviruses, blurring the line between infectious agents and endogenous elements within the host's genetic material. Retroviruses, such as human immunodeficiency virus (HIV) and human T-lymphotropic virus (HTLV), are best known for their role in causing significant human diseases. However, their study extends beyond traditional virology, as they exist at the interface of infectious agents and genetic elements, reflecting their dual nature as both viruses and molecular components of host genomes. Their capacity for long-term integration enables retroviruses to drive genetic evolution, influencing gene expression and the genomic architecture of host organisms.
 
