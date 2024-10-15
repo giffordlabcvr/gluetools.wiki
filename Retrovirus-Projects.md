@@ -15,7 +15,6 @@ This page provides a comprehensive list of GLUE projects developed for **retrovi
 -   Endogenous Retroviruses: ERVdb: [ERVdb](#ERVdb)
 -   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](#Deltaretrovirus-GLUE)
--   Feline Leukemia Virus: [FeLV-GLUE](#FeLV-GLUE)
 
 <br>
 
@@ -88,13 +87,5 @@ Deltaretrovirus-GLUE is a sequence-oriented resource for comparative genomic ana
 | **Status** | Mature. Actively being developed |
 
 <br>
-
-* * * * *
-
-
-## FeLV-GLUE
-
-FeLV-GLUE is a sequence-oriented resource for comparative genomic analysis of feline leukemia virus (FeLV), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework. 
-
 
 * * * * *
