@@ -4,6 +4,10 @@ Retroviruses are a unique group of RNA viruses that replicate through a process 
 
 This interface between infection and host biology positions retroviruses as a focal point not only in the study of viral pathogenesis but also in understanding fundamental biological processes. Endogenous retroviruses (ERVs), remnants of ancient infections, now comprise a significant portion of vertebrate genomes, contributing to host evolution and playing roles in immunity, reproduction, and gene regulation. Retroviral research bridges virology and whole-organism biology, providing insights into viral-host co-evolution, the origins of genomic innovations, and the mechanisms underlying viral persistence and immune evasion. The study of retroviruses, therefore, encompasses both their role as pathogens and as long-term genomic elements, making them critical to fields ranging from molecular evolution to cancer biology and gene therapy
 
+<br>
+
+* * * * *
+
 ## Contents
 
 This page provides a comprehensive list of GLUE projects developed for **retroviruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
@@ -12,6 +16,8 @@ This page provides a comprehensive list of GLUE projects developed for **retrovi
 -   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](#Deltaretrovirus-GLUE)
 -   Feline Leukemia Virus: [FeLV-GLUE](#FeLV-GLUE)
+
+<br>
 
 * * * * *
 
@@ -22,6 +28,8 @@ This page provides a comprehensive list of GLUE projects developed for **retrovi
 ERVdb is a GLUE resource for endogenous retroviruses.
 
 ### Features
+
+<br>
 
 * * * * *
 
@@ -59,13 +67,27 @@ ERVdb is a GLUE resource for endogenous retroviruses.
   - **[Lentivirus-GLUE-FIV](https://github.com/giffordlabcvr/Lentivirus-GLUE-FIV)**: feline immunodeficiency viruses (FIVs), adds all NCBI sequence data.
   - **[Lentivirus-GLUE-ERV](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV)**: adds lentivirus sequences that occur as endogenous retroviruses (ERVs).
 
-* * * * *
+<br>
 
+* * * * *
 
 ## Deltaretrovirus-GLUE
 
 Deltaretrovirus-GLUE is a sequence-oriented resource for comparative genomic analysis of deltaretroviruses (family *Retroviridae*, genus *Deltaretrovirus*), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework. 
 
+### Core Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Development Period** | 2018-2024 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE)) |
+| **Status** | Mature. Actively being developed |
+
+<br>
 
 * * * * *
 
