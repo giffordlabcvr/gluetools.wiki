@@ -4,6 +4,8 @@ Arboviruses, or arthropod-borne viruses, represent a diverse group of pathogens 
 
 The increasing incidence of arboviral diseases necessitates robust surveillance and control measures to mitigate their impact on public health. Effective strategies include vector control initiatives, personal protective measures, and the development of vaccines, with successful vaccines available for certain arboviruses like yellow fever. Research is crucial for developing innovative approaches to control arboviral diseases and addressing the challenges they pose to global health.
 
+<br>
+
 * * * * *
 
 ## Contents
@@ -16,6 +18,8 @@ This page provides a comprehensive list of GLUE projects developed for **arbovir
 -   West Nile virus: [WNV-GLUE](#WNV-GLUE)
 -   Zika virus: [Zika-GLUE](#Zika-GLUE)
 -   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
+
+<br>
 
 * * * * *
 
@@ -51,6 +55,8 @@ CHIKV-GLUE provides a broad foundation for comparative genomics studies of **chi
 | **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/CHIKV-GLUE)** |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | None Yet |
+
+<br>
 
 * * * * *
 
@@ -90,6 +96,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 
 -   **[NCBI-Dengue-GLUE](https://github.com/giffordlabcvr/NCBI-Dengue-GLUE)**: Adds all GenBank sequences. 
 
+<br>
 
 * * * * *
 
@@ -124,6 +131,8 @@ It represents the fourth flavivirus-focused project family developed by the Giff
 | **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/YFV-GLUE)** |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | None Yet |
+
+<br>
 
 * * * * *
 
@@ -161,6 +170,8 @@ WNV-GLUE provides a broad foundation for comparative genomics studies of West Ni
 | **Status** | Mature. Actively being developed |
 | **User Guide** | None Yet |
 
+<br>
+
 * * * * *
 
 ## Zika-GLUE
@@ -196,5 +207,6 @@ Zika-GLUE was commissioned in October 2024 and is currently under construction.
 | **Status** | Incomplete. Version 1 currently being developed |
 | **User Guide** | None Yet |
 
+<br>
 
 * * * * *
