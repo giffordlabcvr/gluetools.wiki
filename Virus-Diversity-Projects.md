@@ -30,9 +30,9 @@ Parvoviruses are a diverse group of small, non-enveloped DNA viruses that infect
 
 Beyond their role as pathogens, parvoviruses are also **next-generation therapeutic tools**. One group - the **adeno-associated viruses (AAVs)** - have been successfully developed as **[gene therapy vectors](https://doi.org/10.1038/s41573-019-0012-9)** and are at the forefront of advancements in human gene therapy.
 
-
 ### Scope and History
 
+Developed for paleovirology and virus discovery purposes. Role in mapping of endogenous parvovirus distribution (the parvovirus 'fossil record') and paleovirological investigations of ancient capsids. Role in characterising novel viruses and virus groups. Connection to gene therapy - investigation of safe harbour sites for integration.
 
 ### Features
 
