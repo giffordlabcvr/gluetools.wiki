@@ -54,13 +54,13 @@ WARNING: The 'vendor' config element is deprecated as of GLUE 1.1.6 or later.
 
 * * * * *
 
-## Why This Might Work:
+### Why This Might Work:
 
 This workaround forces GLUE to bypass some of MySQL's SSL configuration checks, which might be causing the communication link failure. MySQL may default to trying an SSL connection, and the `useSSL=false` parameter could interfere with this process in certain versions of the MySQL JDBC driver.
 
 * * * * *
 
-## Permanent Solution:
+### Permanent Solution:
 
 Downgrading MySQL to an earlier version (pre-v8) has also been suggested by some users as a potential fix. However, compatibility with your broader system setup should be considered before making such changes.
 
