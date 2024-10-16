@@ -4,6 +4,10 @@ Several GLUE projects have been designed to facilitate comparative genomic analy
 
 A key feature of these broader-scope projects is their incorporation of extension layers for endogenous viral elements (EVEs). This allows researchers to include ancient viral sequences in their analyses, providing deeper evolutionary context. While these projects cover a wider range of viral diversity, they are also structured to serve as foundational resources. Researchers can build on these projects by developing extension layers that focus on more specific groups of viruses or even individual species, ensuring flexibility for a variety of research aims.
 
+<br>
+
+* * * * *
+
 ## Contents
 
 This page provides a comprehensive list of GLUE projects so far developed in the Gifford lab that focus on virus groups:
@@ -13,8 +17,6 @@ This page provides a comprehensive list of GLUE projects so far developed in the
 -   Hepadnaviruses: [Hepadnavirus-GLUE](#Hepadnavirus-GLUE)
 -   CRESS DNA viruses: [CRESS-GLUE](#CRESS-GLUE)
 -   Filoviruses: [Filovirus-GLUE](#Filovirus-GLUE)
-
-
 
 <br>
 
