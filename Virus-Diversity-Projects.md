@@ -79,7 +79,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 ### Scope and History
 
-**Flavivirus-GLUE** is a specialized resource designed to support the comparative analysis of [flavivirid](https://ictv.global/report/chapter/flaviviridae/flaviviridae) genomes. Developed in the context of paleovirological investigations.
+**Flavivirus-GLUE** was developed to support the comparative genomic analysis of [flavivirids](https://ictv.global/report/chapter/flaviviridae/flaviviridae), with a particular focus on paleovirological studies of endogenous viral elements (EVEs) derived from this group. Flaviviruses are ideal candidates for ecological and evolutionary research due to their global public health significance, diverse transmission routes, and wide geographical distribution. Their high mutation rates, rich genomic data, and importance in vaccine and drug development have driven extensive research into their evolution and ecology. Flavivirus-GLUE leverages these characteristics to facilitate deeper insights into flavivirus evolution, host-virus interactions, and viral persistence, while also providing a foundation for studying broader ecological and evolutionary patterns within this viral family.
 
 ### Features 
 
