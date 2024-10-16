@@ -9,7 +9,7 @@ Projects have been grouped into categories as follows:
 -   [Respiratory Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects)
 -   [Spillover Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects)
 -   [Animal Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects)
--   [Virus Family-Level Projects](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects)
+-   [Virus Diversity Projects](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects)
 -   [Retrovirus and ERV Projects](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)
 
 Note: some projects occur in more than one category, and are listed in each.
