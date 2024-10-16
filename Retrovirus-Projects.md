@@ -24,7 +24,13 @@ This page provides a comprehensive list of GLUE projects developed for **retrovi
 
 ## Lentivirus-GLUE
 
+
+### Background
+
 **Lentivirus-GLUE** is a specialized resource designed to support the  support comparative genomic and evolutionary analysis of lentiviruses. Lentiviruses are complex retroviruses that cause chronic diseases in humans and animals, with HIV being the most well-known example. Their high variability and ability to evade the immune system make them particularly challenging to manage and treat.
+
+### Scope and History
+
 
 ### Features
 
@@ -68,6 +74,9 @@ Deltaretroviruses are a group of retroviruses that primarily infect mammals, inc
 
 **Deltaretrovirus-GLUE** is a specialized resource designed to support comparative genomic and evolutionary analysis of deltaretroviruses, developed using the [GLUE](http://glue-tools.cvr.gla.ac.uk/) framework. 
 
+### Scope and History
+
+
 ### Core Project Overview
 
 | **Property** | Description |
@@ -89,6 +98,9 @@ Deltaretroviruses are a group of retroviruses that primarily infect mammals, inc
 ### Background
 
 ERVdb is a GLUE resource for endogenous retroviruses.
+
+### Scope and History
+
 
 ### Features
 
