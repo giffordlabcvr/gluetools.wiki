@@ -119,7 +119,11 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 
 ### Scope and History
 
-Hepadnavirus-GLUE is a specialized resource designed to facilitate comparative analysis of hepadnavirus genomes. It aims to provide researchers with tools to explore genetic diversity and functional genomics in a standardized, extensible environment. It was developed in the context of **[paleovirological investigations](https://doi.org/10.1093/ve/veab012)** focussed on endogenous viral element (EVE) sequences derived from hepadnaviruses.
+Hepadnavirus-GLUE is a specialized resource designed to facilitate comparative analysis of hepadnavirus genomes. It aims to provide researchers with tools to explore genetic diversity and functional genomics in a standardized, extensible environment. It was developed in the context of **[paleovirological investigations](https://doi.org/10.1093/ve/veab012)** focussed on endogenous viral element (EVE) sequences derived from hepadnaviruses, often referred to as endogenous hepadnaviruses (eHBVs).
+
+The study of eHBVs has been hindered not only by the degraded state of these sequences due to germline mutation, but also the circular hepadnavirus genome, which complicate the recovery of ancestral structures from eHBV insertions. Additional challenges arise from intra-genomic duplication and rearrangement, and the similarity between the hepadnaviral polymerase and reverse transcriptase genes of retroelements, which can obscure genomic interpretation.
+
+Hepadnavirus-GLUE was developed to address these challenges by offering a novel, data-oriented approach. This resource not only compiles all relevant data—virus genome sequences, multiple sequence alignments, genome feature annotations, and other sequence-associated information—but also represents the semantic relationships between these data items. Through the GLUE engine, researchers can easily reproduce and build upon previous analyses, facilitating the study of eHBVs and enabling further comparative investigations across vertebrate species. This platform provides a robust foundation for advancing research into the evolutionary history and genomic impacts of hepadnaviruses.
 
 ### Features
 
