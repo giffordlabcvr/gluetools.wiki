@@ -1,6 +1,5 @@
-* Messy exit
+1. Issue: [[MySQL Connection Failure and GLUE Exit Crashes]]
 
-* SSL-related errors on startup
+2. Issue: [[Error on Exit]]
 
-* French encoding Date format issue
-
+2. French Date Encoding
