@@ -24,7 +24,7 @@ Note: some projects occur in more than one category, and are listed in each.
 -   Hepatitis C Virus: [HCV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HCV-GLUE)
 -   Hepatitis E Virus: [HEV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HEV-GLUE)
 
-### Arbovirus Projects
+### [Arbovirus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects)
 
 -   Chikungunya virus: [CHIKV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#CHIKV-GLUE)
 -   Dengue virus: [Dengue-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Dengue-GLUE)
