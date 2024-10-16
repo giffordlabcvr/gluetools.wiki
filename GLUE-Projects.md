@@ -18,7 +18,7 @@ Note: some projects occur in more than one category, and are listed in each.
 
 ## Complete List of Projects
 
-### Hepatitis Virus Projects
+### [Hepatitis Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects)
 
 -   Hepatitis B Virus: [HBV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HBV-GLUE)
 -   Hepatitis C Virus: [HCV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects#HCV-GLUE)
