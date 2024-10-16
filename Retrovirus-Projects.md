@@ -62,7 +62,11 @@ This page provides a comprehensive list of GLUE projects developed for **retrovi
 
 ## Deltaretrovirus-GLUE
 
-Deltaretrovirus-GLUE is a sequence-oriented resource for comparative genomic analysis of deltaretroviruses (family *Retroviridae*, genus *Deltaretrovirus*), developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework. 
+### Background
+
+Deltaretroviruses are a group of retroviruses that primarily infect mammals, including humans. They are characterized by their ability to establish lifelong infections, often leading to severe diseases such as leukemia and lymphoma. Notable deltaretroviruses include Human T-lymphotropic virus type 1 (HTLV-1), which causes adult T-cell leukemia/lymphoma (ATLL), and Bovine Leukemia Virus (BLV), which induces leukemia in cattle.
+
+**Deltaretrovirus-GLUE** is a specialized resource designed to support comparative genomic and evolutionary analysis of deltaretroviruses, developed using the [GLUE](http://glue-tools.cvr.gla.ac.uk/) framework. 
 
 ### Core Project Overview
 
