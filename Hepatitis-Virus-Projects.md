@@ -6,7 +6,7 @@ Control and prevention strategies for hepatitis viruses are critical in mitigati
 
 Despite these advancements, many hepatitis virus infections remain undiagnosed and untreated, particularly in low-resource settings. Continued research is essential to enhance understanding of hepatitis viruses, their epidemiology, and the development of new diagnostic tools and therapeutic options. By improving awareness and access to care, public health initiatives can address the growing challenge of hepatitis virus infections, ultimately reducing the burden of liver disease globally.
 
-During the development of GLUE at the University of Glasgow Centre for Virus Research (CVR), particular emphasis was placed on hepatitis viruses, reflecting the CVR's focus on hepatitis research at that time. Several hepatitis-related projects were initiated as part of this effort, showcasing the flexibility of the GLUE framework in managing virus genomic data and supporting collaborative research. Web interfaces were created for some of these projects, and the CVR hosts online instances of these.
+During the development of GLUE at the University of Glasgow Centre for Virus Research (CVR), particular emphasis was placed on hepatitis viruses, reflecting the CVR's focus on hepatitis research at that time. Several hepatitis-related projects were initiated as part of this effort, showcasing the flexibility of the GLUE framework in managing virus genomic data and supporting collaborative research. Web interfaces were created for all of these projects, and the CVR continues to host online web UI instances for some (HCV and HBV).
 
 <br>
 
