@@ -33,20 +33,20 @@ Note: some projects occur in more than one category, and are listed in each.
 -   Zika virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
 -   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
 
-### Respiratory Virus Projects
+### [Respiratory Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects)
 
 -   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
 -   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
 
-### Spillover Virus Projects
+### [Spillover Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects)
 
--   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#RABV-GLUE)
+-   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#RABV-GLUE)
 
-### Animal Virus Projects
+### [Animal Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects)
 
 -   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
 
-### Virus Family-Level Projects
+### [Virus Diversity Projects](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects)
 
 -   Parvoviruses: [Parvovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Parvovirus-GLUE)
 -   Flaviviruses: [Flavivirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Flavivirus-GLUE)
@@ -54,7 +54,7 @@ Note: some projects occur in more than one category, and are listed in each.
 -   Hepadnaviruses: [Hepadnavirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Hepadnavirus-GLUE)
 -   CRESS DNA viruses: [CRESS-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#CRESS-GLUE)
 
-### Retrovirus and ERV Projects
+### [Retrovirus and ERV Projects](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)
 
 -   Lentiviruses: [Lentivirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Lentivirus-GLUE)
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Deltaretrovirus-GLUE)
