@@ -45,7 +45,7 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 | **Virus** | Rabies virus (RABV) |
 | --- | --- |
 | **Development Period** | 2016-2022 |
-| **Developers** | Josh Singer, Robert J Gifford |
+| **Lead Developers** | Josh Singer |
 | **Main Objectives** | Surveillance, Outbreak Response, Genotyping |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
@@ -72,5 +72,18 @@ Lassa virus (LASV) is an arenavirus responsible for Lassa fever, a viral hemorrh
 Lassa fever is a priority disease for public health organizations such as the World Health Organization (WHO) due to its epidemic potential and the high mortality rates associated with severe cases. Regular outbreaks place considerable strain on healthcare systems in affected regions, and the potential for Lassa virus to spread beyond endemic areas (through travel) raises global health concerns.
 
 [Lassa-GLUE](https://github.com/giffordlabcvr/Lassa-GLUE).
+
+### Core Project Overview
+
+| **Virus** | Lassa virus |
+| --- | --- |
+| **Development Period** | 2019-2020 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Surveillance, Outbreak Response |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Lassa-GLUE)** |
+| **Online Access** | **None** |
+| **Status** | Mature. Not currently being developed |
 
 * * * * *
