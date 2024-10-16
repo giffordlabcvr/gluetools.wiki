@@ -1,4 +1,4 @@
-## Description
+### Description
 
 Users may encounter database connection failures and crashes when starting GLUE with certain versions of MySQL. Specifically, the crash can occur when GLUE is configured to connect to a MySQL database with the ?useSSL=false parameter in the connection URL, and GLUE outputs errors related to "Communications link failure" or "Database connection error."
 
