@@ -155,9 +155,11 @@ Hepadnavirus-GLUE is a specialized resource designed to facilitate comparative a
 
 ### Background
 
+CRESS (circular rep-encoding single-stranded) DNA viruses are a diverse array of circular single-stranded DNA viruses. They have a broad host range, infecting animals, plants, fungi, diatoms, and other eukaryotes. They encompass circoviruses, geminiviruses, and nanoviruses, among others.
+
 ### Scope & History
 
-CRESS-GLUE is a specialized resource designed to support the comparative genomic analysis of circular Rep-encoding single-stranded DNA (CRESS DNA) viruses (phylum Cressdnaviricota), developed using the [GLUE software framework](https://github.com/giffordlabcvr/gluetools).
+CRESS-GLUE is a specialized resource designed to support the comparative genomic analysis of circular Rep-encoding single-stranded DNA (CRESS DNA) viruses (phylum Cressdnaviricota). It was developed in the context of paleovirological investigations focussing on EVEs derived from this virus phylum.
 
 
 ### Core Project Overview
