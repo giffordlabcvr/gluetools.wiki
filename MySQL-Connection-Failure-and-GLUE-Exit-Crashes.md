@@ -2,7 +2,7 @@
 
 Users may encounter database connection failures and crashes when starting GLUE with certain versions of MySQL. Specifically, the crash can occur when GLUE is configured to connect to a MySQL database with the ?useSSL=false parameter in the connection URL, and GLUE outputs errors related to "Communications link failure" or "Database connection error."
 
-**Example Error:**
+#### xample Error:
 
 ```
 Exception in thread "main" uk.ac.gla.cvr.gluetools.core.GluetoolsEngineException: Database connection error: Communications link failure
@@ -12,8 +12,6 @@ Exception in thread "main" uk.ac.gla.cvr.gluetools.core.GluetoolsEngineException
 
 -   MySQL v5.7 and v8.x
 -   GLUE versions 1.1.6 or later
-
-* * * * *
 
 **Possible Cause:** This issue may stem from a bug in the MySQL JDBC driver or a misconfiguration in how SSL is handled during the database connection. MySQL's handling of SSL connections and the `useSSL` flag in the JDBC URL can sometimes cause inconsistent behavior, leading to failed connections and crashes.
 
