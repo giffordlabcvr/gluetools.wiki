@@ -17,6 +17,9 @@ This page provides a comprehensive list of GLUE projects developed for **retrovi
 -   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](#Deltaretrovirus-GLUE)
 -   Endogenous Retroviruses: ERVdb: [ERVdb](#ERVdb)
+-   Human Endogenous Retroviruses: ERVdb-Homo-sapiens: [HERVdb](#ERVdb)
+-   Mouse Endogenous Retroviruses: ERVdb-Mus-musculus: [MuERVdb](#ERVdb)
+-   Equine Endogenous Retroviruses: ERVdb-Equus-caballus: [EqERVdb](#ERVdb)
 
 <br>
 
