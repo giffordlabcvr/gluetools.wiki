@@ -2,4 +2,4 @@
 
 2. Issue: [[Error on Exit]]
 
-2. French Date Encoding
+2. Issue: [[French Date Encoding]]
