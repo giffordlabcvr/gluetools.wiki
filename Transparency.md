@@ -51,8 +51,6 @@ GLUE offers a robust set of features that directly tackle these transparency-rel
 
 ### Conclusion
 
-Transparency in comparative genomics is vital for effective virus outbreak and pandemic control, as it ensures that data and analyses are open, reproducible, and trustworthy. GLUE's structured approach to data sharing, its integration with public databases, its open-source nature, and its emphasis on quality control and documentation make it a powerful tool for enhancing transparency in genomic research. By addressing key transparency-related issues, GLUE can significantly contribute to improving public health responses and fostering global collaboration during viral outbreaks and pandemics.
-
-The adoption of frameworks like GLUE in genomic studies can play a crucial role in accelerating scientific discoveries, informing public health decisions, and ultimately saving lives in the face of emerging infectious diseases.
+Transparency in comparative genomics is vital for effective virus outbreak and pandemic control, as it ensures that data and analyses are open, reproducible, and trustworthy. GLUE's structured approach to data sharing, its integration with public databases, its open-source nature, and its emphasis on quality control and documentation make it a powerful tool for enhancing transparency in genomic research. By addressing key transparency-related issues, GLUE aims to improve public health responses and fostering global collaboration during viral outbreaks and pandemics.
 
 * * * * *
