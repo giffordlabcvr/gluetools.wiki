@@ -19,6 +19,7 @@
 1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
 2. **[Command Layer](https://github.com/giffordlabcvr/gluetools/wiki/Command-Line-Interpreter)**
 3. **[[Schema Extensions]]**
+4. **[[Modules]]**
 4. **[Alignments](https://github.com/giffordlabcvr/gluetools/wiki/Alignment-Tree)**
 5. **[[Variations]]**
 5. **[[Scripting Layer]]**
