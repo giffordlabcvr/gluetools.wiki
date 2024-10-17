@@ -41,6 +41,7 @@ Note: some projects occur in more than one category, and are listed in each.
 ### [Spillover Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects)
 
 -   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#RABV-GLUE)
+-   Lassa virus: [Lassa-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#Lassa-GLUE)
 
 ### [Animal Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects)
 
