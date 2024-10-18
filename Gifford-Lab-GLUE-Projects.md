@@ -8,25 +8,11 @@ Through these projects, GLUE tackles many of the unique features of viral genome
 
 * * * * *
 
-## Projects by Category
+## Complete List of Projects
 
 This page provides a comprehensive list of GLUE projects that have so far been developed in the Gifford Lab. For more information about individual projects please follow the links.
 
-Projects have been grouped into categories as follows:
-
--   [Hepatitis Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects)
--   [Arbovirus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects)
--   [Respiratory Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects)
--   [Spillover Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects)
--   [Animal Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects)
--   [Virus Diversity Projects](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects)
--   [Retrovirus and ERV Projects](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)
-
-Note: some projects occur in more than one category, and are listed in each.
-
-* * * * *
-
-## Complete List of Projects
+Projects have been grouped into categories. Please note that some projects occur in more than one category, and are listed in each.
 
 ### [Hepatitis Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects)
 
