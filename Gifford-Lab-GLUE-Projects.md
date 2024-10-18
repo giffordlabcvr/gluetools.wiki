@@ -1,6 +1,6 @@
 ## Background 
 
-The development of GLUE was driven by the goal of supporting a wide range of research projects within the **[Gifford Lab](https://github.com/giffordlabcvr)**, recognizing the commonalities in genomic analysis techniques across diverse scientific contexts. By designing GLUE to address these overlapping needs, it became possible to develop the platform without the need for explicit funding dedicated to GLUE itself. Instead, its evolution has been closely tied to its contributions to various funded research initiatives, spanning several types of viral and host genomic resources.
+The development of GLUE was driven by the goal of supporting a wide range of research projects within the **[Gifford Lab](https://github.com/giffordlabcvr)**, recognizing the commonalities in genomic analysis techniques across diverse scientific contexts. By designing GLUE to address these overlapping needs, it became possible to develop the platform without the need for explicit funding dedicated to GLUE itself. Instead, its development has been closely tied to its contributions to various funded research initiatives, spanning several types of viral and host genomic resources.
 
 This vision for GLUE emphasized synergy between different areas of genomics research, enabling collaborative use of both data and analytical methods across numerous scientific contexts. The projects listed in this section showcase how GLUE can serve as a foundation for a broad spectrum of research and operational activities related to the viruses and virus groups they encompass.
 
