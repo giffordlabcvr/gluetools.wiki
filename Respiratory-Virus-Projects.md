@@ -91,7 +91,7 @@ The discontinuation of CoV-GLUE's development was closely tied to the departure 
 | **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/COV-GLUE)** |
 | **Online Access** | **University of Glasgow CVR, (Discontinued)** |
 | **Status** | Mature. Discontinued & not currently being developed |
-| **User Guide** | None yet |
+| **User Guide** | None available or planned |
 
 <br>
 
