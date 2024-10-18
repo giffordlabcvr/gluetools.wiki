@@ -8,6 +8,8 @@ Through these projects, GLUE tackles many of the unique features of viral genome
 
 This page provides a comprehensive list of GLUE projects that have so far been developed in the Gifford Lab. For more information about individual projects please follow the links.
 
+* * * * *
+
 ## Projects by Category
 
 Projects have been grouped into categories as follows:
