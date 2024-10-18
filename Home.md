@@ -25,10 +25,6 @@ GLUE provides a framework for the development of sequence data-oriented 'project
 -   **Integrated Phylogenetics & Sequence Analysis**: Phylogenetic tree generation, sequence variation analyses, and metadata-driven querying provide powerful tools for evolutionary and epidemiological investigations, supported by standardized and custom datasets.
 
 
-## Why Use GLUE?
-
-GLUE provides a standardized yet customizable platform for genomic analyses. It enhances collaboration within research teams, supports reproducibility in analyses, and enables integration with existing bioinformatics workflows. Whether you're working on comparative genomics, phylogenetic analysis, or custom data processing, GLUE offers the tools necessary to streamline your research.
-
 ## Getting Started
 
 This user guide serves to introduce new users to the capabilities of GLUE, guiding you through the process of navigating its features, from basic command usage to advanced scripting techniques. In addition to providing step-by-step instructions, it offers essential background on GLUE’s commitment to open science and collaborative research. 
