@@ -6,11 +6,11 @@ This vision for GLUE emphasized synergy between different areas of genomics rese
 
 Through these projects, GLUE tackles many of the unique features of viral genomes, such as circular genomes, frameshifting translation mechanisms, and overlapping genes, making it a versatile platform for exploring complex genomic landscapes. For researchers interested in extending GLUE to other viruses or even host genes, the projects listed here can serve as valuable templates, providing a starting point for new project development.
 
-This page provides a comprehensive list of GLUE projects that have so far been developed in the Gifford Lab. For more information about individual projects please follow the links.
-
 * * * * *
 
 ## Projects by Category
+
+This page provides a comprehensive list of GLUE projects that have so far been developed in the Gifford Lab. For more information about individual projects please follow the links.
 
 Projects have been grouped into categories as follows:
 
