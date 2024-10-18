@@ -59,7 +59,7 @@ Developed for paleovirology and virus discovery purposes. Role in mapping of end
 | **Associated Tools** | BLAST+, RAXML |
 | **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Parvovirus-GLUE)** |
 | **Status** | Mature. Actively being developed |
-| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki) |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki)** |
 
 ### Extensions
 
@@ -101,7 +101,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 | **Associated Tools** | BLAST+, RAXML |
 | **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE)** |
 | **Status** | Mature. Actively being developed |
-| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki) |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki)** |
 
 ### Extensions
 
@@ -145,7 +145,7 @@ Hepadnavirus-GLUE was developed to address these challenges by offering a novel,
 | **Associated Tools** | BLAST+, RAXML |
 | **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE)** |
 | **Status** | Mature. Actively being developed |
-| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Hepadnavirus-GLUE/wiki) |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki)** |
 
 ### Extensions
 
@@ -177,7 +177,7 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 | **Associated Tools** | BLAST+, RAXML |
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/CRESS-GLUE)) |
 | **Status** | Mature. Not currently being developed |
-| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/CRESS-GLUE/wiki) |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/CRESS-GLUE/wiki)** |
 
 ### Extensions
 
