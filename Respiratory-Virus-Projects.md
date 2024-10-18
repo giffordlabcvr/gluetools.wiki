@@ -34,10 +34,9 @@ This page provides a comprehensive list of GLUE projects developed for **respira
 
 Flu-GLUE is an open resource supporting the comparative genomic analysis of influenza viruses. This resource facilitates the study of **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**, emphasizing collaborative research through decentralized data sharing.
 
-Flu-GLUE distinguishes itself from existing resources for influenza virus genomics (such as [EpiFlu](https://gisaid.org/about-us/acknowledgements/epiflu/) and [BV-BRC](https://www.bv-brc.org/)) by promoting a decentralized model of data sharing, where users can directly share data, tools, and insights with each other. This decentralized approach can accelerate discoveries and improve responses to influenza outbreaks by fostering a more dynamic exchange of data and knowledge.
+Unlike centralized resources such as [EpiFlu](https://gisaid.org/about-us/acknowledgements/epiflu/) and [BV-BRC](https://www.bv-brc.org/), Flu-GLUE promotes a **decentralized model** where users can share data, tools, and insights directly with one another. This approach encourages a more dynamic exchange of knowledge, accelerating discoveries and improving responses to influenza outbreaks.
 
-This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges. It also  supports the development of **common standards**, and **best practices** for genomic analysis, ensuring consistency and accuracy across different research projects. By promoting **decentralized data sharing** and a community-driven approach, Flu-GLUE enables researchers to build upon each other's work, fostering greater collaboration and reproducibility in influenza genomics.
-
+Through **decentralized governance**, Flu-GLUE facilitates **direct interaction** among researchers, allowing for shared tool development, data refinement, and the establishment of **common standards** and **best practices**. This ensures consistency and accuracy in genomic analysis across different projects. By enabling researchers to build on each other's work, Flu-GLUE strengthens collaboration, enhances reproducibility, and drives innovation in influenza research.
 ### Core Project Overview
 
 | **Property** | Value/Description |
