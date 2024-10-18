@@ -34,9 +34,7 @@ This page provides a comprehensive list of GLUE projects developed for **respira
 
 Flu-GLUE is an open resource supporting the comparative genomic analysis of influenza viruses. This resource facilitates the study of **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**, emphasizing collaborative research through decentralized data sharing.
 
-Traditional approaches to influenza genome data analysis often rely on **centralized repositories**, which follow a **'hub-and-spoke' model**. This model restricts collaboration, scalability, and the reproducibility of data analysis, as researchers and public health professionals tend to work in silos. This fragmentation can limit the sharing of resources and prevent researchers from fully benefiting from each other's work.
-
-**Flu-GLUE** aims to addresses these issues by offering a **decentralized, customizable platform** that allows users to **build and share localized resources**. By fostering collaboration within a **distributed network**, Flu-GLUE can promote the emergence of **user-driven communities** that develop shared computational tools and standards. This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges.
+A core strength of **Flu-GLUE** is its ability to foster collaboration and reproducibility in influenza genomics. By promoting **decentralized data sharing** and a community-driven approach, Flu-GLUE enables researchers to build upon each other's work. This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges. It also  supports the development of **common standards**, and **best practices** for genomic analysis, ensuring consistency and accuracy across different research projects.
 
 ### Core Project Overview
 
