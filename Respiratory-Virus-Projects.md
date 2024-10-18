@@ -49,7 +49,7 @@ This **decentralized governance model** promotes **direct interaction** between 
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/Flu-GLUE)** |
-| **Status** | Mature. Currently being developed |
+| **Status** | Beta Version. Ongoing development 2024 |
 | **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Flu-GLUE/wiki)** |
 
 <br>
