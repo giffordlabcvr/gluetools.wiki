@@ -50,7 +50,7 @@ Traditional approaches to influenza genome data analysis often rely on **central
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/Flu-GLUE)** |
 | **Status** | Mature. Currently being developed |
-| **User Guide** | None yet |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Flu-GLUE/wiki)** |
 
 <br>
 
