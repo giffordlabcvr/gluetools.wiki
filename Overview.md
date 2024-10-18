@@ -23,4 +23,10 @@
 7.  **Collaboration Platforms**:\
     GLUE can serve as a collaborative platform where researchers can share data, analyses, and workflows. This fosters interdisciplinary collaboration, allowing teams to combine expertise and resources in tackling complex genomic research questions.
 
+
+## Why Use GLUE?
+
+GLUE provides a standardized yet customizable platform for genomic analyses. It enhances collaboration within research teams, supports reproducibility in analyses, and enables integration with existing bioinformatics workflows. Whether you're working on comparative genomics, phylogenetic analysis, or custom data processing, GLUE offers the tools necessary to streamline your research.
+
+
 * * * * *
