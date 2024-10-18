@@ -47,9 +47,9 @@ Projects have been grouped into categories. Please note that some projects occur
 
 -   Parvoviruses: [Parvovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Parvovirus-GLUE)
 -   Flaviviruses: [Flavivirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Flavivirus-GLUE)
--   Filoviruses: [Filovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Filovirus-GLUE)
 -   Hepadnaviruses: [Hepadnavirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Hepadnavirus-GLUE)
 -   CRESS DNA viruses: [CRESS-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#CRESS-GLUE)
+-   Filoviruses: [Filovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Family-Level-Projects#Filovirus-GLUE)
 
 ### [Retrovirus and ERV Projects](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)
 
