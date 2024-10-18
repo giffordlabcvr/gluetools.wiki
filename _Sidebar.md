@@ -26,7 +26,7 @@
 
 ## Gifford Lab GLUE Projects
 
-1. **[Overview](https://github.com/giffordlabcvr/gluetools/wiki/GLUE-Projects)**
+1. **[Overview](https://github.com/giffordlabcvr/gluetools/wiki/Gifford-Lab-GLUE-Projects)**
 2. **[Hepatitis Viruses](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects)**
 3. **[Arboviruses](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects)**
 4. **[Respiratory Viruses](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects)**
