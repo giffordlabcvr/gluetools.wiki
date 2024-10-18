@@ -34,9 +34,9 @@ This page provides a comprehensive list of GLUE projects developed for **respira
 
 Flu-GLUE is an open resource supporting the comparative genomic analysis of influenza viruses. This resource facilitates the study of **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**, emphasizing collaborative research through decentralized data sharing.
 
-A core strength of **Flu-GLUE** is its ability to foster collaboration and reproducibility in influenza genomics. By promoting **decentralized data sharing** and a community-driven approach, Flu-GLUE enables researchers to build upon each other's work.
+Flu-GLUE distinguishes itself from existing resources for influenza virus genomics (such as GISAID and the IRD) by promoting a decentralized model of data sharing, where users can directly share data, tools, and insights with each other. This decentralized approach can accelerate discoveries and improve responses to influenza outbreaks by fostering a more dynamic exchange of data and knowledge.
 
-This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges. It also  supports the development of **common standards**, and **best practices** for genomic analysis, ensuring consistency and accuracy across different research projects.
+This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges. It also  supports the development of **common standards**, and **best practices** for genomic analysis, ensuring consistency and accuracy across different research projects. By promoting **decentralized data sharing** and a community-driven approach, Flu-GLUE enables researchers to build upon each other's work, fostering greater collaboration and reproducibility in influenza genomics.
 
 ### Core Project Overview
 
