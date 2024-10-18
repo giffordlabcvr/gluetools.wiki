@@ -25,11 +25,18 @@ This page provides a comprehensive list of GLUE projects developed for **respira
 
 ### Background
 
+**Influenza viruses** are known for causing seasonal epidemics of respiratory disease worldwide. Their ongoing evolution presents a significant public health challenge due to the emergence of new strains capable of causing seasonal outbreaks or even pandemics.
+
+
 ### Scope & History
 
-Flu-GLUE is a sequence-oriented resource for comparative genomic analysis of influenza viruses, developed using the GLUE software framework. It provides a freely accessible, public-facing platform that offers a phylogenetically-structured collection of all publicly available influenza sequence data.
+<img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
 
-Sequence data are richly annotated with gene features and isolate-associated information. Flu-GLUE also contains reference sequences for all influenzavirus species and subtypes, multiple sequence alignments, and clade defintions for all influenza virus segments.
+Flu-GLUE is an open resource supporting the comparative genomic analysis of influenza viruses, developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework. This resource facilitates the study of **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**, emphasizing collaborative research through decentralized data sharing.
+
+Traditional approaches to influenza genome data analysis often rely on **centralized repositories**, which follow a **'hub-and-spoke' model**. This model restricts collaboration, scalability, and the reproducibility of data analysis, as researchers and public health professionals tend to work in silos. This fragmentation can limit the sharing of resources and prevent researchers from fully benefiting from each other's work.
+
+**Flu-GLUE** aims to addresses these issues by offering a **decentralized, customizable platform** that allows users to **build and share localized resources**. By fostering collaboration within a **distributed network**, Flu-GLUE can promote the emergence of **user-driven communities** that develop shared computational tools and standards. This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges.
 
 ### Core Project Overview
 
