@@ -20,7 +20,7 @@ GLUE provides a framework for the development of sequence data-oriented 'project
 
 -   **Seamless Containerization & Web Services**: Projects can be rapidly developed offline and published as part of web services or microservices architectures, benefiting from GLUE's containerization support for ease of deployment and reproducibility.
 
--   **Collaborative Project Management**: GLUE's tight integration with GitHub enables decentralized project development, allowing teams to work independently and merge data or analysis workflows when necessary.
+-   **Collaborative Project Management**: Hosting GLUE projects in online version control systems (such as GitHub) enables decentralized project development, allowing teams to work independently and merge data or analysis workflows when necessary.
 
 -   **Integrated Phylogenetics & Sequence Analysis**: Phylogenetic tree generation, sequence variation analyses, and metadata-driven querying provide powerful tools for evolutionary and epidemiological investigations, supported by standardized and custom datasets.
 
