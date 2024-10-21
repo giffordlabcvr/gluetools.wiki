@@ -1,55 +1,81 @@
-Here is the requested table with one row per influenza virus species, including links:
+### Docker Installation for GLUE on Windows
 
-Here is the updated table with the correct sequence entries file links for all species:
+GLUE can be installed and run on Windows systems using Docker. This approach avoids many of the manual installation difficulties associated with native installation, particularly on Windows systems. Below are the steps required to set up Docker and install GLUE on Windows.
 
-| Influenza Virus Species | Sequence Entries File | Complete Genome Isolates | Incomplete Genome Isolates |
-| --- | --- | --- | --- |
-| Influenza A virus | [Sequence Entries](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/gb_entries/iav-all-combined.tsv) | [Complete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/iav_complete_isolates.tsv) | [Incomplete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/iav_incomplete_isolates.tsv) |
-| Influenza B virus | [Sequence Entries](https://github.com/giffoDocker Installation for GLUE on Windowsdlabcvr/Flu-GLUE/blob/main/filter/db/gb_entries/ibv-all-combined.tsv) | [Complete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/ibv_complete_isolates.tsv) | [Incomplete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/ibv_incomplete_isolates.tsv) |
-| Influenza C virus | [Sequence Entries](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/gb_entries/icv-all-combined.tsv) | [Complete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/icv_complete_isolates.tsv) | [Incomplete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/icv_incomplete_isolates.tsv) |
-| Influenza D virus | [Sequence Entries](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/gb_entries/idv-all-combined.tsv) | [Complete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/idv_complete_isolates.tsv) | [Incomplete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/idv_incomplete_isolates.tsv) |
+### Prerequisites
 
-This now includes the correct sequence entries file links for all influenza virus species. Let me know if yo
-Let me know if you need any further adjustments!### A Data-Centric Approach to Virus Genomics
+To install and run Docker on a Windows machine, ensure that you meet the following requirements:
 
-The advances in DNA sequencing technology over the past decades have revolutionized how we study viruses. But despite the wealth of genomic data now available, the resources for storing, analyzing, and sharing this data have often been developed in a fragmented and inefficient way.
+-   **Windows 10 (64-bit) with WSL2 enabled.**
+    -   WSL2 (Windows Subsystem for Linux v2) allows running a Linux environment on Windows without a virtual machine.
 
-In my lab, we've been working to address these issues for several years. I'm excited to introduce GLUE, a bioinformatics software environment designed to usher in a new era of stability and reusability in the development of virus sequence data resources.
+You can find the official GLUE installation instructions [here](http://glue-tools.cvr.gla.ac.uk/#/installation), but this guide will focus specifically on using Docker.
 
-At its core, a virus sequence data resource is more than just a collection of sequences. It's a scalable software system that encapsulates expertise from virology, allowing for comprehensive genomic analyses. However, managing these resources---storing, manipulating, and extracting meaningful insights from viral sequence datasets---has historically been a complicated and time-consuming process. With non-standardized approaches in widespread use, interoperability between datasets is limited, leading to a great deal of duplicated effort.
+### Step 1: Install Docker for Windows
 
-A key goal of GLUE is to develop standardized bioinformatic approaches to viral sequence data, streamlining processes and eliminating unnecessary redundancy.
+1.  Download Docker Desktop for Windows from the [Docker Hub](https://hub.docker.com/editions/community/docker-ce-desktop-windows).\
+    **Note:** This requires Windows 10 64-bit with WSL2.
 
-### The GLUE Framework
+2.  Follow the installation steps and ensure that Docker Desktop is configured to use WSL2 as the default backend.
 
-GLUE was created as a generalized computational framework that supports virus sequence analysis across any virus group. The development of this framework has been informed by our previous work with HIV-1 and hepatitis B virus (HBV) databases and pipelines.
+### Step 2: Enable WSL2 on Windows
 
-At its foundation, GLUE integrates a minimal set of widely used, freely available software tools to handle core bioinformatics tasks, including sequence alignment, phylogenetic reconstruction, and relational database management. This foundation allows GLUE to be easily replicated or extended, using either our online distributions or different components that follow the same guiding principles.
+If WSL2 is not already installed, follow these steps:
 
-### Why Do Viruses Need Their Own System?
+1.  **Enable WSL2:**
 
-While GLUE could, in theory, be applied to any species, viruses are particularly well-suited to benefit from a system like this. Their extreme diversity---greater than that of all other organisms combined---and their rapid mutation rates make viruses both fascinating and formidable pathogens.
+    -   Open **PowerShell** as Administrator and run the following command:
 
-The ability to track viral evolution in real-time, particularly during outbreaks, is crucial for public health efforts. This makes viral genomic data incredibly valuable, but also challenging to manage effectively, particularly when working with fast-evolving pathogens. GLUE is built to handle these unique challenges, allowing us to organize, analyze, and share viral sequence data with unprecedented efficiency.
+```
+dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+```
 
-### What Makes GLUE Unique?
+2.  **Enable Virtual Machine Platform:**
 
-One of GLUE's standout features is its **separation of concerns**. The GLUE software package itself (the "engine") is distinct from GLUE "projects," which contain datasets and analysis tools specific to a virus or virus group. These projects can be loaded into the GLUE engine to interact with project data through a simple programmatic interface, which can be used in traditional bioinformatics pipelines or integrated into web resources.
+-   Run the following command in PowerShell:
 
-GLUE's flexibility extends across computing environments. It can be used in various formats, such as local installations, web-based services, or even integrated into broader computing infrastructures within organizations. By employing a minimal set of high-quality, cross-platform software components, GLUE facilitates seamless collaboration, allowing virus researchers to build, share, and enhance resources in cloud-based repositories like GitHub.
+```
+dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+```
 
-### Alignments at the Heart of GLUE
+3.  **Restart your computer.**
 
-Alignments are a cornerstone of virus sequence data resources, and GLUE places them at the center of its strategy for organizing data. The framework's core schema aims to capture as much nucleotide homology as possible among sequences, integrating this critical information into a unified data structure. By doing so, GLUE helps researchers leverage alignments to unlock deeper insights into viral evolution and genomic variation.
+4.  **Install the WSL2 Linux kernel update package** for x64 machines from the [Microsoft website](https://docs.microsoft.com/en-us/windows/wsl/install-win10#step-4---download-the-linux-kernel-update-package).
 
-### Extensibility and Data-Centric Design
+5.  Open **PowerShell** and set WSL2 as the default version:
 
-GLUE is designed to be adaptable. Its model-driven, data-centric architecture defines a data schema and set of functions that support the common needs of diverse virus sequence data resources. All the information required for processing viral sequences---data, analysis configurations, and more---is stored in a relational database, ensuring the consistent application of high-level logic and cross-cutting concerns like referential integrity and data export.
+```
+wsl --set-default-version 2
+```
 
-This approach simplifies the deployment of GLUE-based resources. Installing GLUE on a new system is as simple as copying the database contents, ensuring that all required data and analysis functionality are intact.
+6.  Install your preferred Linux distribution (e.g., Ubuntu 20.04 LTS) from the Microsoft Store.
 
-### What's Next?
+7.  Once installed, launch the Linux distribution and create a username and password. **Note:** Usernames should be lowercase, and passwords are not displayed when typing (but will prompt for confirmation).
 
-Our team is already building **online resources for endogenous viral elements (EVEs)**, which will serve as a vital addition to GLUE's growing ecosystem. EVEs represent viral sequences integrated into host genomes, offering a window into ancient virus-host interactions. These resources will further enhance the capacity of GLUE to support a wide range of virus-related studies, from genomics to evolutionary biology.
+### Step 3: Install Docker Desktop with WSL2 Support
+
+1.  Download and install **Docker Desktop** from the link provided above. During installation, ensure the following options are enabled:
+
+    -   **Use the WSL 2-based engine**
+    -   **Add Docker to the Windows PATH**
+2.  After installation, Docker will automatically integrate with your installed Linux distribution (e.g., Ubuntu).
+
+### Step 4: Install GLUE using Docker
+
+Now that Docker is set up, you can install GLUE by following these steps:
+
+1.  **Pull the MySQL image for GLUE:**
+
+    -   Open a **command prompt (cmd)** and enter the following command:
+
+```
+docker pull cvrbioinformatics/gluetools-mysql:latest
+```
+
+2.  This command pulls the latest MySQL Docker image, which is necessary for running GLUE's database.-   **Run the MySQL container:**
+
+    -   Start a new MySQL container by entering:
+
+
 
 * * * * *
