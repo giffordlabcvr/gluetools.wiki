@@ -76,6 +76,31 @@ docker pull cvrbioinformatics/gluetools-mysql:latest
 
     -   Start a new MySQL container by entering:
 
+```
+docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:latest
+```
+
+3.  This command runs MySQL in a background container (a lightweight, isolated process that provides the database services GLUE relies on).-   **Pull the GLUE image:**
+
+    -   To pull the latest version of GLUE, run the following command:
+
+```
+docker pull cvrbioinformatics/gluetools:latest
+```
+
+4.  This downloads the Docker image containing the GLUE tools along with dependencies such as **RAxML** and **MAFFT**.-   **Run the GLUE container:**
+
+    -   Start a new GLUE container using the following command:
+
+```
+docker run --rm -it --name gluetools --link gluetools-mysql cvrbioinformatics/gluetools:latest
+```
+
+5.  This command starts GLUE in an interactive mode, linking it to the MySQL container you started earlier.
+
+### Step 5: Configure and Use GLUE
+
+With GLUE running in Docker, you can now configure it for your project. Follow the standard setup process for your specific GLUE project, such as setting up a HEV project, by following the instructions at the [GLUE installation guide](http://glue-tools.cvr.gla.ac.uk/#/installation).
 
 
 * * * * *
