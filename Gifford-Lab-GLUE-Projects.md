@@ -10,7 +10,9 @@ Through these projects, GLUE tackles many of the unique features of viral genome
 
 ## Complete List of Projects
 
-Projects have been grouped into categories. Please note that some projects occur in more than one category, and are listed in each.
+Projects have been grouped into categories below.
+
+Please note that some projects occur in more than one category, and are listed in each.
 
 ### [Hepatitis Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects)
 
