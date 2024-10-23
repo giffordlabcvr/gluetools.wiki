@@ -14,51 +14,12 @@ All arbovirus projects developed in the Gifford Lab (with the sole exception of 
 
 This page provides a comprehensive list of GLUE projects developed for **arboviruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
 
--   Chikungunya virus: [CHIKV-GLUE](#CHIKV-GLUE)
 -   Dengue virus: [Dengue-GLUE](#Dengue-GLUE)
--   Yellow fever virus: [YFV-GLUE](#YFV-GLUE)
 -   West Nile virus: [WNV-GLUE](#WNV-GLUE)
+-   Chikungunya virus: [CHIKV-GLUE](#CHIKV-GLUE)
+-   Yellow fever virus: [YFV-GLUE](#YFV-GLUE)
 -   Zika virus: [Zika-GLUE](#Zika-GLUE)
 -   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
-
-<br>
-
-* * * * *
-
-## CHIKV-GLUE
-
-### Background
-
-Chikungunya virus (CHIKV) is a mosquito-borne RNA virus from the *Togaviridae* family, primarily transmitted to humans by *Aedes aegypti* and *Aedes albopictus* mosquitoes. First identified during an outbreak in Tanzania in 1952, CHIKV is now globally distributed, with significant outbreaks in Africa, Asia, the Americas, and Europe. Chikungunya fever, the disease caused by CHIKV, is characterized by sudden onset of fever, severe joint pain, muscle aches, rash, and headache. While the disease is rarely fatal, joint pain can persist for months or even years in some cases, severely affecting the quality of life for those affected.
-
-The virus's ability to spread rapidly in areas where its mosquito vectors are present has led to recurring outbreaks in tropical and subtropical regions. There is no specific antiviral treatment or licensed vaccine for chikungunya, so public health efforts focus on vector control, personal protective measures, and early detection to reduce the spread of the virus and mitigate outbreaks.
-
-Research is ongoing to develop vaccines and therapeutics, as well as to better understand the mechanisms behind the virus's persistent joint symptoms.
-
-### Scope & History
-
-CHIKV-GLUE provides a broad foundation for comparative genomics studies of **chikungunya virus (CHIKV)**. Its development was initiated at [CERI](https://ceri.org.za/) in September 2023 and a mature version of the project was published 2 months later.  
-
-### Features
-
--   M49 schema extension (for country/region standardization)
--   Genotyping tools (MLCA-based assignment of genotypes and lineages)
--   Variant calling (AA substitutions)
--   Incorporates all CHIKV sequences in GenBank
-
-### Core Project Overview
-
-| **Property** | Description |
-| --- | --- |
-| **Scope** | Chikungunya virus (CHIKV) |
-| **Development Period** | 2023-2024 |
-| **Lead Developers** | Robert J. Gifford |
-| **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
-| **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/CHIKV-GLUE)** |
-| **Status** | Mature. Actively being developed |
-| **User Guide** | None Yet |
 
 <br>
 
@@ -104,42 +65,6 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 
 * * * * *
 
-YFV-GLUE
------------
-
-### Description
-
-Yellow fever virus (YFV) is a mosquito-borne RNA virus that belongs to the *Flaviviridae* family and is the causative agent of yellow fever, a severe viral hemorrhagic disease. It is primarily transmitted by *Aedes aegypti* mosquitoes, with monkeys serving as the main reservoir in sylvatic (jungle) cycles. The virus is endemic in tropical regions of Africa and South America, where periodic outbreaks can lead to significant mortality. Symptoms of yellow fever range from mild flu-like illness to severe jaundice, bleeding, and organ failure, with high fatality rates in severe cases. Despite the availability of a highly effective vaccine, yellow fever remains a public health threat due to low vaccination coverage, increasing urbanization, and the expanding range of mosquito vectors.
-
-### Scope & History
-
-YFV-GLUE provides a broad foundation for comparative genomics studies of yellow fever virus (YFV).
-It represents the fourth flavivirus-focused project family developed by the Gifford Lab (after HCV-GLUE, Flaviviridae-GLUE, and Dengue-GLUE). Extension projects are being developed at **[CERI](https://ceri.org.za/)** with a primary focus on the molecular epidemiology aspects of DENV genomics. 
-
-### Features
-
--   M49 schema extension (for country/region standardization)
--   Genotyping tools (MLCA-based assignment of genotypes and lineages)
--   Incorporates all YFV sequences in GenBank
-
-### Core Project Overview
-
-| **Property** | Description |
-| --- | --- |
-| **Scope** | Yellow Fever Virus |
-| **Development Period** | 2023-2024 |
-| **Lead Developers** | Robert J. Gifford |
-| **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
-| **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/YFV-GLUE)** |
-| **Status** | Mature. Actively being developed |
-| **User Guide** | None Yet |
-
-<br>
-
-* * * * *
-
 ## WNV-GLUE
 
 ### Background
@@ -175,6 +100,85 @@ WNV-GLUE provides a broad foundation for comparative genomics studies of West Ni
 | **User Guide** | None Yet |
 
 <br>
+
+
+
+* * * * *
+
+## CHIKV-GLUE
+
+### Background
+
+Chikungunya virus (CHIKV) is a mosquito-borne RNA virus from the *Togaviridae* family, primarily transmitted to humans by *Aedes aegypti* and *Aedes albopictus* mosquitoes. First identified during an outbreak in Tanzania in 1952, CHIKV is now globally distributed, with significant outbreaks in Africa, Asia, the Americas, and Europe. Chikungunya fever, the disease caused by CHIKV, is characterized by sudden onset of fever, severe joint pain, muscle aches, rash, and headache. While the disease is rarely fatal, joint pain can persist for months or even years in some cases, severely affecting the quality of life for those affected.
+
+The virus's ability to spread rapidly in areas where its mosquito vectors are present has led to recurring outbreaks in tropical and subtropical regions. There is no specific antiviral treatment or licensed vaccine for chikungunya, so public health efforts focus on vector control, personal protective measures, and early detection to reduce the spread of the virus and mitigate outbreaks.
+
+Research is ongoing to develop vaccines and therapeutics, as well as to better understand the mechanisms behind the virus's persistent joint symptoms.
+
+### Scope & History
+
+CHIKV-GLUE provides a broad foundation for comparative genomics studies of **chikungunya virus (CHIKV)**. Its development was initiated at [CERI](https://ceri.org.za/) in September 2023 and a mature version of the project was published 2 months later.  
+
+### Features
+
+-   M49 schema extension (for country/region standardization)
+-   Genotyping tools (MLCA-based assignment of genotypes and lineages)
+-   Variant calling (AA substitutions)
+-   Incorporates all CHIKV sequences in GenBank
+
+### Core Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Chikungunya virus (CHIKV) |
+| **Development Period** | 2023-2024 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/CHIKV-GLUE)** |
+| **Status** | Mature. Actively being developed |
+| **User Guide** | None Yet |
+
+<br>
+
+* * * * *
+
+YFV-GLUE
+-----------
+
+### Description
+
+Yellow fever virus (YFV) is a mosquito-borne RNA virus that belongs to the *Flaviviridae* family and is the causative agent of yellow fever, a severe viral hemorrhagic disease. It is primarily transmitted by *Aedes aegypti* mosquitoes, with monkeys serving as the main reservoir in sylvatic (jungle) cycles. The virus is endemic in tropical regions of Africa and South America, where periodic outbreaks can lead to significant mortality. Symptoms of yellow fever range from mild flu-like illness to severe jaundice, bleeding, and organ failure, with high fatality rates in severe cases. Despite the availability of a highly effective vaccine, yellow fever remains a public health threat due to low vaccination coverage, increasing urbanization, and the expanding range of mosquito vectors.
+
+### Scope & History
+
+YFV-GLUE provides a broad foundation for comparative genomics studies of yellow fever virus (YFV).
+It represents the fourth flavivirus-focused project family developed by the Gifford Lab (after HCV-GLUE, Flaviviridae-GLUE, and Dengue-GLUE). Extension projects are being developed at **[CERI](https://ceri.org.za/)** with a primary focus on the molecular epidemiology aspects of DENV genomics. 
+
+### Features
+
+-   M49 schema extension (for country/region standardization)
+-   Genotyping tools (MLCA-based assignment of genotypes and lineages)
+-   Incorporates all YFV sequences in GenBank
+
+### Core Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Yellow Fever Virus |
+| **Development Period** | 2023-2024 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/YFV-GLUE)** |
+| **Status** | Mature. Actively being developed |
+| **User Guide** | None Yet |
+
+<br>
+
+
 
 * * * * *
 
