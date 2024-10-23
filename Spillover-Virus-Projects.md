@@ -15,6 +15,8 @@ These include resources developed for:
 
 -   Rabies virus: [RABV-GLUE](#RABV-GLUE)
 -   Lassa virus: [Lassa-GLUE](#Lassa-GLUE)
+-   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
+-   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
 
 <br>
 
