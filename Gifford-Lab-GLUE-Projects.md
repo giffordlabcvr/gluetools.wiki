@@ -10,8 +10,6 @@ Through these projects, GLUE tackles many of the unique features of viral genome
 
 ## Complete List of Projects
 
-This page provides a comprehensive list of GLUE projects that have so far been developed in the Gifford Lab. For more information about individual projects please follow the links.
-
 Projects have been grouped into categories. Please note that some projects occur in more than one category, and are listed in each.
 
 ### [Hepatitis Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects)
