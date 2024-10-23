@@ -1,6 +1,6 @@
 ## Overview
 
-Spillover Viruses are viruses that typically circulate in animal reservoirs but have the potential to cross species barriers and infect humans, leading to outbreaks of zoonotic disease. These viruses are of significant public health concern due to their unpredictable emergence and the severe diseases they can cause in humans.
+We use the term **'spillover viruses'** to denote viruses that typically circulate in animal reservoirs but have the potential to cross species barriers and infect humans, leading to outbreaks of zoonotic disease. These viruses are of significant public health concern due to their unpredictable emergence and the severe diseases they can cause in humans.
 
 The GLUE projects within this category focus on tracking viral diversity, adaptation, and spread. By providing standardized datasets, comparative genomic tools, and integrative analysis frameworks, these projects aim to enhance surveillance, risk assessment, and response strategies for spillover events.
 
