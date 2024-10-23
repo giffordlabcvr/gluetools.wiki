@@ -2,7 +2,7 @@
 
 Animal viruses encompass a diverse array of pathogens that infect wildlife and livestock, leading to significant health impacts, economic losses, and challenges in veterinary medicine and wildlife conservation. Outbreaks of viral diseases can lead to severe economic repercussions in the agriculture sector, with implications for livestock production, trade, and food supply.
 
-Some animal viruses also have the potential to spill over into human populations, posing emerging infectious disease risks (**Note**: here these are grouped as a distinct category: [Spillover viruses](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects)). 
+**Note**: Some animal viruses also have the potential to spill over into human populations, posing emerging infectious disease risks. Here these are grouped as a distinct category: [Spillover viruses](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects)). 
 
 Effective surveillance, vaccination, and biosecurity measures are crucial for managing animal viral diseases, with ongoing research focusing on understanding virus-host interactions, transmission dynamics, and the development of vaccines and therapeutics. Comparative genomic approaches play an important role in addressing these challenges.
 
