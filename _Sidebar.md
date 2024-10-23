@@ -4,14 +4,6 @@
 2. **[[Installing GLUE]]**
 3. **[[Usage Overview]]**
 
-## GLUE Themes
-
-1. **[[Open Science]]**
-2. **[[Reproducibility]]**
-3. **[[Transparency]]**
-4. **[[Containerisation]]**
-5. **[[Collaboration]]**
-
 ## GLUE Concepts
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
@@ -21,6 +13,15 @@
 4. **[Alignments](https://github.com/giffordlabcvr/gluetools/wiki/Alignment-Tree)**
 5. **[[Variations]]**
 5. **[[Scripting Layer]]**
+
+## GLUE Themes
+
+1. **[[Open Science]]**
+2. **[[Reproducibility]]**
+3. **[[Transparency]]**
+4. **[[Containerisation]]**
+5. **[[Collaboration]]**
+
 
 ## Gifford Lab GLUE Projects
 
