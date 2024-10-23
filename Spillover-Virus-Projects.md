@@ -17,6 +17,11 @@ These include resources developed for:
 -   Lassa virus: [Lassa-GLUE](#Lassa-GLUE)
 -   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
 -   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
+-   Chikungunya virus: [CHIKV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#CHIKV-GLUE)
+-   Dengue virus: [Dengue-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Dengue-GLUE)
+-   Yellow fever virus: [YFV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#YFV-GLUE)
+-   West Nile virus: [WNV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#WNV-GLUE)
+-   Zika virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
 
 <br>
 
