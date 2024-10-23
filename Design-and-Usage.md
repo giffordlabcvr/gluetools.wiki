@@ -51,7 +51,7 @@ GLUE projects are equally suited for carrying out exploratory work (e.g. using v
 
 Hosting of GLUE projects in an online version control system (e.g. GitHub) provides a mechanism for their stable, collaborative development, as shown below.
 
-Lentivirus-GLUE offers a number of advantages for performing comparative sequence analysis of lentiviruses:
+## Why Use GLUE?
 
 1. **Reproducibility**.  
    For many reasons, bioinformatics analyses are notoriously difficult to reproduce. The GLUE framework supports the implementation of fully reproducible comparative genomics through the introduction of data standards and the use of a relational database to capture the semantic links between data items.
