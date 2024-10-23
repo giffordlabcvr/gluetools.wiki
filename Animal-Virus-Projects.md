@@ -18,6 +18,8 @@ This page lists **animal virus**-focused GLUE projects developed in the [Gifford
 These include resources developed for:
 
 -   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
+-   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#RABV-GLUE)
+-   Lassa virus: [Lassa-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#Lassa-GLUE)
 
 <br>
 
