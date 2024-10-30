@@ -149,31 +149,27 @@ HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research 
 
 ### Features
 
-
 -   **HEV Sequence Database:**
-
     -   A curated database of HEV sequences from NCBI Nucleotide (GenBank), enriched with comprehensive metadata.
     -   Categorization of sequences into clades (genotypes, subtypes) for organized comparative genomic analysis.
     -   Annotated reference sequences that support in-depth investigations of HEV genomic variation and evolution.
+
 -   **Pre-built Alignments:**
-
     -   Curated multiple-sequence alignments of HEV sequences from NCBI, organized by clade, available for export and download in user-defined sections.
--   **Sequence Analysis Tools:**
 
+-   **Sequence Analysis Tools:**
     -   **Automated Genotyping:** Provides automated genotyping of HEV sequences, assigning genotypes and subgenotypes using GLUE's maximum likelihood clade assignment (MLCA) algorithm.
     -   **Comparative Genomics:** Supports interpretation of submitted consensus FASTA sequences, allowing users to explore HEV's genetic diversity and evolutionary relationships.
+
 -   **Exploratory Bioinformatics Tools:**
-
     -   A set of tools for private data exploration, enabling filtering, querying, and visualization of metadata and sequence data for detailed genomic research.
+
 -   **Automated Data Updates:**
-
     -   Regular updates to HEV sequence data from NCBI, ensuring continuous access to the latest information for genomic analysis.
+
 -   **Web User Interface (Historical):**
-
     -   The project initially featured a web interface that allowed browsing of the HEV sequence database and running sequence analysis tasks, but this online resource has since been discontinued.
--   **Operational Applications:**
 
-    -   Useful in both research and public health contexts for generating standardized sequence analysis reports and supporting studies into HEV transmission, zoonotic links, and epidemiology.
 
 ### Core Project Overview
 
