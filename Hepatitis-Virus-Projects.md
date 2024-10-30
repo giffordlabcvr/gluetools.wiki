@@ -168,7 +168,7 @@ HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research 
     -   Regular updates to HEV sequence data from NCBI, ensuring continuous access to the latest information for genomic analysis.
 
 -   **Web User Interface:**
-    -   The project features a web interface that allows browsing of the HEV sequence database and running sequence analysis tasks, but this online resource has since been discontinued.
+    -   The project features a web interface that allows browsing of the HEV sequence database and running sequence analysis tasks.
 
 
 ### Core Project Overview
