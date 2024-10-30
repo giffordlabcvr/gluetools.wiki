@@ -2,7 +2,7 @@
 
 Hepatitis viruses are a diverse group of pathogens that primarily affect the liver, leading to inflammation and a range of clinical outcomes, including acute and chronic liver disease, cirrhosis, and hepatocellular carcinoma. The global burden of hepatitis virus infections is significant, with millions of people affected worldwide, particularly in regions with inadequate healthcare infrastructure.
 
-During the development of GLUE at the University of Glasgow Centre for Virus Research (CVR), GLUE resources were developed for hepatitis viruses in connection with CVR-based research projects, and to showcase the flexibility of the GLUE framework in managing virus genomic data and supporting collaborative research. Web interfaces were created for all of these projects, and the CVR continues to host online web UI instances for some (HCV and HBV).
+During the development of GLUE at the University of Glasgow Centre for Virus Research (CVR), GLUE resources were developed for hepatitis viruses in connection with CVR-based research projects, and to showcase the flexibility of the GLUE framework in managing virus genomic data and supporting collaborative research. Web interfaces were created for all of these projects, and the CVR continues to host online web UI instances for some ([HCV](http://hcv-glue.cvr.gla.ac.uk/) and HBV).
 
 <br>
 
