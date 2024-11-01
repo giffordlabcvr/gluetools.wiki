@@ -172,6 +172,8 @@ CRESS (circular rep-encoding single-stranded) DNA viruses are a diverse array of
 
 CRESS-GLUE is a specialized resource designed to support the comparative genomic analysis of circular Rep-encoding single-stranded DNA (CRESS DNA) viruses (phylum Cressdnaviricota). It was developed in the context of paleovirological investigations focussing on EVEs derived from this virus phylum.
 
+### Features
+
 
 ### Core Project Overview
 
