@@ -60,6 +60,7 @@ The ERV components were compiled in association with the [discovery of Springhar
 
 | **Property** | Description |
 | --- | --- |
+| **Scope** | Lentiviruses (genus *Lentivirus*) |
 | **Development Period** | 2018-2024 |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
@@ -97,6 +98,7 @@ Deltaretroviruses are a group of retroviruses that primarily infect mammals, inc
 
 | **Property** | Description |
 | --- | --- |
+| **Scope** | Deltaretroviruses (genus *Deltaretrovirus*) |
 | **Development Period** | 2018-2024 |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
