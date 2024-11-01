@@ -6,7 +6,7 @@ Effective surveillance, vaccination, and biosecurity measures are crucial for ma
 
 Despite the significant impact of animal viruses on agriculture and wildlife, many of these viruses receive relatively little research attention and funding. As a result, genomics resources for numerous animal viruses remain limited, hindering effective surveillance and control efforts. GLUE addresses this gap by offering a flexible platform that can rapidly establish robust genomic databases and analysis tools for any chosen virus. This adaptability enables researchers to develop tailored resources, supporting the study of under-researched animal viruses and advancing our understanding of their transmission, evolution, and control.
 
-**Note**: Some animal viruses also have the potential to spill over into human populations, posing emerging infectious disease risks. Here these are grouped as a distinct, but overlapping category: [Spillover viruses](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects). 
+**Note**: Some animal viruses also have the potential to spill over into human populations, posing emerging infectious disease risks. Here these are grouped as a distinct, but overlapping category: [spillover viruses](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects). 
 
 <br>
 
