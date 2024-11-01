@@ -39,7 +39,7 @@ Unlike centralized resources such as [EpiFlu](https://gisaid.org/about-us/acknow
 Through **decentralized governance**, Flu-GLUE facilitates **direct interaction** among researchers, allowing for shared tool development, data refinement, and the establishment of **common standards** and **best practices**. This ensures consistency and accuracy in genomic analysis across different projects. By enabling researchers to build on each other's work, Flu-GLUE strengthens collaboration, enhances reproducibility, and drives innovation in influenza research.
 ### Core Project Overview
 
-| **Property** | Value/Description |
+| **Property** | Description |
 | --- | --- |
 | **Scope** | Influenzaviruses (Genus *Influenzavirus*) |
 | **Development Period** | 2020-Present |
@@ -80,8 +80,9 @@ The discontinuation of CoV-GLUE's development was closely tied to the departure 
 
 ### Core Project Overview
 
-| **Virus** | SARS coronavirus 2 (SARS-COV2) |
+| **Property** | Description |
 | --- | --- |
+| **Scope** | SARS coronavirus 2 (SARS-COV2) |
 | **Development Period** | 2019-2022 |
 | **Lead Developer** | Josh Singer |
 | **Main Objectives** | Variation Analysis |
