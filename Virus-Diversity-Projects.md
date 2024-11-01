@@ -180,6 +180,14 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 
 ### Features
 
+-   **Comprehensive Genomic Database**: CRESS-GLUE integrates a curated collection of CRESS DNA virus genome sequences from various species, providing a robust foundation for comparative genomics research.
+
+-   **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses. The resource includes fully annotated reference sequences for CRESS DNA virus species. All sequences use the coordinate space of a chosen reference sequence, maintaining consistency across analyses. Alignments constructed at distinct taxonomic levels are linked via a common set of reference sequences, facilitating genomic comparisons.
+
+-   **Built for Comparative Genomics**: Sequence data in CRESS-GLUE is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships more completely. Richly annotated reference sequences enable rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
+
+-   **Efficient and Reproducible Data Management**: CRESS-GLUE enhances efficiency through the reuse of high-value data items, such as multiple sequence alignments, while ensuring reproducibility by providing a platform for sharing standardized analyses.
+
 
 ### Core Project Overview
 
