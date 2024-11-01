@@ -42,9 +42,26 @@ The ERV components were compiled in association with the [discovery of Springhar
 
 ### Features
 
--   Translation engine that models ribosomal frameshifting for all retrovirus species
--   Genotyping tools (MLCA-based assignment of genotypes and lineages)
--   Species-specific NCBI extension projects add all lentivirus sequences in GenBank
+1.  **Comprehensive Genomic Database**\
+    Lentivirus-GLUE integrates data from all known lentivirus sequences, including species-specific NCBI extension projects that add all lentivirus sequences available in GenBank. This provides a robust foundation for comparative genomics research.
+
+2.  **Standardized Data Formats**\
+    All genomic data, including sequences, alignments, and annotations, are standardized to ensure consistency and interoperability across different analyses.
+
+3.  **Relational Data Structure**\
+    The GLUE framework links sequences with complex metadata, enabling rich, context-driven queries and analyses. This relational structure minimizes the need for manual pre-processing.
+
+4.  **Customizable Comparative Genomics Tools**\
+    Researchers can perform a wide range of genomic analyses, such as evolutionary studies, phylogenetic reconstruction, and genome feature comparisons, tailored to specific research questions. This includes MLCA-based genotyping tools for assigning genotypes and lineages.
+
+5.  **Translation Engine**\
+    A built-in translation engine models ribosomal frameshifting, a feature applicable to all retrovirus species, facilitating accurate genome analysis.
+
+6.  **Extensible Platform**\
+    Lentivirus-GLUE is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
+
+7.  **Reproducible Workflows**\
+    Designed with reproducibility in mind, the platform enables users to save and share their analyses, promoting collaboration and transparent research practices.
 
 
 
