@@ -76,7 +76,9 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 
 Lassa virus (LASV) is an arenavirus responsible for Lassa fever, a viral hemorrhagic illness endemic in West Africa. Lassa fever is a priority disease for public health organizations such as the World Health Organization (WHO) due to its epidemic potential and the high mortality rates associated with severe cases. Regular outbreaks place considerable strain on healthcare systems in affected regions, and the potential for Lassa virus to spread beyond endemic areas (through travel) raises global health concerns.
 
-[Lassa-GLUE](https://github.com/giffordlabcvr/Lassa-GLUE).
+### Scope & History
+
+### Features
 
 ### Core Project Overview
 
