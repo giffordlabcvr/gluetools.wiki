@@ -4,7 +4,7 @@ Transposons, or mobile genetic elements, are key drivers of genomic diversity, c
 
 GLUE provides a powerful framework for comparative genomic analysis of transposons by integrating bioinformatics workflows with customizable data models that capture both sequence and structural variation. Its features—including reference-constrained alignments, integrated phylogenetics, and command-layer modules—enable transposon researchers to organize and analyze sequence data in a way that captures evolutionary patterns and relationships. GLUE’s flexibility allows users to define project-specific data structures and implement workflows that support transposon research across varied biological contexts, from population studies to genome-wide scans.
 
-By supporting efficient data sharing and re-use, GLUE also allows for collaborative exploration of transposons, empowering users to work independently on data and merge findings across projects. This capacity to integrate diverse data types and workflows makes GLUE a valuable platform for advancing our understanding of transposon biology, evolutionary genetics, and genome evolution.
+By supporting efficient data sharing and re-use, GLUE also allows for collaborative exploration of transposons, enabling users to work independently on data and merge findings across projects. This capacity to integrate diverse data types and workflows makes GLUE a valuable platform for advancing our understanding of transposon biology, evolutionary genetics, and genome evolution.
 
 <br>
 
