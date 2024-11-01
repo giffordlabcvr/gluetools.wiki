@@ -38,10 +38,21 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 
 ### Features
 
--   M49 schema extension (for country/region standardization)
--   Genotyping tools (MLCA-based assignment of genotypes and lineages)
--   Variant calling (AA substitutions)
--   NCBI extension project incorporates all DENV sequences in GenBank
+    -   **Comprehensive Database**\
+    Integrates dengue virus (DENV) genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardized metadata for all DENV lineages, providing a robust foundation for comparative genomics.
+
+    -   **Automated Genotyping**\
+    Uses the maximum likelihood clade assignment (MLCA) algorithm to automate genotyping of DENV sequences, including subgenomic fragments, based on recently proposed lineage nomenclature.
+
+    -   **Extensible Platform**\
+    Can be extended with additional layers, such as NCBI-Dengue-GLUE, incorporating all DENV sequence data from NCBI GenBank and available on GitHub.
+
+    -   **M49 Schema Extension**\
+    Includes an M49 schema extension for standardized country and region annotations, enhancing data consistency.
+
+    -   **Variant Calling**\
+    Offers variant calling capabilities for amino acid substitutions, facilitating detailed genetic analysis.
+
 
 ### Core Project Overview
 
