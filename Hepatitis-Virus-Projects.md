@@ -67,7 +67,7 @@ HBV-GLUE addresses a key challenge to the development of HBV genomics resources:
 | --- | --- |
 | **Development Period** | 2016-2019 |
 | **Lead Developer** | Josh Singer |
-| **Main Objectives** | Genotyping, Drug Resistance Analysis |
+| **Main Objectives** | Genotyping, Comparative Genomics |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/HBV-GLUE)** |
@@ -119,7 +119,7 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 | --- | --- |
 | **Development Period** | 2016-2020 |
 | **Lead Developer** | Josh Singer |
-| **Main Objectives** | Genotyping, Drug Resistance Analysis, Vaccine Development |
+| **Main Objectives** | Genotyping, Comparative Genomics |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/HCV-GLUE)** |
@@ -177,7 +177,7 @@ HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research 
 | --- | --- |
 | **Development Period** | 2016-2019 |
 | **Lead Developer** | Josh Singer |
-| **Main Objectives** | Genotyping |
+| **Main Objectives** | Genotyping, Comparative Genomics |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/HEV-GLUE)** |
