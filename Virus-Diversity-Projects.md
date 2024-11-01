@@ -217,9 +217,17 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 
 The filoviruses (family *Filoviridae*) are enveloped, single-stranded RNA viruses known for their severe pathogenicity in humans and nonhuman primates. The two primary genera, *Ebolavirus* and *Marburgvirus*, include several species responsible for viral hemorrhagic fevers characterized by high mortality rates. Filoviruses are primarily zoonotic, with fruit bats and nonhuman primates identified as potential reservoirs. Transmission occurs through direct contact with infected bodily fluids or contaminated surfaces, leading to outbreaks that pose significant public health threats, particularly in sub-Saharan Africa. 
 
-### Extensions
+### Features
 
-**Filovirus-GLUE** can be extended with additional layers, openly available via GitHub, including **[Filovirus-GLUE-EVE](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE)**, which extends Filovirus-GLUE through the incorporation of endogenous filoviral elements.
+-   **Comprehensive Genomic Database**: Filovirus-GLUE integrates a curated collection of filovirus genome sequences from various species, providing a robust foundation for comparative genomics research.
+
+-   **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
+
+-   **Standardization of the Virus Genome Coordinate Space**: Filovirus-GLUE includes fully annotated reference sequences for all known filovirus species, providing a robust foundation for comparative research. All sequences use the coordinate space of a chosen reference sequence, maintaining consistency across analyses. Alignments constructed at distinct taxonomic levels are linked via a common set of reference sequences, facilitating genomic comparisons.
+
+-   **Built for Comparative Genomics**: Sequence data in Filovirus-GLUE is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships more completely. Richly annotated reference sequences enable rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
+
+-   **Efficient and Reproducible Data Management**: Filovirus-GLUE enhances efficiency through the reuse of high-value data items, such as multiple sequence alignments, while ensuring reproducibility by providing a platform for sharing standardized analyses.
 
 ### Core Project Overview
 
