@@ -43,9 +43,6 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 - **Automated Genotyping**  
   Uses the maximum likelihood clade assignment (MLCA) algorithm to automate genotyping of DENV sequences, including subgenomic fragments, based on recently proposed lineage nomenclature.
 
-- **Extensible Platform**  
-  Can be extended with additional layers, such as NCBI-Dengue-GLUE, incorporating all DENV sequence data from NCBI GenBank and available on GitHub.
-
 - **M49 Schema Extension**  
   Includes an M49 schema extension for standardized country and region annotations, enhancing data consistency.
 
