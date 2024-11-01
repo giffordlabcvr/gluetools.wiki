@@ -108,8 +108,11 @@ Deltaretroviruses are a group of retroviruses that primarily infect mammals, inc
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE)) |
-| **Status** | Mature. Actively being developed |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE)** |
+| **Online Access** | None as yet |
+| **Status** | Mature. Not currently being developed |
+| **User Guide** | None yet |
+
 
 <br>
 
