@@ -6,6 +6,8 @@ GLUE's capacity to tackle the unusual features of viral genomes, such as circula
 
 For researchers interested in extending GLUE to other viruses or even host genes, the projects listed here can serve as templates, providing a starting point for new project development.
 
+**Note**: Some of these GLUE resources (particularly those with web interfaces) are hosted as online databases and analysis tools by third-party institutions (e.g., academic organizations). While links to these instances are provided, they are hosted and maintained independently of the Gifford Lab, and we cannot ensure their ongoing availability or maintenance.
+
 * * * * *
 
 ## Projects by Category
