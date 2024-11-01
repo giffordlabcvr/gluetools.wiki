@@ -37,21 +37,20 @@ Dengue virus (DENV) is a mosquito-borne RNA virus that belongs to the *Flaviviri
 Dengue-GLUE provides a broad foundation for comparative genomics studies of dengue virus (DENV). It is the third flavivirus-focused GLUE project family developed by the Gifford Lab (after HCV-GLUE and Flaviviridae-GLUE). Extension projects are being developed at **[CERI](https://ceri.org.za/)** with a primary focus on the molecular epidemiology aspects of DENV genomics. 
 
 ### Features
+- **Comprehensive Database**  
+  Integrates dengue virus (DENV) genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardized metadata for all DENV lineages, providing a robust foundation for comparative genomics.
 
-    -   **Comprehensive Database**\
-    Integrates dengue virus (DENV) genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardized metadata for all DENV lineages, providing a robust foundation for comparative genomics.
+- **Automated Genotyping**  
+  Uses the maximum likelihood clade assignment (MLCA) algorithm to automate genotyping of DENV sequences, including subgenomic fragments, based on recently proposed lineage nomenclature.
 
-    -   **Automated Genotyping**\
-    Uses the maximum likelihood clade assignment (MLCA) algorithm to automate genotyping of DENV sequences, including subgenomic fragments, based on recently proposed lineage nomenclature.
+- **Extensible Platform**  
+  Can be extended with additional layers, such as NCBI-Dengue-GLUE, incorporating all DENV sequence data from NCBI GenBank and available on GitHub.
 
-    -   **Extensible Platform**\
-    Can be extended with additional layers, such as NCBI-Dengue-GLUE, incorporating all DENV sequence data from NCBI GenBank and available on GitHub.
+- **M49 Schema Extension**  
+  Includes an M49 schema extension for standardized country and region annotations, enhancing data consistency.
 
-    -   **M49 Schema Extension**\
-    Includes an M49 schema extension for standardized country and region annotations, enhancing data consistency.
-
-    -   **Variant Calling**\
-    Offers variant calling capabilities for amino acid substitutions, facilitating detailed genetic analysis.
+- **Variant Calling**  
+  Offers variant calling capabilities for amino acid substitutions, facilitating detailed genetic analysis.
 
 
 ### Core Project Overview
