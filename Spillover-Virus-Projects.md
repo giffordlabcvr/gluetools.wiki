@@ -60,7 +60,7 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 | **Online Access** | **[University of Glasgow CVR](http://rabv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
 
-### Extension Projects
+### Extension Layers
 
 -   **[NCBI-RABV-GLUE](https://github.com/giffordlabcvr/NCBI-RABV-GLUE)**: Adds all GenBank sequences. 
 
