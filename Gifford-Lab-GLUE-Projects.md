@@ -10,9 +10,7 @@ For researchers interested in extending GLUE to other viruses or even host genes
 
 ## Projects by Category
 
-Projects have been grouped into categories below.
-
-Some projects occur in more than one category, and are listed in each.
+Projects have been grouped into categories below. Some projects occur in more than one category, and are listed in each.
 
 ### [Hepatitis Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects)
 
