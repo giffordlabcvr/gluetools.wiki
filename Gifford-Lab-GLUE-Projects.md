@@ -4,7 +4,7 @@ The vision for GLUE emphasized synergy between different areas of genomics-relat
 
 GLUE's capacity to tackle the unusual features of viral genomes, such as circular genomes, frameshifting translation mechanisms, and overlapping genes, is illustrated by these various projects.
 
-For researchers interested in extending GLUE to other viruses or even host genes, the projects listed here can serve as valuable templates, providing a starting point for new project development.
+For researchers interested in extending GLUE to other viruses or even host genes, the projects listed here can serve as templates, providing a starting point for new project development.
 
 * * * * *
 
