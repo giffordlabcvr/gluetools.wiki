@@ -1,6 +1,6 @@
 ## Background 
 
-The vision for GLUE emphasizes synergy between different areas of genomics-related virus research, enabling collaborative use of both data and analytical methods across different usage contexts. The projects listed in this section showcase how GLUE can serve as a foundation for development of wide-ranging kinds of genomics resources.
+The vision for GLUE emphasized synergy between different areas of genomics-related virus research, enabling collaborative use of both data and analytical methods across different usage contexts. The projects listed in this section showcase how GLUE can serve as a foundation for development of wide-ranging kinds of genomics resources.
 
 GLUE's capacity to tackle the unusual features of viral genomes, such as circular genomes, frameshifting translation mechanisms, and overlapping genes, is illustrated by these various projects.
 
