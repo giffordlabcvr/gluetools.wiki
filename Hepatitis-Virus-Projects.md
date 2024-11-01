@@ -63,8 +63,9 @@ HBV-GLUE addresses a key challenge to the development of HBV genomics resources:
 
 ### Core Project Overview
 
-| **Virus** | Hepatitis B virus (HBV) |
+| **Property** | Description |
 | --- | --- |
+| **Scope** | Hepatitis B virus (HBV) |
 | **Development Period** | 2016-2019 |
 | **Lead Developer** | Josh Singer |
 | **Main Objectives** | Genotyping, Comparative Genomics |
@@ -115,8 +116,9 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 
 ### Core Project Overview
 
-| **Virus** | Hepatitis C virus (HCV) |
+| **Property** | Description |
 | --- | --- |
+| **Scope** | Hepatitis C virus (HCV) |
 | **Development Period** | 2016-2020 |
 | **Lead Developer** | Josh Singer |
 | **Main Objectives** | Genotyping, Comparative Genomics |
@@ -173,8 +175,9 @@ HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research 
 
 ### Core Project Overview
 
-| **Virus** | Hepatitis E virus (HEV) |
+| **Property** | Description |
 | --- | --- |
+| **Scope** | Hepatitis E virus (HEV) |
 | **Development Period** | 2016-2019 |
 | **Lead Developer** | Josh Singer |
 | **Main Objectives** | Genotyping, Comparative Genomics |
