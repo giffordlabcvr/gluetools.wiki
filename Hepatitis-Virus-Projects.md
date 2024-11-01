@@ -30,36 +30,30 @@ Efforts to control HBV have been aided by the availability of a highly effective
 
 ### Scope & History
 
-HBV-GLUE is a bioinformatics resource for HBV genome sequence data. A web version has been developed and an instance of this is hosted by the [University of Glasgow CVR](http://hbv-glue.cvr.gla.ac.uk/). The web version can be used for basic analysis, while the [offline version](http://hbv-glue.cvr.gla.ac.uk/#aboutGlueProject) can be installed by bioinformaticians and used for more advanced work.
+HBV-GLUE is a comprehensive bioinformatics platform dedicated to HBV genome sequence analysis. A web-based instance, hosted by the [University of Glasgow](http://hbv-glue.cvr.gla.ac.uk/), allows users to perform standard analyses, while the [offline version](http://hbv-glue.cvr.gla.ac.uk/#aboutGlueProject) offers bioinformaticians a powerful tool for advanced analysis.
 
-HBV-GLUE addresses a key challenge to the development of HBV genomics resources: the **circular genome**. The circular nature of HBV's genome complicates genomic analysis due to varying definitions of the "start" position, leading to inconsistencies in nucleotide numbering across different studies. This lack of standardization makes sequence alignment, mutation mapping, and gene annotation more difficult, especially given the genome's overlapping genes and compact structure. Tools designed for circular genomes and standardized reference sequences help address these issues by providing a common framework for consistent nucleotide numbering and accurate comparisons across datasets. GLUE provides commands for rotating sequences that can address the complications arising from different "start" positions.
+A major challenge in HBV genomics is the virus's **circular genome**, which complicates standard genomic analysis due to inconsistent definitions of the "start" position. This lack of uniformity complicates tasks such as sequence alignment, mutation mapping, and gene annotation, especially given HBV's overlapping genes and highly compact genome. HBV-GLUE tackles these issues by providing specialized tools for circular genomes, including standardized reference sequences and rotation commands that help establish a consistent nucleotide numbering system. This functionality supports seamless comparisons across studies and datasets, creating a unified framework that enables precise genetic analysis of HBV.
 
 ### Features
 
 -   **HBV Sequence Database:**
-
-    -   Daily updated database of HBV sequences and metadata from NCBI, organized by clades (genotypes, subgenotypes).
+    -   Comprehensive database of HBV sequences and metadata from NCBI, organized by clades (genotypes, subgenotypes).
     -   Annotated reference sequences for detailed comparative genomic analysis, including conservation, adaptation, structural context, and genotype-to-phenotype associations.
--   **Pre-built Alignments:**
 
-    -   Comprehensive multiple-sequence alignments of HBV sequences from NCBI, available for use, export, or download in customizable sections.
+-   **Pre-built Alignments:**: Comprehensive multiple-sequence alignments of HBV sequences from NCBI, available for use, export, or download in customizable sections.
+
 -   **Sequence Analysis Tools:**
-
     -   **Automated Genotyping:** Performs automated genotyping of HBV sequences, including subgenomic regions, using GLUE's maximum likelihood clade assignment (MLCA) algorithm.
     -   **Deep Sequencing Data Analysis:** Supports the analysis of next-generation sequencing (NGS) data (SAM/BAM files), enabling high-resolution analysis of sequence variation and drug resistance.
     -   **Phylogenetic Analysis:** Tools for exploring evolutionary relationships of HBV sequences, supporting genotyping and comparative genomic studies.
--   **Exploratory Bioinformatics Tools:**
 
-    -   A rich set of bioinformatics functions for private data exploration, including tools for filtering, querying, and analyzing HBV sequence and metadata.
--   **Automated Data Updates:**
+-   **Exploratory Bioinformatics Tools:**: A rich set of bioinformatics functions for private data exploration, including tools for filtering, querying, and analyzing HBV sequence and metadata.
 
-    -   Continuously updated HBV sequence data, ensuring access to the latest information for genomic and evolutionary analysis.
--   **Web User Interface (Optional):**
+-   **Automated Data Updates:**: Continuously updated HBV sequence data, ensuring access to the latest information for genomic and evolutionary analysis.
 
-    -   A web-based interface for browsing the HBV sequence database, running sequence analysis tasks (e.g., genotyping, drug resistance analysis), and **visualizing phylogenetic relationships** and other results online in real-time.
--   **Operational Applications:**
+-   **Web User Interface (Optional)**: A web-based interface for browsing the HBV sequence database, running sequence analysis tasks (e.g., genotyping, drug resistance analysis), and **visualizing phylogenetic relationships** and other results online in real-time.
 
-    -   Designed for both research and operational settings, providing standardized sequence analysis reports (e.g., genotyping, drug resistance analysis) and supporting HBV-related research and public health initiatives.
+-   **Operational and Research Applications:**: Designed for both research and operational settings, providing standardized sequence analysis reports (e.g., genotyping, drug resistance analysis) and supporting HBV-related research.
 
 ### Core Project Overview
 
