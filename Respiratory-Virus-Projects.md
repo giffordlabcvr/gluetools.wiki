@@ -27,7 +27,6 @@ This page provides a comprehensive list of GLUE projects developed for **respira
 
 **Influenza viruses** are known for causing seasonal epidemics of respiratory disease worldwide. Their ongoing evolution presents a significant public health challenge due to the emergence of new strains capable of causing seasonal outbreaks or even pandemics.
 
-
 ### Scope & History
 
 <img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
@@ -37,6 +36,24 @@ Flu-GLUE is an open resource supporting the comparative genomic analysis of infl
 Flu-GLUE promotes a **decentralized model** where users can share data, tools, and insights directly with one another. This approach encourages a more dynamic exchange of knowledge, accelerating discoveries and improving responses to influenza outbreaks.
 
 Through **decentralized governance**, Flu-GLUE facilitates **direct interaction** among researchers, allowing for shared tool development, data refinement, and the establishment of **common standards** and **best practices**. This ensures consistency and accuracy in genomic analysis across different projects. By enabling researchers to build on each other's work, Flu-GLUE strengthens collaboration, enhances reproducibility, and drives innovation in influenza research.
+
+### Features
+
+-   **Comprehensive Database:** Flu-GLUE integrates influenza genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardized metadata for all major influenza lineages (IAV, IBV, ICV, IDV).
+
+-   **GLUE Framework Integration:** Built on the GLUE software framework, Flu-GLUE offers an extensible platform for efficient, standardized, and reproducible genomic analysis of influenza viruses.
+
+-   **Phylogenetic Structure:** Flu-GLUE organizes influenza virus sequence data in a phylogenetically structured manner, enabling easy exploration of evolutionary relationships among different virus strains.
+
+-   **Rich Annotations:** Annotated reference sequences provide rigorous comparative genomic analysis capabilities related to conservation, viral adaptation, structural context, and genotype-to-phenotype associations.
+
+-   **Automated Genotyping:** Flu-GLUE supports automated genotyping of influenza virus sequences (including subgenomic sequences) via GLUE's maximum likelihood clade assignment (MLCA) algorithm.
+
+-   **Collaborative and Decentralized:** Flu-GLUE fosters direct collaboration between researchers, moving beyond the traditional hub-and-spoke model by promoting a decentralized system for data sharing and tool development.
+
+-   **GenBank Filtering Tools Integration:** The inclusion of GenBank filtering tools enhances data quality and consistency, facilitating more accurate and reliable analyses.
+
+-   **Extensible Resource:** The core Flu-GLUE project can be extended with additional layers, openly available via GitHub, enabling customized analyses and further project-specific developments.
 
 ### Core Project Overview
 
