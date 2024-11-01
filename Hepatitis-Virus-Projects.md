@@ -125,7 +125,7 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/HCV-GLUE)** |
 | **Online Access** | **[University of Glasgow CVR](http://hcv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
-| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/HCV-GLUE/wiki) |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/HCV-GLUE/wiki)** |
 
 HCV-GLUE can be extended with additional layers, openly available via GitHub, including:
 
