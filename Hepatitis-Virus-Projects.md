@@ -75,7 +75,7 @@ HBV-GLUE addresses a key challenge to the development of HBV genomics resources:
 | **Status** | Mature. Not currently being developed |
 | **User Guide** | None yet |
 
-### Extension Projects
+### Extension Layers
 
   - **[NCBI-HBV-GLUE](https://github.com/giffordlabcvr/NCBI-HBV-GLUE)**: extends HBV-GLUE through the incorporation of all HBV sequence data published in NCBI GenBank.
   - **[HBV-DRUG-RESISTANCE ](https://github.com/giffordlabcvr/HBV_DRUG_RESISTANCE)**: a drug resistance-focused extension incorporating an analysis tool that provides genotypic assessment of drug resistance/susceptibility.
@@ -127,7 +127,7 @@ HCV-GLUE was developed between 2015 and 2020 in response to an internal need for
 | **Status** | Mature. Not currently being developed |
 | **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/HCV-GLUE/wiki)** |
 
-HCV-GLUE can be extended with additional layers, openly available via GitHub, including:
+### Extension Layers
 
   - **[NCBI-HCV-GLUE](https://github.com/giffordlabcvr/NCBI-HCV-GLUE)**: extends HCV-GLUE through the incorporation of all HCV sequence data published in NCBI GenBank.
   - **[PHE-HCV-DRUG-RESISTANCE](https://github.com/giffordlabcvr/PHE-HCV-DRUG-RESISTANCE)**: a drug resistance-focused extension incorporating an analysis tool that provides genotypic assessment of drug resistance/susceptibility.
