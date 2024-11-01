@@ -217,6 +217,10 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 
 The filoviruses (family *Filoviridae*) are enveloped, single-stranded RNA viruses known for their severe pathogenicity in humans and nonhuman primates. The two primary genera, *Ebolavirus* and *Marburgvirus*, include several species responsible for viral hemorrhagic fevers characterized by high mortality rates. Filoviruses are primarily zoonotic, with fruit bats and nonhuman primates identified as potential reservoirs. Transmission occurs through direct contact with infected bodily fluids or contaminated surfaces, leading to outbreaks that pose significant public health threats, particularly in sub-Saharan Africa. 
 
+### Scope and History
+
+EBOV-GLUE, a GLUE project for ebola virus (EBOV) was initially developed by Josh Singer ~2017. A GLUE project for all filoviruses was later developed by Rob Gifford and this project incorporated EBOV-GLUE. Filovirus-GLUE was developed in association with 
+
 ### Features
 
 -   **Comprehensive Genomic Database**: Filovirus-GLUE integrates a curated collection of filovirus genome sequences from various species, providing a robust foundation for comparative genomics research.
@@ -234,7 +238,7 @@ The filoviruses (family *Filoviridae*) are enveloped, single-stranded RNA viruse
 | **Virus** | Filoviruses (family *Filoviridae*) |
 | --- | --- |
 | **Development Period** | 2018-2022 |
-| **Lead Developers** | Robert J. Gifford |
+| **Lead Developers** | Josh Singer, Robert J. Gifford |
 | **Main Objectives** | Comparative genomics |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, RAXML |
