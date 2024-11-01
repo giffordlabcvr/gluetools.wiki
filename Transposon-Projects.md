@@ -12,10 +12,9 @@ By supporting efficient data sharing and re-use, GLUE also allows for collaborat
 
 ## Contents
 
-GLUE projects developed for **retroviruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
+GLUE projects developed for **transposons** in the [Gifford Lab](https://github.com/giffordlabcvr):
 
--   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
--   Deltaretroviruses: [Deltaretrovirus-GLUE](#Deltaretrovirus-GLUE)
+-   LINE1: [LINE1-GLUE](#LINE1-GLUE)
 
 <br>
 
