@@ -57,7 +57,7 @@ Parvovirus-GLUE was originally developed to support [virus discovery](https://do
 | **Main Objectives** | Comparative genomics |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, RAXML |
-| **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Parvovirus-GLUE)** |
+| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/Parvovirus-GLUE)** |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki)** |
 
@@ -106,7 +106,7 @@ Flavivirids (family *Flaviviridae*) are a group of positive-strand ribonucleic a
 | **Main Objectives** | Comparative genomics |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, RAXML |
-| **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Flavivirus-GLUE)** |
+| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/Flavivirus-GLUE)** |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki)** |
 
@@ -156,7 +156,7 @@ Hepadnavirus-GLUE was developed to address these challenges by offering a novel,
 | **Main Objectives** | Comparative genomics |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, RAXML |
-| **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE)** |
+| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE)** |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki)** |
 
@@ -190,7 +190,7 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 | **Main Objectives** | Comparative genomics |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/CRESS-GLUE)) |
+| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/CRESS-GLUE)** |
 | **Status** | Mature. Not currently being developed |
 | **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/CRESS-GLUE/wiki)** |
 
