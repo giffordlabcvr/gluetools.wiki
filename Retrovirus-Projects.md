@@ -16,8 +16,6 @@ This page provides a comprehensive list of GLUE projects developed for **retrovi
 
 -   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](#Deltaretrovirus-GLUE)
--   Retroviruses (Exogenous & Endogenous): ERVdb: [ERVdb](#ERVdb)
--   Human Endogenous Retroviruses: ERVdb-Homo-sapiens: [HERVdb](#ERVdb)
 
 <br>
 
