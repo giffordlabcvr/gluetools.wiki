@@ -12,9 +12,62 @@ During the development of GLUE at the University of Glasgow Centre for Virus Res
 
 This page provides a comprehensive list of GLUE projects developed for viruses that cause hepatitis in humans:
 
--   Hepatitis B Virus: [HBV-GLUE](#HBV-GLUE)
 -   Hepatitis C Virus: [HCV-GLUE](#HCV-GLUE)
+-   Hepatitis B Virus: [HBV-GLUE](#HBV-GLUE)
 -   Hepatitis E Virus: [HEV-GLUE](#HEV-GLUE)
+
+<br>
+
+* * * * *
+
+## HCV-GLUE
+
+### Background
+
+Hepatitis C virus (HCV) is a bloodborne RNA virus that primarily targets the liver, causing both acute and chronic hepatitis. Classified under the *Hepacivirus* genus within the *[Flaviviridae](https://ictv.global/report/chapter/flaviviridae/flaviviridae)* family, HCV is mainly transmitted through contact with infected blood. If left untreated, infection can lead to serious liver complications, such as cirrhosis and liver cancer. Direct-acting antiviral medications have dramatically improved cure rates and hold the potential to eliminate the virus. However, achieving global elimination faces significant challenges
+
+### Scope & History
+
+HCV-GLUE was developed between 2015 and 2020 in response to an internal need for computational resources to support CVR HCV research. The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has now slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
+
+
+### Features
+
+-   **HCV Sequence Database**:
+
+    -   Daily updated database of HCV sequences and metadata from NCBI, organized by clades (genotypes, subtypes).
+    -   Annotated reference sequences for detailed comparative genomic analysis of conservation, adaptation, structural context, and genotype-to-phenotype associations.
+-   **Drug Resistance Database**: Curated database of direct-acting antiviral (DAA)-resistant polymorphisms, developed with the Virus Reference Department (now the UK Health Security Agency).
+-   **Sequence Analysis Tools**:
+    -   **Automated Genotyping**: Performs automated genotyping of HCV sequences, including subgenomic regions, using GLUE's maximum likelihood clade assignment (MLCA) algorithm.
+    -   **Resistance Analysis**: Tools for genotyping and drug resistance analysis for submitted FASTA sequences.
+    -   **NGS Sequence Analysis**: Supports the analysis of next-generation sequencing (NGS) data (SAM/BAM files), including drug resistance analysis.
+-   **Automated Data Updates**: Continuously updated HCV sequence data, ensuring access to the latest information for genomic analysis.
+-   **Pre-built Alignments**: Multiple-sequence alignments of NCBI sequences available for use/export/download in user-defined sections.
+-   **Exploratory Bioinformatics Tools**: Rich set of bioinformatics functions for data exploration, including phylogenetic analysis to examine evolutionary relationships.
+-   **Web User Interface**: A web interface for browsing the HCV sequence database, running sequence analysis (e.g., genotyping, drug resistance), and visualizing results online.
+-   **Operational Applications**: Useful in both research and operational settings for generating standardized sequence analysis reports (e.g., drug resistance analysis) and supporting HCV research.
+
+### Core Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Hepatitis C virus (HCV) |
+| **Development Period** | 2016-2020 |
+| **Lead Developer** | Josh Singer |
+| **Main Objectives** | Genotyping, Comparative Genomics |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/HCV-GLUE)** |
+| **Online Access** | **[University of Glasgow CVR](http://hcv-glue.cvr.gla.ac.uk/)** |
+| **Status** | Mature. Not currently being developed |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/HCV-GLUE/wiki)** |
+
+### Extension Layers
+
+  - **[NCBI-HCV-GLUE](https://github.com/giffordlabcvr/NCBI-HCV-GLUE)**: extends HCV-GLUE through the incorporation of all HCV sequence data published in NCBI GenBank.
+  - **[PHE-HCV-DRUG-RESISTANCE](https://github.com/giffordlabcvr/PHE-HCV-DRUG-RESISTANCE)**: a drug resistance-focused extension incorporating an analysis tool that provides genotypic assessment of drug resistance/susceptibility.
+  - **[HCV-NABS](https://github.com/giffordlabcvr/HCV-NABS)**: an extension for analysing neutralising antibody binding sites in HCV.
 
 <br>
 
@@ -75,59 +128,6 @@ A major challenge in HBV genomics is the virus's **circular genome**, which comp
   - **[NCBI-HBV-GLUE](https://github.com/giffordlabcvr/NCBI-HBV-GLUE)**: extends HBV-GLUE through the incorporation of all HBV sequence data published in NCBI GenBank.
   - **[HBV-DRUG-RESISTANCE ](https://github.com/giffordlabcvr/HBV_DRUG_RESISTANCE)**: a drug resistance-focused extension incorporating an analysis tool that provides genotypic assessment of drug resistance/susceptibility.
   - **[HBV-GLUE-WEB](https://github.com/giffordlabcvr/HBV-GLUE-WEB)**: a web interface that can be used to create a HBV-GLUE web-server.
-
-<br>
-
-* * * * *
-
-## HCV-GLUE
-
-### Background
-
-Hepatitis C virus (HCV) is a bloodborne RNA virus that primarily targets the liver, causing both acute and chronic hepatitis. Classified under the *Hepacivirus* genus within the *[Flaviviridae](https://ictv.global/report/chapter/flaviviridae/flaviviridae)* family, HCV is mainly transmitted through contact with infected blood. If left untreated, infection can lead to serious liver complications, such as cirrhosis and liver cancer. Direct-acting antiviral medications have dramatically improved cure rates and hold the potential to eliminate the virus. However, achieving global elimination faces significant challenges
-
-### Scope & History
-
-HCV-GLUE was developed between 2015 and 2020 in response to an internal need for computational resources to support CVR HCV research. The project led to the implementation of a web-based **[HCV-GLUE resource](http://hcv-glue.cvr.gla.ac.uk/)** that remains hosted by the CVR, although active development has now slowed. HCV-GLUE continues to offer an essential toolset for HCV researchers globally, though it has perhaps been underutilized, possibly due to limited promotion and dissemination.
-
-
-### Features
-
--   **HCV Sequence Database**:
-
-    -   Daily updated database of HCV sequences and metadata from NCBI, organized by clades (genotypes, subtypes).
-    -   Annotated reference sequences for detailed comparative genomic analysis of conservation, adaptation, structural context, and genotype-to-phenotype associations.
--   **Drug Resistance Database**: Curated database of direct-acting antiviral (DAA)-resistant polymorphisms, developed with the Virus Reference Department (now the UK Health Security Agency).
--   **Sequence Analysis Tools**:
-    -   **Automated Genotyping**: Performs automated genotyping of HCV sequences, including subgenomic regions, using GLUE's maximum likelihood clade assignment (MLCA) algorithm.
-    -   **Resistance Analysis**: Tools for genotyping and drug resistance analysis for submitted FASTA sequences.
-    -   **NGS Sequence Analysis**: Supports the analysis of next-generation sequencing (NGS) data (SAM/BAM files), including drug resistance analysis.
--   **Automated Data Updates**: Continuously updated HCV sequence data, ensuring access to the latest information for genomic analysis.
--   **Pre-built Alignments**: Multiple-sequence alignments of NCBI sequences available for use/export/download in user-defined sections.
--   **Exploratory Bioinformatics Tools**: Rich set of bioinformatics functions for data exploration, including phylogenetic analysis to examine evolutionary relationships.
--   **Web User Interface**: A web interface for browsing the HCV sequence database, running sequence analysis (e.g., genotyping, drug resistance), and visualizing results online.
--   **Operational Applications**: Useful in both research and operational settings for generating standardized sequence analysis reports (e.g., drug resistance analysis) and supporting HCV research.
-
-### Core Project Overview
-
-| **Property** | Description |
-| --- | --- |
-| **Scope** | Hepatitis C virus (HCV) |
-| **Development Period** | 2016-2020 |
-| **Lead Developer** | Josh Singer |
-| **Main Objectives** | Genotyping, Comparative Genomics |
-| **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/HCV-GLUE)** |
-| **Online Access** | **[University of Glasgow CVR](http://hcv-glue.cvr.gla.ac.uk/)** |
-| **Status** | Mature. Not currently being developed |
-| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/HCV-GLUE/wiki)** |
-
-### Extension Layers
-
-  - **[NCBI-HCV-GLUE](https://github.com/giffordlabcvr/NCBI-HCV-GLUE)**: extends HCV-GLUE through the incorporation of all HCV sequence data published in NCBI GenBank.
-  - **[PHE-HCV-DRUG-RESISTANCE](https://github.com/giffordlabcvr/PHE-HCV-DRUG-RESISTANCE)**: a drug resistance-focused extension incorporating an analysis tool that provides genotypic assessment of drug resistance/susceptibility.
-  - **[HCV-NABS](https://github.com/giffordlabcvr/HCV-NABS)**: an extension for analysing neutralising antibody binding sites in HCV.
 
 <br>
 
