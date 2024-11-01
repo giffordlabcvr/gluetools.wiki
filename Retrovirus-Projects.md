@@ -44,17 +44,10 @@ The ERV components were compiled in association with the [discovery of Springhar
 
 -   **Comprehensive Genomic Database**: Integrates data from all known lentivirus sequences, including species-specific NCBI extension projects that add all lentivirus sequences in GenBank, providing a robust foundation for comparative genomics research.
 
--   **Standardized Data Formats**: Ensures consistency and interoperability across analyses by standardizing all genomic data, including sequences, alignments, and annotations.
-
--   **Relational Data Structure**: Uses GLUE's relational framework to link sequences with complex metadata, allowing rich, context-driven queries and analyses while minimizing manual pre-processing of datasets.
-
--   **Customizable Comparative Genomics Tools**: Offers tools for conducting customizable genomic analyses, including genotyping (MLCA-based assignment of genotypes and lineages), evolutionary studies, phylogenetic reconstruction, and genome feature comparisons tailored to specific research needs.
-
--   **Extensible Platform**: Highly adaptable, allowing users to incorporate their own data, annotations, and custom analysis tools into the core system, supporting seamless integration of new information.
+-   **Genotyping**: MLCA-based assignment of genotypes and subtypes.
 
 -   **Translation Engine**: Models ribosomal frameshifting, supporting accurate translation for all retrovirus species, including lentiviruses, to ensure precise protein-level analysis.
 
--   **Reproducible Workflows**: Designed to ensure reproducibility, enabling users to save and share their analyses for collaboration and transparent research practices.
 
 ### Core Project Overview
 
@@ -97,6 +90,8 @@ Deltaretroviruses are a group of retroviruses that primarily infect mammals, inc
 **Deltaretrovirus-GLUE** was originally developed to support paleovirological investigations of Deltaretrovirus-derived ERVs. It was later expanded to incorporate all published deltaretrovirus sequences.
 
 ### Features
+
+-   **Comprehensive Genomic Database**: Integrates data from all known lentivirus sequences, including species-specific NCBI extension projects that add all lentivirus sequences in GenBank, providing a robust foundation for comparative genomics research.
 
 ### Core Project Overview
 
