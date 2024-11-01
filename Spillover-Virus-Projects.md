@@ -10,8 +10,7 @@ The GLUE projects within this category focus on tracking viral diversity, adapta
 
 ## Contents
 
-This page lists **animal virus**-focused GLUE projects developed in the [Gifford lab](https://github.com/giffordlabcvr).
-These include resources developed for:
+ **Animal virus**-focused GLUE projects developed in the [Gifford lab](https://github.com/giffordlabcvr):
 
 -   Rabies virus: [RABV-GLUE](#RABV-GLUE)
 -   Lassa virus: [Lassa-GLUE](#Lassa-GLUE)
