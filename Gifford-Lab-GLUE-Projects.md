@@ -8,7 +8,7 @@ For researchers interested in extending GLUE to other viruses or even host genes
 
 * * * * *
 
-## Complete List of Projects
+## Projects by Category
 
 Projects have been grouped into categories below.
 
