@@ -92,7 +92,9 @@ Deltaretroviruses are a group of retroviruses that primarily infect mammals, inc
 
 ### Scope and History
 
-**Deltaretrovirus-GLUE** is a specialized resource designed to support comparative genomic and evolutionary analysis of deltaretroviruses, developed using the [GLUE](http://glue-tools.cvr.gla.ac.uk/) framework. 
+**Deltaretrovirus-GLUE** was originally developed to support paleovirological investigations of Deltaretrovirus-derived ERVs. It was later expanded to incorporate all published deltaretrovirus sequences.
+
+### Features
 
 ### Core Project Overview
 
