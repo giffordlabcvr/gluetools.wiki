@@ -65,9 +65,16 @@ Through **decentralized governance**, Flu-GLUE facilitates **direct interaction*
 | **Main Objectives** | Comparative Genomics, Epidemiological Monitoring, Variation Analysis |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/Flu-GLUE)** |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Flu-GLUE)** |
 | **Status** | Beta Version. Ongoing development 2024 |
 | **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Flu-GLUE/wiki)** |
+
+
+### Extension Layers
+
+-   **[Flu-GLUE-Reporter](#)**: Set-up for a IAV and IBV processing pipeine suitable for use for processing of clinical samples. 
+-   **[Flu-GLUE-Sentinel](#)**: An extension focused on sentinel surveillance. 
+-   **[Flu-GLUE-Architect](#)**: An extension focused on protein sequence and structure variants. 
 
 <br>
 
