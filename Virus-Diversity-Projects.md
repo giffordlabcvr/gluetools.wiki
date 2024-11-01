@@ -34,7 +34,7 @@ Beyond their role as pathogens, parvoviruses are also **next-generation therapeu
 
 Parvovirus-GLUE was originally developed to support [virus discovery](https://doi.org/10.3390/v10040143) and [paleovirological investigations](https://doi.org/10.1371/journal.pbio.3001867) of the parvovirus 'fossil record'. 
 
-The paleovirology components are contained within an extension layer [Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE). This layer connects to the gene therapy applications of parvoviruses, because the endogenous parvoviral element (EPV) loci mapped therein have been investigated as potential 'safe harbor' sites for targeted integration of AAV vectors. 
+The paleovirology components are contained within an extension layer **[Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)**. This layer connects to the gene therapy applications of parvoviruses, because the endogenous parvoviral element (EPV) loci mapped therein have been investigated as potential 'safe harbor' sites for targeted integration of AAV vectors. 
 
 
 ### Features
