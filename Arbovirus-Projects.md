@@ -55,7 +55,7 @@ Dengue-GLUE provides a broad foundation for comparative genomics studies of deng
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/Dengue-GLUE)** |
 | **Status** | Mature. Actively being developed |
-| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Dengue-GLUE/wiki) |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Dengue-GLUE/wiki)** |
 
 ### Extension Layers
 
