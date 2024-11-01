@@ -38,10 +38,21 @@ BTV's genome consists of 10 RNA segments, encoding structural and non-structural
 
 ### Features
 
--   A database of BTV [sequences](http://btv-glue.cvr.gla.ac.uk/#/project/sequence) linked to [isolates](http://btv-glue.cvr.gla.ac.uk/#/project/isolate), with curated metadata.
--   An [analysis tool](http://btv-glue.cvr.gla.ac.uk/#/btvFastaAnalysis) providing genotyping, and visualisation of submitted segment 2 sequences.
--   Pre-built multiple sequence alignments for all 10 segments, which may be downloaded in user-defined sections.\
+-   **Comprehensive Database**: Contains a curated collection of BTV sequences linked to isolates with detailed metadata, providing a robust foundation for comparative genomics.
 
+-   **Genotyping and Visualization Tool**: Supports genotyping and visualization of submitted segment 2 sequences, enabling detailed analysis and comparison within this key genomic region.
+
+-   **Pre-built Multiple Sequence Alignments**: Includes pre-built alignments for all 10 BTV segments, available for download in user-defined sections, to support customized genomic analyses.
+
+-   **Phylogenetic Structure**: Organizes BTV sequence data in a phylogenetically-structured format, allowing users to explore evolutionary relationships among BTV strains and serotypes effectively.
+
+-   **Automated Genotyping**: Utilizes GLUE's maximum likelihood clade assignment (MLCA) algorithm to classify BTV sequences by serotype and lineage, supporting systematic strain classification.
+
+-   **Rich Annotations**: Features annotated reference sequences to enable comparative analysis, focusing on conservation, structural context, and genotype-to-phenotype relationships.
+
+-   **Web User Interface**: The BTV-GLUE-WEB extension provides a web interface for browsing the BTV-GLUE database, along with tools for sequence analysis and visualization.
+
+-   **Exploratory and Operational Applicability**: Suitable for research and public health applications, supporting exploratory studies and routine genomic surveillance of BTV.
 
 ### Core Project Overview
 
