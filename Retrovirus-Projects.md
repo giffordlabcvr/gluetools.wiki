@@ -32,6 +32,13 @@ This page provides a comprehensive list of GLUE projects developed for **retrovi
 
 ### Scope and History
 
+Lentivirus GLUE was first developed as an HIV project, and later expanded to encompass all lentiviruses, including ERVs.
+
+The HIV and primate lentivirus components were developed as part of the research activities of the Centre for HIV RNA Studies (CRNA) from 2017-2022.
+
+The small ruminant lentivirus (SRLV) extension was developed in association with [an investigation into the origin and emergence of pandemic SRLV infection](https://doi.org/10.1093/ve/vead005), published in 2023.
+
+The ERV components were compiled in association with the [discovery of Springhare endogenous lentivirus](https://doi.org/110.1186/s12977-022-00615-2), a lentiviral ERV identified in the genome of a rodent. This study included comprehensive mapping of lentivirus ERVs in published whole genome sequence (WGS) assemblies.
 
 ### Features
 
