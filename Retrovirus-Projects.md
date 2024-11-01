@@ -66,9 +66,11 @@ The ERV components were compiled in association with the [discovery of Springhar
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Lentivirus-GLUE)) |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Lentivirus-GLUE)** |
+| **Online Access** | None as yet |
 | **Status** | Mature. Actively being developed |
 | **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)** |
+
 
 ### Extension Projects
 
