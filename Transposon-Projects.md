@@ -32,6 +32,21 @@ LINE1 transposons occupy a distinct interface between genome stability and plast
 
 The GLUE framework provides a structured approach to managing and analyzing transposon data, enabling comparative genomic studies that link L1 elements to broader themes in genome evolution and host biology. Like endogenous retroviruses, transposons such as LINE1 demonstrate the integration of molecular and evolutionary forces within the genome, offering a window into the processes underlying genomic diversity, adaptation, and the emergence of complex regulatory networks. By accommodating shared methodologies, GLUE supports transposon research within a broader comparative framework, fostering collaborative insights that span evolutionary biology, genomics, and disease studies.
 
+LINE1-GLUE was commissioned in October 2024 and is currently under construction.
+
+### Core Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Long Interspersed Nuclear Element 1 (LINE1) |
+| **Development Period** | 2024-present |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Repository/Access** | Offline only (Private): ([GitHub Link](https://github.com/giffordlabcvr/LINE1-GLUE)) |
+| **Status** | Incomplete. Version 1 currently being developed |
+| **User Guide** | None Yet |
 
 <br>
 
