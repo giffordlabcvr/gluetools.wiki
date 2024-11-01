@@ -59,6 +59,7 @@ The ERV components were compiled in association with the [discovery of Springhar
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Repository/Access** | Offline only: ([GitHub Link](https://github.com/giffordlabcvr/Lentivirus-GLUE)) |
 | **Status** | Mature. Actively being developed |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)** |
 
 ### Extension Projects
 
