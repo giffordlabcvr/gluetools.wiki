@@ -88,10 +88,18 @@ WNV-GLUE provides a broad foundation for comparative genomics studies of West Ni
 
 ### Features
 
--   M49 schema extension (for country/region standardization)
--   Genotyping tools (MLCA-based assignment of genotypes and lineages)
--   Variant calling (AA substitutions)
--   NCBI extension project incorporates all WNV sequences in GenBank
+- **Comprehensive Database**  
+  Incorporates all WNV sequences in GenBank.
+
+- **Automated Genotyping**  
+  Uses the maximum likelihood clade assignment (MLCA) algorithm to automate genotyping of WNV sequences, including subgenomic fragments
+
+- **M49 Schema Extension**  
+  Includes an M49 schema extension for standardized country and region annotations, enhancing data consistency.
+
+- **Variant Calling**  
+  Offers variant calling capabilities for amino acid substitutions, facilitating detailed genetic analysis.
+
 
 ### Core Project Overview
 
