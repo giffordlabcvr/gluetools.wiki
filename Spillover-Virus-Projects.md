@@ -78,7 +78,15 @@ Lassa virus (LASV) is an arenavirus responsible for Lassa fever, a viral hemorrh
 
 ### Scope & History
 
+Lassa-GLUE was initially developed as part of a collaborative effort between research groups at the University of Glasgow and the University of Leuven. However, progress on the project was impacted by the emergence of SARS-CoV-2, which shifted research priorities. Although Lassa-GLUE has yet to be deployed in an active research context, it remains a relatively mature GLUE project with substantial foundational work completed.
+
 ### Features
+
+- **Comprehensive Database**  
+  Integrates LASV genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardized metadata for all LASV lineages, providing a robust foundation for comparative genomics.
+
+- **M49 Schema Extension**  
+  Includes an M49 schema extension for standardized country and region annotations, enhancing data consistency.
 
 ### Core Project Overview
 
@@ -89,8 +97,10 @@ Lassa virus (LASV) is an arenavirus responsible for Lassa fever, a viral hemorrh
 | **Main Objectives** | Surveillance, Outbreak Response |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Lassa-GLUE)** |
 | **Online Access** | **None** |
-| **Status** | Mature. Not currently being developed |
+| **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/Lassa-GLUE)** |
+| **Status** | Mature. Actively being developed |
+| **User Guide** | None Yet |
+
 
 * * * * *
