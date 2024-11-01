@@ -14,8 +14,7 @@ Despite the significant impact of animal viruses on agriculture and wildlife, ma
 
 ## Contents
 
-This page lists **animal virus**-focused GLUE projects developed in the [Gifford lab](https://github.com/giffordlabcvr).
-These include resources developed for:
+**Animal virus**-focused GLUE projects developed in the [Gifford lab](https://github.com/giffordlabcvr):
 
 -   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
 -   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#RABV-GLUE)
