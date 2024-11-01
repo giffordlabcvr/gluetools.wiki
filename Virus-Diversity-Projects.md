@@ -216,7 +216,7 @@ The filoviruses (family *Filoviridae*) are enveloped, single-stranded RNA viruse
 | **Associated Tools** | BLAST+, RAXML |
 | **Offline Access** | **[GitHub Link](https://github.com/giffordlabcvr/Filovirus-GLUE)** |
 | **Status** | Mature. Not currently being developed |
-| **User Guide** | [GitHub Link](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki) |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki)** |
 
 ### Extension Layers
 
