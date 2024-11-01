@@ -219,7 +219,7 @@ The filoviruses (family *Filoviridae*) are enveloped, single-stranded RNA viruse
 
 ### Scope and History
 
-EBOV-GLUE, a GLUE project for ebola virus (EBOV) was initially developed by Josh Singer ~2017. A GLUE project for all filoviruses was later developed by Rob Gifford and this project incorporated EBOV-GLUE. Filovirus-GLUE was developed in association with 
+EBOV-GLUE, a GLUE project for ebola virus (EBOV) was initially developed by Josh Singer ~2017. A GLUE project for all filoviruses was later developed by Rob Gifford and this project incorporated EBOV-GLUE. Filovirus-GLUE was developed in association with [paleovirological investigations](https://doi.org/10.1186/s13059-024-03258-y) focussing on vertebrate genomes.
 
 ### Features
 
