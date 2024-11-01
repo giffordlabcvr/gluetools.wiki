@@ -102,8 +102,6 @@ A major challenge in HBV genomics is the virus's **circular genome**, which comp
 
 -   **Exploratory Bioinformatics Tools:**: A rich set of bioinformatics functions for private data exploration, including tools for filtering, querying, and analyzing HBV sequence and metadata.
 
--   **Automated Data Updates:**: Continuously updated HBV sequence data, ensuring access to the latest information for genomic and evolutionary analysis.
-
 -   **Web User Interface (Optional)**: A web-based interface for browsing the HBV sequence database, running sequence analysis tasks (e.g., genotyping, drug resistance analysis), and **visualizing phylogenetic relationships** and other results online in real-time.
 
 -   **Operational and Research Applications:**: Designed for both research and operational settings, providing standardized sequence analysis reports (e.g., genotyping, drug resistance analysis) and supporting HBV-related research.
