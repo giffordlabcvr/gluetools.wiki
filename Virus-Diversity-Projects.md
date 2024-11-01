@@ -238,7 +238,7 @@ EBOV-GLUE, a GLUE project for ebola virus (EBOV) was initially developed by Josh
 | **Virus** | Filoviruses (family *Filoviridae*) |
 | --- | --- |
 | **Development Period** | 2018-2022 |
-| **Lead Developers** | Josh Singer, Robert J. Gifford |
+| **Developers** | Robert J. Gifford, Josh Singer |
 | **Main Objectives** | Comparative genomics |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, RAXML |
