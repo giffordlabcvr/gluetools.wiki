@@ -41,10 +41,22 @@ RABV-GLUE is a data-centric bioinformatics resource which organises RABV genome 
 
 ### Features
 
--   An [analysis tool](http://rabv-glue.cvr.gla.ac.uk/#rabvFastaAnalysis) providing genotyping, analysis and visualisation of submitted FASTA sequences.
--   A database of RABV [sequences](http://rabv-glue.cvr.gla.ac.uk/#/project/alignment/AL_MASTER) and metadata from NCBI, updated daily and arranged into major and minor [clades](http://rabv-glue.cvr.gla.ac.uk/#/project/alignment).
--   Pre-built multiple-sequence alignments of NCBI sequences, which may be downloaded in user-defined sections.
-    
+-   **[Analysis tool](http://rabv-glue.cvr.gla.ac.uk/#rabvFastaAnalysis)**: provides genotyping, analysis and visualisation of submitted FASTA sequences.
+
+-   **Comprehensive Database**: RABV [sequences](http://rabv-glue.cvr.gla.ac.uk/#/project/alignment/AL_MASTER) and metadata from NCBI, updated daily and arranged into major and minor [clades](http://rabv-glue.cvr.gla.ac.uk/#/project/alignment).
+
+- **Phylogenetic Structure**: The data in RABV-GLUE is organized in a phylogenetically-structured manner, allowing users to explore evolutionary relationships easily.
+
+- **Automated Updates**: RABV-GLUE provides an automatically-updated collection of RABV sequence data, ensuring users have access to the latest information for their analyses.
+
+- **Rich Annotations**: Annotated reference sequences enable rigorous comparative genomic analysis related to conservation, adaptation, structural context, and genotype-to-phenotype associations.
+
+- **Automated Genotyping**: RABV-GLUE can perform automated genotyping of RABV sequences (including subgenomic sequences) using GLUE's maximum likelihood clade assignment (MLCA) algorithm, as described [here](https://doi.org/10.1186/s12859-018-2459-9).
+
+- **Web user interface**: The [RABV-GLUE-WEB](https://github.com/giffordlabcvr/RABV-GLUE-WEB) extension project defines a web user interface that supports online browsing of the RABV-GLUE sequence database, and provides web access to an in-built sequence analysis tool (provides genotyping, analysis and visualisation of submitted FASTA sequences).
+
+- **Exploratory and operational**: The GLUE framework allows sequence-based resources to be used for exploratory work in a research setting, as well as operational work in a public or animal health setting.
+
 
 ### Core Project Overview
 
