@@ -6,8 +6,6 @@ Interferon Lambda gene family.
 
 ### Scope & History
 
-Work on IFNL-GLUE began in October 2020. Pending release of an associated publication, this project remains private.
-
 ### Core Project Overview
 
 | **Property** | Description |
