@@ -69,6 +69,15 @@ Projects have been grouped into categories below. Some projects occur in more th
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Deltaretrovirus-GLUE)
 -   Endogenous Retroviruses: [ERVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#ERVdb)
 
+### [Transposon Projects](https://github.com/giffordlabcvr/gluetools/wiki/Transposon-Projects)
+
+-   Long interspersed nuclear elements: [LINE1-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Transposon-Projects#LINE1-GLUE)
+
+### [Host Gene Projects](https://github.com/giffordlabcvr/gluetools/wiki/Host-Gene-Projects)
+
+-   Interferon Lambda: [IFNL-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Host-Gene-Projects#IFNL-GLUE)
+
+
 * * * * *
 
 ## Alphabetically-Ordered Project List 
