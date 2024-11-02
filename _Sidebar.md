@@ -10,7 +10,7 @@
 2. **[Command Layer](https://github.com/giffordlabcvr/gluetools/wiki/Command-Line-Interpreter)**
 3. **[[Schema Extensions]]**
 4. **[[Modules]]**
-4. **[Alignments](https://github.com/giffordlabcvr/gluetools/wiki/Alignment-Tree)**
+4. **[Alignments](https://github.com/giffordlabcvr/gluetools/wiki/Alignments-and-Alignment-Trees)**
 5. **[[Variations]]**
 5. **[[Scripting Layer]]**
 
