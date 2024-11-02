@@ -59,6 +59,9 @@ Projects have been grouped into categories below. Some projects occur in more th
 -   Hepadnaviruses: [Hepadnavirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects#Hepadnavirus-GLUE)
 -   CRESS DNA viruses: [CRESS-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects#CRESS-GLUE)
 -   Filoviruses: [Filovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects#Filovirus-GLUE)
+-   Lentiviruses: [Lentivirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Lentivirus-GLUE)
+-   Deltaretroviruses: [Deltaretrovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Deltaretrovirus-GLUE)
+-   Endogenous Retroviruses: [ERVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#ERVdb)
 
 ### [Retrovirus and ERV Projects](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)
 
