@@ -21,6 +21,8 @@ The following Gifford Lab GLUE projects focus on diversity across virus groups:
 -   Hepadnaviruses: [Hepadnavirus-GLUE](#Hepadnavirus-GLUE)
 -   CRESS DNA viruses: [CRESS-GLUE](#CRESS-GLUE)
 -   Filoviruses: [Filovirus-GLUE](#Filovirus-GLUE)
+-   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
+-   Deltaretroviruses: [Deltaretrovirus-GLUE](#Deltaretrovirus-GLUE)
 
 <br>
 
