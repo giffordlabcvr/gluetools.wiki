@@ -14,7 +14,7 @@ While these projects cover a wider range of viral diversity, they are also struc
 
 ## Contents
 
-This page provides a comprehensive list of GLUE projects so far developed in the Gifford lab that focus on virus groups:
+The following Gifford Lab GLUE projects focus on diversity across virus groups:
 
 -   Parvoviruses: [Parvovirus-GLUE](#Parvovirus-GLUE)
 -   Flaviviruses: [Flavivirus-GLUE](#Flavivirus-GLUE)
