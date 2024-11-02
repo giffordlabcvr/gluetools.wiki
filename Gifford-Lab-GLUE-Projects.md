@@ -67,6 +67,7 @@ Projects have been grouped into categories below. Some projects occur in more th
 
 -   Lentiviruses: [Lentivirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Lentivirus-GLUE)
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Deltaretrovirus-GLUE)
+-   Retroviruses: [RVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#RVdb)
 -   Endogenous Retroviruses: [ERVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#ERVdb)
 
 ### [Transposon Projects](https://github.com/giffordlabcvr/gluetools/wiki/Transposon-Projects)
