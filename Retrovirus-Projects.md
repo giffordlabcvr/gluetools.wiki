@@ -32,20 +32,24 @@ The ICTV is the global authority responsible for the classification and naming o
 
 RVdb collates information about retrovirus taxonomy, along with sequences, alignments and phylogenies. Via GLUE, phylogenetic reconstructions used as the basis for taxonomic classification are made accessible and re-usable.
 
+### Scope and History
+
+### Features
+
 ### Core Project Overview
 
 | **Property** | Description |
 | --- | --- |
-| **Scope** | Lentiviruses (genus *Lentivirus*) |
-| **Development Period** | 2018-2024 |
+| **Scope** | Retroviruses (family *Retroviridae*) |
+| **Development Period** | 2024-present |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Lentivirus-GLUE)** |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RVdb-GLUE)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Actively being developed |
-| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)** |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/RVdb-GLUE/wiki)** |
 
 <br>
 
@@ -55,7 +59,9 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 
 ### Background
 
-**Lentivirus-GLUE** is a specialized resource designed to support the  support comparative genomic and evolutionary analysis of lentiviruses. Lentiviruses are complex retroviruses that cause chronic diseases in humans and animals, with HIV being the most well-known example. Their high variability and ability to evade the immune system make them particularly challenging to manage and treat.
+**Lentivirus-GLUE** is a specialized resource designed to support the  support comparative genomic and evolutionary analysis of lentiviruses. 
+
+Lentiviruses are complex retroviruses that cause chronic diseases in humans and animals, with HIV being the most well-known example. Their high variability and ability to evade the immune system make them particularly challenging to manage and treat.
 
 ### Scope and History
 
