@@ -32,7 +32,7 @@ The limited inflammatory response induced by IFNL distinguishes it from other in
 | **Main Objectives** | Comparative genomics |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Access** | Offline only (Private): ([GitHub Link](https://github.com/giffordlabcvr/IFNL-GLUE)) |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/IFNL-GLUE)** |
 | **Online Access** | Not planned |
 | **Status** | Alpha Version |
 | **User Guide** | None Yet |
