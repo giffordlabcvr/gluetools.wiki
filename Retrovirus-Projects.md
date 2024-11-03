@@ -14,8 +14,23 @@ Retroviruses have long been the central focus of research in the Gifford Lab, an
 
 GLUE projects developed for **retroviruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
 
+-   Retroviruses: [RVdb-GLUE](#RVdb-GLUE)
 -   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](#Deltaretrovirus-GLUE)
+
+<br>
+
+* * * * *
+
+## RVdb
+
+### Background
+
+This resource was developed to support the implementation of retrovirus taxonony in association with Retrovirus Study Group of the International Committee on Taxonomy of Viruses (ICTV).
+
+The ICTV is the global authority responsible for the classification and naming of viruses. Established in the early 1960s, the ICTV is part of the International Union of Microbiological Societies (IUMS). Its primary objectives are to create a universally accepted virus taxonomy, define virus species and higher taxonomic ranks, and establish standardized virus names. ICTV’s work is essential for organizing the vast diversity of viruses into a coherent classification, aiding in communication and understanding across the virology community.
+
+RVdb collates information about retrovirus taxonomy, along with sequences, alignments and phylogenies. Via GLUE, phylogenetic reconstructions used as the basis for taxonomic classification are made accessible and re-usable.
 
 <br>
 
