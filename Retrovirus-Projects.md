@@ -46,10 +46,10 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RVdb-GLUE)** |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RVdb)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Actively being developed |
-| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/RVdb-GLUE/wiki)** |
+| **User Guide** | None Yet |
 
 <br>
 
