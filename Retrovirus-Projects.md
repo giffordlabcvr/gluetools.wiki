@@ -32,6 +32,21 @@ The ICTV is the global authority responsible for the classification and naming o
 
 RVdb collates information about retrovirus taxonomy, along with sequences, alignments and phylogenies. Via GLUE, phylogenetic reconstructions used as the basis for taxonomic classification are made accessible and re-usable.
 
+### Core Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Lentiviruses (genus *Lentivirus*) |
+| **Development Period** | 2018-2024 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Lentivirus-GLUE)** |
+| **Online Access** | None as yet |
+| **Status** | Mature. Actively being developed |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)** |
+
 <br>
 
 * * * * *
