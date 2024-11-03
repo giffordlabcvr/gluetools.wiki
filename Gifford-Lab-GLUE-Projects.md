@@ -2,9 +2,19 @@
 
 The vision for GLUE emphasized synergy between different areas of genomics-related virus research, enabling collaborative use of both data and analytical methods across different usage contexts. The projects listed in this section showcase how GLUE can serve as a foundation for development of wide-ranging kinds of genomics resources.
 
-GLUE's capacity to tackle the unusual features of viral genomes, such as circular genomes, frameshifting translation mechanisms, and overlapping genes, is illustrated by these various projects.
+While the majority of GLUE projects in this collection focus on viral genomics, some have been developed for transposons and specific gene families, highlighting the versatility of GLUE beyond viruses. The virus projects address many of the unusual features of viral genomes, such as circular genomes, frameshifting translation mechanisms, and overlapping genes.
 
-For researchers interested in extending GLUE to other viruses or even host genes, the projects listed here can serve as templates, providing a starting point for new project development.
+### Flexible Usage Options
+
+GLUE projects are designed to be adaptable, making them valuable resources for a range of research and operational genomics contexts. Whether you're building a virus database, developing resources for transposons or gene families, or supporting public health genomics, GLUE projects offer the foundation you need to get started quickly and efficiently.
+
+-   **Direct Research Use**: With pre-collected sequences, curated metadata, and ready-made alignments, GLUE projects are ideal for researchers who want to skip the groundwork of data collection and jump straight into analysis. Each project offers a standardized framework, with tools and structures that can be integrated into existing workflows or adapted to new research questions.
+
+-   **Web-Hosted Databases**: Many GLUE projects include a web user interface, making it easy to host them as online databases accessible through a web browser. For projects without a built-in web UI, researchers can leverage existing templates or create custom interfaces, ensuring that each project can be tailored to specific user needs, whether in a research lab, a public health setting, or a web-accessible platform.
+
+-   **Data Reusability Outside of GLUE**: Following a data-oriented programming philosophy, GLUE projects keep raw data intact while organizing it in a relational structure. This means you can reuse the collated data outside of GLUE, ensuring flexibility and reusability across multiple platforms and tools. Researchers and developers can build upon this data without dependency on the GLUE framework itself.
+
+-   **Foundations for New Resources**: Each GLUE project provides a powerful template that can be adapted for new viruses, transposons, or gene families. For researchers aiming to create customized genomic resources or public databases, these projects can serve as a flexible starting point. The modular structure of GLUE allows for expanding the project's scope, whether you need to add new data layers, develop specialized analytical workflows, or integrate with additional bioinformatics tools. This versatility supports resource development for both research-specific investigations and operational applications in public health.
 
 **Note**: Some GLUE projects (particularly those with web interfaces) are hosted as online databases and analysis tools by third-party institutions (e.g., academic organizations). While links to these instances are provided, they are hosted and maintained independently of the Gifford Lab, and we cannot ensure their ongoing availability or maintenance.
 
