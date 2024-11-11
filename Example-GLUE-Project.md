@@ -92,10 +92,4 @@ Now, follow the [command line interpreter](http://glue-tools.cvr.gla.ac.uk/#inte
 
 * * * * *
 
-Copyright (c) 2015-2020 The University of Glasgow.
-
-GLUE is developed and maintained by the [MRC-University of Glasgow Centre for Virus Research](http://www.gla.ac.uk/researchinstitutes/iii/cvr/).
-
-See the [about page](http://glue-tools.cvr.gla.ac.uk/#/about) for details on licensing and source code.
-
-For enquiries please contact [Orges Koci](mailto:orges.koci@glasgow.ac.uk) or [Rob Gifford](mailto:robert.gifford@glasgow.ac.uk). Alternatively, post a question on the [GLUE support forum](https://groups.google.com/forum/#!forum/glue-support).
+C
