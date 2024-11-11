@@ -12,7 +12,7 @@ GLUE projects have been developed for both influenza viruses and SARS-CoV-2, tho
 
 ## Contents
 
-This page provides a comprehensive list of GLUE projects developed for **respiratory viruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
+GLUE projects developed for **respiratory viruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
 
 -   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
 -   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
