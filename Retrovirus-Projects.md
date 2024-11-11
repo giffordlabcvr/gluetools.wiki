@@ -36,6 +36,16 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 
 ### Features
 
+-   **Comprehensive Reference Sequence Set**: Incorporates reference sequence data for all retrovirus species recognised by the ICTV
+
+-   **Integrates ICTV and NCBI reference data**: Integrates NCBI retrovirus reference sequences with ICTV species.
+
+-   **RT Alignment**: Incorporates a codon-based RT alignment that covers all retrovirus species.
+
+-   **Version Control**: Via .
+
+
+
 ### Core Project Overview
 
 | **Property** | Description |
