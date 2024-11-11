@@ -9,7 +9,7 @@ About GLUE
 
 ### Who develops GLUE?
 
-GLUE is a collaboration between virologists and software engineers working at the [MRC-University of Glasgow Centre for Virus Research](http://www.gla.ac.uk/researchinstitutes/iii/cvr/). The copyright for GLUE is held by The University of Glasgow.
+GLUE is developed by the [Gifford Lab](https://github.com/giffordlabcvr).
 
 ### What license does GLUE have?
 
