@@ -10,7 +10,7 @@ The GLUE projects within this category focus on tracking viral diversity, adapta
 
 ## Contents
 
- **Animal virus**-focused GLUE projects developed in the [Gifford lab](https://github.com/giffordlabcvr):
+ **Spillover virus**-focused GLUE projects developed in the [Gifford lab](https://github.com/giffordlabcvr). Please note this list contains projects grouped under other, additional categories:
 
 -   Rabies virus: [RABV-GLUE](#RABV-GLUE)
 -   Lassa virus: [Lassa-GLUE](#Lassa-GLUE)
