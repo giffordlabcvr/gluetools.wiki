@@ -29,8 +29,6 @@ This page provides a comprehensive list of GLUE projects developed for **respira
 
 ### Scope & History
 
-<img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
-
 Flu-GLUE is an open resource supporting the comparative genomic analysis of influenza viruses. This resource facilitates the study of **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**, emphasizing collaborative research through decentralized data sharing.
 
 Flu-GLUE promotes a **decentralized model** where users can share data, tools, and insights directly with one another. This approach encourages a more dynamic exchange of knowledge, accelerating discoveries and improving responses to influenza outbreaks.
