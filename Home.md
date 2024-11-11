@@ -29,8 +29,4 @@ GLUE provides a framework for the development of sequence data-oriented 'project
 
 This user guide serves to introduce new users to the capabilities of GLUE, guiding you through the process of navigating its features, from basic command usage to advanced scripting techniques. In addition to providing step-by-step instructions, it offers essential background on GLUE’s commitment to open science and collaborative research. 
 
-For more information, please visit the GLUE website: <http://tools.glue.cvr.ac.uk>.
-
-Join us in advancing genomic research with GLUE!
-
 * * * * *
