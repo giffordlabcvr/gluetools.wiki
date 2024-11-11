@@ -16,13 +16,13 @@ GLUE projects are built to be adaptable across a wide array of genomics contexts
 
 -   **Foundations for New Resources**: Each GLUE project provides a powerful template that can be adapted for new viruses, transposons, or gene families. For researchers aiming to create customized genomic resources or public databases, these projects can serve as a flexible starting point. The modular structure of GLUE allows for expanding the project's scope, whether you need to add new data layers, develop specialized analytical workflows, or integrate with additional bioinformatics tools. This versatility supports resource development for both research-specific investigations and operational applications in public health.
 
-**Note**: Some GLUE projects (particularly those with web interfaces) are hosted as online databases and analysis tools by third-party institutions (e.g., academic organizations). While links to these instances are provided, they are hosted and maintained independently of the Gifford Lab, and we cannot ensure their ongoing availability or maintenance.
-
 * * * * *
 
 ## Projects by Category
 
 Projects have been grouped into categories below. Some projects occur in more than one category, and are listed in each.
+
+**Note**: Some GLUE projects with web user interfaces are hosted as online databases and analysis tools by third-party institutions (e.g., universities). While links to these instances are provided, they are hosted and maintained independently of the Gifford Lab, and we cannot ensure their ongoing availability or maintenance.
 
 ### [Hepatitis Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Hepatitis-Virus-Projects)
 
