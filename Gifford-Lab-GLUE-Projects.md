@@ -4,7 +4,7 @@ The vision for GLUE emphasized synergy between different areas of genomics-relat
 
 While the majority of GLUE projects in this collection focus on viral genomics, some have been developed for transposons and specific gene families, highlighting the versatility of GLUE beyond viruses. The virus projects address many of the unusual features of viral genomes, such as circular genomes, frameshifting translation mechanisms, and overlapping genes.
 
-GLUE projects are designed to be adaptable, making them valuable resources for a range of research and operational genomics contexts. Whether you're building a virus database, developing resources for transposons or gene families, or supporting public health genomics, GLUE projects offer the foundation you need to get started quickly and efficiently.
+GLUE projects are built to be adaptable across a wide array of genomics contexts, offering a practical foundation for creating resources that address diverse research and operational needs.
 
 -   **Direct Research Use**: With pre-collected sequences, curated metadata, and ready-made alignments, GLUE projects are ideal for researchers who want to skip the groundwork of data collection and jump straight into analysis. Each project offers a standardized framework, with tools and structures that can be integrated into existing workflows or adapted to new research questions.
 
