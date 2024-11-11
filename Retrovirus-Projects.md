@@ -40,10 +40,9 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 
 -   **Integrates ICTV and NCBI reference data**: Integrates NCBI retrovirus reference sequences with ICTV species.
 
--   **RT Alignment**: Incorporates a codon-based RT alignment that covers all retrovirus species.
+-   **RT Alignment**: Incorporates a codon-based RT alignment that covers all retrovirus species and can be edited in a version-controlled way (via GitHub).
 
--   **Version Control**: Via .
-
+-   **Reproducible RT Phylogeny**: GLUE implements a reproducible process for building the reverse transcriptase (RT) phylogenies on which retroviral taxonomy is base.
 
 
 ### Core Project Overview
