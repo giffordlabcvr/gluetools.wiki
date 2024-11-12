@@ -107,7 +107,7 @@ Lassa-GLUE was initially developed as part of a collaborative effort between res
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Online Access** | **None** |
 | **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/Lassa-GLUE)** |
-| **Status** | Mature. Actively being developed |
+| **Status** | Mature. Not currently being developed |
 | **User Guide** | None Yet |
 
 <br>
