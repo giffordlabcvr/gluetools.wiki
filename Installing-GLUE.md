@@ -104,7 +104,10 @@ When the interactive session completes, the container will be removed (via the `
 
     ```
 
-    **Note:** this command will wipe any previous data from the database.
+> [!NOTE]
+> This command will wipe any previous data from the database.
+
+
 -   **Wipe the database in the `gluetools-mysql` container**
 
     You can wipe the GLUE database using this command:
