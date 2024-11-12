@@ -42,7 +42,7 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 
 -   **RT Alignment**: Incorporates a codon-based RT alignment that covers all retrovirus species and can be edited in a version-controlled way (via GitHub).
 
--   **Reproducible RT Phylogeny**: GLUE implements a reproducible process for building the reverse transcriptase (RT) phylogenies on which retroviral taxonomy is base.
+-   **Reproducible RT Phylogeny**: GLUE implements a reproducible process for building the reverse transcriptase (RT) phylogenies on which retroviral taxonomy is based.
 
 
 ### Core Project Overview
