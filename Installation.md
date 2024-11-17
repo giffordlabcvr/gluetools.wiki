@@ -33,3 +33,67 @@ The `cvrbioinformatics/gluetools` image provides the GLUE engine software itself
 
 Pull the `cvrbioinformatics/gluetools-mysql` image from Docker Hub:
 
+```
+$ docker pull cvrbioinformatics/gluetools-mysql:latest
+```
+
+Start a container called `gluetools-mysql` based on this image:
+
+```
+$ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:latest
+```
+The container was started in detached mode, it runs in the background as a daemon.
+
+#### Set up a `gluetools` container
+
+Pull the `cvrbioinformatics/gluetools` image from Docker Hub:
+
+
+```
+$ docker pull cvrbioinformatics/gluetools:latest
+```
+
+Start a container called `gluetools` based on this image, linking it to the `gluetools-mysql` container.
+
+```
+$ docker run --rm -it --name gluetools --link gluetools-mysql cvrbioinformatics/gluetools:latest
+```
+
+This will start an interactive GLUE session within the new container:
+
+GLUE Version 1.1.113
+Copyright (C) 2018 The University of Glasgow
+This program comes with ABSOLUTELY NO WARRANTY. This is free software, and you
+are welcome to redistribute it under certain conditions. For details see
+GNU Affero General Public License v3: http://www.gnu.org/licenses/
+
+Mode path: /
+Option load-save-path: /opt/gluetools/projects/exampleProject
+GLUE>
+...
+
+When the interactive session completes, the container will be removed (via the `--rm` option).
+
+#### Hints and tips for Docker-based GLUE
+
+-   **Starting and stopping the `gluetools-mysql` container**
+
+    The `gluetools-mysql` container contains the GLUE database which you normally want to keep in place from one GLUE interactive session to the next. When you restart your computer this container will be in a "stopped" state. To start it again use:
+
+    ```
+    $ docker start gluetools-mysql
+
+    ```
+
+    You can stop it with:
+
+    ```
+    $ docker stop gluetools-mysql
+
+    ```
+
+    If you remove this container, your database contents will be lost.
+-   **Install a pre-built GLUE dataset in the `gluetools-mysql` container**
+
+    While the `gluetools-mysql` container is running, you can install various pre-built GLUE projects. For example, the latest NCBI-HCV-GLUE project build can be installed using this command:
+
