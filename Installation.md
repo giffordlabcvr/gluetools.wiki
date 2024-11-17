@@ -97,3 +97,49 @@ When the interactive session completes, the container will be removed (via the `
 
     While the `gluetools-mysql` container is running, you can install various pre-built GLUE projects. For example, the latest NCBI-HCV-GLUE project build can be installed using this command:
 
+$ docker exec gluetools-mysql installGlueProject.sh ncbi_hcv_glue
+
+    Note: this command will wipe any previous data from the database.
+
+    Wipe the database in the gluetools-mysql container
+
+    You can wipe the GLUE database using this command:
+
+    $ docker exec gluetools-mysql glueWipeDatabase.sh
+
+    Volume mapping
+
+    Each Docker container has its own isolated file system, so by default files outside the container cannot be accessed by GLUE. Since the gluetools container is transient, its file system will be removed at the end of the GLUE session.
+
+    If you want GLUE to read your own project data from a directory outside the container or save any file output, add the --volume option to the docker run command for the gluetools container. This maps a directory outside the container (i.e. on the host filesystem) to a path within container filesystem. For example, if you use
+
+    --volume /home/fred/my_glue_project:/opt/gluetools/projects/my_glue_project
+
+    then the directory /home/fred/my_glue_project will be readable/writable inside the container at /opt/gluetools/projects/my_glue_project. Multiple directories can be mapped with this option.
+
+    Working directory
+
+    The working directory for the gluetools container defaults to the example project directory. However this can be overridden by adding the following option to the docker run command:
+
+    $ --workdir /opt/gluetools/projects/my_glue_project
+
+    Use .gluerc and .glue_history files from the host file system
+
+    These files store your GLUE console preferences and command history. You may want to use .gluerc and .glue_history files from the host file system rather than the container file system. To do this, map your home directory using a --volume option in the docker run command:
+
+    --volume /home/fred:/home/fred
+
+    Then also add this --env option to the docker run command:
+
+    --env _JAVA_OPTIONS=-Duser.home=/home/fred 
+
+    Run bash in the container
+
+    You can run an interactive bash session rather than a GLUE session in the container by simply adding /bin/bash to the end of the docker run command.
+
+    $ docker run --rm -it --name gluetools --link gluetools-mysql cvrbioinformatics/gluetools:latest /bin/bash
+
+Next steps
+If you are new to GLUE we strongly recommend building the [example GLUE project](http://glue-tools.cvr.gla.ac.uk/#exampleProject) as the next step. The example project directory is included within the container file system.
+
+* * * * *
