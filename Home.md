@@ -29,4 +29,6 @@ GLUE provides a framework for the development of sequence data-oriented 'project
 
 This user guide serves to introduce new users to the capabilities of GLUE, guiding you through the process of navigating its features, from basic command usage to advanced scripting techniques. In addition to providing step-by-step instructions, it offers essential background on GLUE’s commitment to open science and collaborative research. 
 
+There are two alternative modes for installing command-line GLUE, [Docker-based](#Docker-Installation) installation and [Native installation](#Native-Installation).
+
 * * * * *
