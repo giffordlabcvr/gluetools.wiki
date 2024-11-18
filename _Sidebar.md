@@ -1,8 +1,9 @@
 ## Overview
 
 1. **[Home](https://github.com/giffordlabcvr/gluetools/wiki/)**
-2. **[[Installing GLUE]]**
-3. **[[Usage Overview]]**
+2. **[[Docker Installation]]**
+3. **[[Native Installation]]**
+4. **[[Usage Overview]]**
 
 ## GLUE Concepts
 
