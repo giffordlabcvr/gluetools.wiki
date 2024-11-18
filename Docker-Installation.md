@@ -1,5 +1,3 @@
-There are two alternative modes for installing command-line GLUE, [Docker-based](#Docker-based-installation) installation and [Native installation](#Native-installation).
-
 ## Docker-based installation
 
 [Docker](https://www.docker.com/) is a platform which allows you to run software in the form of lightweight "containers". GLUE can be installed in the form of Docker containers. We would recommend this route in most circumstances as it offers a quick and less error-prone set-up. Also, GLUE will be isolated from other software on the computer and the operation of GLUE should generally be more predictable.
