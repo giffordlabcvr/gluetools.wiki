@@ -8,6 +8,8 @@
 
 GLUE provides a framework for the development of sequence data-oriented 'projects' that focus on specific genome features or small genomes (e.g., viral genomes). These projects encompass the data items necessary for conducting comparative genomics investigations, including sequences, genome feature annotations, alignments, phylogenies, and any other relevant data.
 
+This guide is designed to help new users explore the full range of GLUE’s capabilities, from mastering basic commands to leveraging advanced scripting techniques. It also provides context regarding (i) the vision for GLUE and its foundation in open science, and (ii) the development of GLUE and its contribution to fostering collaborative research.
+
 ## Key Features of GLUE:
 
 -   **Evolutionary Data Organisation**: Stored nucleotide sequence alignments are organised along evolutionary lines, facilitating comparative genomics.
@@ -27,11 +29,10 @@ GLUE provides a framework for the development of sequence data-oriented 'project
 
 ## Getting Started
 
-This guide is designed to help new users explore the full range of GLUE’s capabilities, from mastering basic commands to leveraging advanced scripting techniques. It also provides context regarding (i) the vision for GLUE and its foundation in open science, and (ii) the development of GLUE and its contribution to fostering collaborative research.
-
 To get started, you’ll need to install GLUE. There are two installation options available:
 
-    **[Docker-based installation](#Docker-Installation)** – A convenient and portable setup that simplifies dependencies and ensures compatibility.
-    **[Native installation](#Native-Installation)** – A direct installation on your system, offering flexibility but requiring manual configuration of dependencies.
+1. **[Docker-based installation](#Docker-Installation)** – A convenient and portable setup that simplifies dependencies and ensures compatibility.
+
+2. **[Native installation](#Native-Installation)** – A direct installation on your system, offering flexibility but requiring manual configuration of dependencies.
 
 * * * * *
