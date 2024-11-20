@@ -81,7 +81,7 @@ Beyond their evolutionary significance, ERVs have played a key role in shaping v
 
 ### Scope and History
 
-Retroviruses have long been the central focus of research in the Gifford Lab, and the motivation for developing GLUE was in large part driven by the need for a systematic approach to organizing and analyzing ERV data. Recognizing the overlap between the techniques required for ERV studies and those used in broader viral analyses, such as genomic epidemiology, informed the design of GLUE. 
+Retroviruses are a long-standing research focus in the [Gifford Lab](https://github.com/giffordlabcvr), and the motivation for developing GLUE was in large part driven by the need for a systematic approach to organizing and analyzing ERV data. Recognizing the overlap between the techniques required for ERV studies and those used in broader viral analyses, such as genomic epidemiology, informed the design of GLUE. 
 
 By fostering a flexible framework for shared methodologies, ERVdb aims to facilitate the collaborative study of endogenous retroviruses across the many different analysis contexts in which they are relevant.
 
