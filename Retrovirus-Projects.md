@@ -14,7 +14,7 @@ Retroviruses have long been the central focus of research in the Gifford Lab, an
 
 GLUE projects developed for **retroviruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
 
--   Retroviruses: [RVdb-GLUE](#RVdb-GLUE)
+-   Retroviruses: [RVdb-GLUE](#RVdb)
 -   ERVdb: [ERVdb](#ERVdb)
 -   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](#Deltaretrovirus-GLUE)
@@ -50,7 +50,7 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 
 | **Property** | Description |
 | --- | --- |
-| **Scope** | Retroviruses (family *Retroviridae*) |
+| **Scope** | Retroviruses (family *Retroviridae* (exogenous viruses only)) |
 | **Development Period** | 2024-present |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
@@ -73,6 +73,25 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 ## ERVdb
 
 ### Background
+
+### Scope and History
+
+### Features
+
+### Core Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Retroviruses (family *Retroviridae*) |
+| **Development Period** | 2024-present |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RVdb)** |
+| **Online Access** | None as yet |
+| **Status** | Mature. Actively being developed |
+| **User Guide** | None Yet |
 
 
 <br>
