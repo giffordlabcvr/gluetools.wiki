@@ -15,6 +15,7 @@ Retroviruses have long been the central focus of research in the Gifford Lab, an
 GLUE projects developed for **retroviruses** in the [Gifford Lab](https://github.com/giffordlabcvr):
 
 -   Retroviruses: [RVdb-GLUE](#RVdb-GLUE)
+-   ERVdb: [ERVdb](#ERVdb)
 -   Lentiviruses: [Lentivirus-GLUE](#Lentivirus-GLUE)
 -   Deltaretroviruses: [Deltaretrovirus-GLUE](#Deltaretrovirus-GLUE)
 
