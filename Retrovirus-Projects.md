@@ -68,19 +68,26 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 * * * * *
 
 
-## ERVdb
+ERVdb
+-----
 
 ### Background
 
+A defining feature of retroviruses is their unique replication strategy, which involves the reverse transcription of the viral RNA genome into DNA and its integration into the host cell's nuclear genome as a "provirus." While most retroviral infections occur in somatic cells, occasional infections of germline cells---such as sperm, eggs, or early embryos---result in the viral DNA being passed down through generations as part of the host genome. These inherited sequences are known as endogenous retroviruses (ERVs).
+
+Once incorporated into the germline, ERVs can expand within the host genome through processes such as reinfection of germline cells and retrotransposition. This proliferation often results in multi-copy ERV lineages, with tens to thousands of related sequences scattered across the genome. Although many ERV insertions are lost over time due to genetic drift or purifying selection, some become fixed within populations, leaving a lasting genomic footprint. Today, ERVs make up an estimated 5-10% of vertebrate genomes, offering an unparalleled molecular fossil record of the long-term evolutionary interplay between retroviruses and their hosts.
+
+Beyond their evolutionary significance, ERVs have played a key role in shaping vertebrate genomes and host physiology. For instance, ERVs have been implicated in critical processes such as placentation, antiviral immunity, and the regulation of gene expression. Their dual role as genomic fossils and functional genomic elements makes ERVs a unique subject of study, offering insights into both host-virus co-evolution and the evolutionary innovations driven by viral sequences.
+
 ### Scope and History
 
-Retroviruses have long been the central focus of research in the Gifford Lab, and the motivation for developing GLUE was in large part driven by the need for a systematic approach to organising and analyze endogenous retrovirus (ERV) data. Recognizing the overlap between the techniques required for ERV studies and those used in broader viral analyses, such as genomic epidemiology, informed the design of GLUE. This vision for GLUE embraces the synergy between different areas of virus research, seeking to enable collaborative use of data and analysis techniques across diverse scientific contexts. By fostering a flexible framework for shared methodologies, GLUE facilitates the study of retroviruses in a comparative genomics context, while extending its utility to support broader virology and evolutionary biology investigations.
+Retroviruses have long been the central focus of research in the Gifford Lab, and the motivation for developing GLUE was in large part driven by the need for a systematic approach to organizing and analyzing ERV data. Recognizing the overlap between the techniques required for ERV studies and those used in broader viral analyses, such as genomic epidemiology, informed the design of GLUE. This vision for GLUE embraces the synergy between different areas of virus research, seeking to enable collaborative use of data and analysis techniques across diverse scientific contexts. By fostering a flexible framework for shared methodologies, GLUE facilitates the study of retroviruses in a comparative genomics context, while extending its utility to support broader virology and evolutionary biology investigations.
 
 ### Features
 
 ### Core Project Overview
 
-| **Property** | Description |
+| **Property** | **Description** |
 | --- | --- |
 | **Scope** | Retroviruses (family *Retroviridae* - endogenous and exogenous) |
 | **Development Period** | 2024-present |
@@ -93,15 +100,12 @@ Retroviruses have long been the central focus of research in the Gifford Lab, an
 | **Status** | Under development |
 | **User Guide** | None Yet |
 
-
 ### Extension Layers
 
-  - **[ERVdb-Homo-sapiens]** Adds all ERV data from the human (*Homo sapiens*) genome.
-  - **[ERVdb-Mus-musculus]** Adds all ERV data from the human (*Mus musculus*) genome.
+-   **[ERVdb-Homo-sapiens]**: Adds all ERV data from the human (*Homo sapiens*) genome.
+-   **[ERVdb-Mus-musculus]**: Adds all ERV data from the mouse (*Mus musculus*) genome.
 
 <br>
-
-* * * * *
 
 ## Lentivirus-GLUE
 
