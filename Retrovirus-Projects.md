@@ -82,17 +82,21 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 
 | **Property** | Description |
 | --- | --- |
-| **Scope** | Retroviruses (family *Retroviridae*) |
+| **Scope** | Retroviruses (family *Retroviridae* - endogenous and exogenous) |
 | **Development Period** | 2024-present |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RVdb)** |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/ERVdb)** |
 | **Online Access** | None as yet |
-| **Status** | Mature. Actively being developed |
+| **Status** | Under development |
 | **User Guide** | None Yet |
 
+
+### Extension Layers
+
+  - **[HERVdb]
 
 <br>
 
