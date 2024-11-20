@@ -60,6 +60,20 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 | **Status** | Mature. Actively being developed |
 | **User Guide** | None Yet |
 
+### Extension Layers
+
+  - **[ERVdb](https://github.com/giffordlabcvr/ERVdb)**: technically, **ERVdb** is an extension of **RVdb**. However, it is discussed as a separate project below, due to its extensive scope and role as the foundation for a broad range of ERV resources. RVdb provides the exogenous retrovirus component of ERVdb.
+
+<br>
+
+* * * * *
+
+
+## ERVdb
+
+### Background
+
+
 <br>
 
 * * * * *
