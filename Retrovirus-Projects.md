@@ -96,7 +96,8 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 
 ### Extension Layers
 
-  - **[HERVdb]
+  - **[ERVdb-Homo-sapiens]** Adds all ERV data from the human (*Homo sapiens*) genome.
+  - **[ERVdb-Mus-musculus]** Adds all ERV data from the human (*Mus musculus*) genome.
 
 <br>
 
