@@ -85,6 +85,12 @@ Retroviruses have long been the central focus of research in the Gifford Lab, an
 
 ### Features
 
+-   **Comprehensive Reference Sequence Set**: Incorporates reference sequence data for diverse retroviruses, including exogenous retroviruses and representative endogenous retroviruses (ERVs).
+
+-   **RT Alignment**: Features a codon-based alignment of reverse transcriptase (RT) sequences, spanning a wide diversity of retroviruses and ERV lineages. This alignment is maintained in a version-controlled manner via GitHub, enabling reproducible updates and edits.
+
+-   **Reproducible RT Phylogeny**: Implements a reproducible workflow in GLUE for constructing phylogenies of reverse transcriptase (RT) sequences, forming the basis for exploring retrovirus and ERV diversity and evolutionary relationships.
+
 ### Core Project Overview
 
 | **Property** | **Description** |
