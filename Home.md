@@ -10,6 +10,8 @@ GLUE provides a framework for the development of sequence data-oriented 'project
 
 This guide is designed to help new users explore the full range of GLUE’s capabilities, from mastering basic commands to leveraging advanced scripting techniques. It also provides context regarding (i) the vision for GLUE and its foundation in open science, and (ii) the development of GLUE and its contribution to fostering collaborative research.
 
+* * * * *
+
 ## Key Features of GLUE:
 
 -   **Evolutionary Data Organisation**: Stored nucleotide sequence alignments are organised along evolutionary lines, facilitating comparative genomics.
@@ -26,6 +28,7 @@ This guide is designed to help new users explore the full range of GLUE’s capa
 
 -   **Integrated Phylogenetics & Sequence Analysis**: Phylogenetic tree generation, sequence variation analyses, and metadata-driven querying provide powerful tools for evolutionary and epidemiological investigations, supported by standardized and custom datasets.
 
+* * * * *
 
 ## Getting Started
 
