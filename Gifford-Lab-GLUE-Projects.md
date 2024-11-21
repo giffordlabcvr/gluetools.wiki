@@ -1,5 +1,7 @@
 ## Background 
 
+<img src="images/glue-logo-main.png" align="right" alt="" width="260" />
+
 The vision for GLUE emphasized synergy between different areas of genomics-related virus research, enabling collaborative use of both data and analytical methods across different usage contexts. The projects listed in this section showcase how GLUE can serve as a foundation for development of wide-ranging kinds of genomics resources.
 
 While the majority of GLUE projects in this collection focus on viral genomics, some have been developed for transposons and specific gene families, highlighting the versatility of GLUE beyond viruses. The virus projects address many of the unusual features of viral genomes, such as circular genomes, segmented genomes, and frameshifting translation mechanisms.
