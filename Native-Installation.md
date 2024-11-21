@@ -13,14 +13,17 @@ The native GLUE set up is much more complex than with Docker, but might be prefe
 - [Software Integration: RAxML](#software-integration-raxml)
 - [Next Steps](#next-steps)
 
+* * * * *
 
-### Supported operating systems
+## Supported operating systems
 
 You can install native GLUE on MS Windows, Linux and Mac OSX.
 
 If you are using Windows, you must also install Cygwin, which you can download from [cygwin.org](http://cygwin.org/).
 
-### Core prerequisite: Java
+* * * * *
+
+## Core prerequisite: Java
 
 Download and install Oracle Java 1.8.0 or later, from [java.com](http://www.java.com/).
 
@@ -31,7 +34,9 @@ java version "1.8.0_45"
 Java(TM) SE Runtime Environment (build 1.8.0_45-b14)
 Java HotSpot(TM) 64-Bit Server VM (build 25.45-b02, mixed mode)
 
-### Core prerequisite: MySQL
+* * * * *
+
+## Core prerequisite: MySQL
 
 GLUE stores all its data in a relational database system: MySQL. Download and install MySQL 5.6 or later, from [mysql.com](http://www.mysql.com/).
 
@@ -67,7 +72,9 @@ Database changed
 
 ```
 
-### The GLUE install directory
+* * * * *
+
+## The GLUE install directory
 
 Your installation of GLUE will be contained within its own "install" directory. Download the GLUE install zip from the [GLUE download page](http://glue-tools.cvr.gla.ac.uk/#download). Unzip the GLUE install zip file in a convenient location (e.g. `/home/fred`), to create a `gluetools` directory. Ensure that the path to the `gluetools` directory is stored in the environment variable `GLUE_HOME`. Also make sure that `${GLUE_HOME}/bin` is on your bash path. This can be done for example by adding these lines to the end of your `.bash_profile` file (Mac / Cygwin), `.profile` or `.bashrc` file (Linux).
 
@@ -83,11 +90,15 @@ Make sure the bash script is executable:
 $ chmod u+x /home/fred/gluetools/bin/gluetools.sh
 ```
 
-### The GLUE engine jar
+* * * * *
+
+## The GLUE engine jar
 
 Download the GLUE engine jar file from the [GLUE download page](http://glue-tools.cvr.gla.ac.uk/#download). Place it inside the `gluetools/lib` directory.
 
-### The GLUE XML configuration file
+* * * * *
+
+## The GLUE XML configuration file
 
 GLUE reads a configuration XML file each time it runs. The role of this file is to make GLUE aware of its local installation. So, you will need to edit this file to adapt it to your local GLUE installation.
 
@@ -123,7 +134,9 @@ For Windows / Cygwin, you must also add a property showing GLUE where to find th
 
 ```
 
-### Running the GLUE command line
+* * * * *
+
+## Running the GLUE command line
 
 GLUE has an interactive command line, this is an important tool for GLUE users. We can now test that this works by running `gluetools.sh`
 
@@ -135,7 +148,9 @@ GLUE>
 
 Use the [quit](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands/command/quit) command to leave the GLUE interpreter.
 
-### Upgrading GLUE
+* * * * *
+
+## Upgrading GLUE
 
 At some point in the future you may wish to upgrade your installation to a new version of GLUE. Normally this is done as follows:
 
@@ -143,7 +158,9 @@ At some point in the future you may wish to upgrade your installation to a new v
 -   Place the new version in the `gluetools/lib` directory.
 -   Delete the old version from the `gluetools/lib` directory.
 
-### Software integration: BLAST+
+* * * * *
+
+## Software integration: BLAST+
 
 GLUE uses the BLAST+ suite of programs for auto-alignment and certain other features.
 
@@ -190,7 +207,9 @@ To integrate BLAST+ into GLUE, load the XML file `gluetools/conf/gluetools-confi
 
 ```
 
-### Software integration: MAFFT
+* * * * *
+
+## Software integration: MAFFT
 
 GLUE uses MAFFT as part of its maximum likelihood genotyping procedure, and other uses are possible.
 
@@ -225,7 +244,9 @@ To integrate MAFFT into GLUE, load the XML file `gluetools/conf/gluetools-config
 
 ```
 
-### Software integration: RAxML
+* * * * *
+
+## Software integration: RAxML
 
 GLUE uses RAxML as part of its maximum likelihood genotyping procedure, and for general phylogenetics.
 
@@ -260,7 +281,9 @@ To integrate RAxML into GLUE, load the XML file `gluetools/conf/gluetools-config
 
 ```
 
-### Next steps
+* * * * *
+
+## Next steps
 
 If you are new to GLUE we strongly recommend downloading and building the **[example GLUE project](https://github.com/giffordlabcvr/gluetools/wiki/Example-GLUE-Project)** as a next step.
 
