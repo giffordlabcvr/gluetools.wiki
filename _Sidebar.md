@@ -15,6 +15,12 @@
 5. **[[Variations]]**
 5. **[[Scripting Layer]]**
 
+## GLUE User Guide
+
+1. **[[Example GLUE Project]]**
+2. **[[Build Your Own Project]]**
+3. **[[Querying the GLUE Database]]**
+
 ## GLUE Themes
 
 1. **[[Open Science]]**
@@ -22,12 +28,6 @@
 3. **[[Transparency]]**
 4. **[[Containerisation]]**
 5. **[[Collaboration]]**
-
-## GLUE User Guide
-
-1. **[[Example GLUE Project]]**
-2. **[[Build Your Own Project]]**
-3. **[[Querying the GLUE Database]]**
 
 ## Gifford Lab GLUE Projects
 
