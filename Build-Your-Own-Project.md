@@ -1,3 +1,5 @@
+<img src="images/build-glue-project.png" align="right" alt="" width="280"/>
+
 In this tutorial we will show how a GLUE project can be built up from scratch. This demo project will contain:
 
 -   A reference sequence annotated with the locations of coding features
