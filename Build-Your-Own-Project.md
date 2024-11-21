@@ -9,7 +9,9 @@ In this tutorial we will show how a GLUE project can be built up from scratch. T
 
 We will use some data from the example project, but this will be an independent project. Although the demo project will be very basic, following the tutorial should demonstrate some of the patterns and conventions which can be applied to more complex projects.
 
-### Contents
+* * * * *
+
+## Contents
 
 - [The project directory structure](#the-project-directory-structure)
 - [The build file, project settings and schema extensions](#the-build-file-project-settings-and-schema-extensions)
@@ -19,7 +21,9 @@ We will use some data from the example project, but this will be an independent 
 - [An unconstrained alignment](#an-unconstrained-alignment)
 - [Run a command in the project](#run-a-command-in-the-project)
 
-### The project directory structure
+* * * * *
+
+## The project directory structure
 
 GLUE does not mandate any particular directory structure but GLUE project developers find it useful to follow this convention. Create the directory structure outlined below:
 
@@ -39,11 +43,13 @@ demo/
 -   The `demo/tabular/` directory will contain any tabular data required to build the project, for example sequence metadata.
 -   The `demo/trees/` directory will contain any phylogenetic trees to be loaded in to the project (not used in the demo project).
 
-### The build file, project settings and schema extensions
+* * * * *
+
+## The build file, project settings and schema extensions
 
 In this step you should will create three files. The project build file is simply a file containing GLUE commands that can be run from the GLUE command line. The build file deletes any previous version of the project then builds the project from scratch.
 
-#### `demo/demoProject.glue`
+### `demo/demoProject.glue`
 
 ```
 # delete any previous version of the demo project which is in the database
@@ -70,7 +76,7 @@ project demo
 
 Note that at certain points, the build file uses [run file](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands/command/run_file) to invoke GLUE commands from another file. Generally we suggest using this mechanism to partition GLUE scripts into different files with different purposes. We will now add the two files which are run from the build file. One file defines some [schema extensions](http://glue-tools.cvr.gla.ac.uk/#/schemaExtensions).
 
-#### `demo/glue/demoSchemaExtensions.glue`
+### `demo/glue/demoSchemaExtensions.glue`
 
 ```
 schema-project demo
@@ -90,7 +96,7 @@ schema-project demo
 
 Another file sets up some project-wide GLUE settings.
 
-#### `demo/glue/demoProjectSettings.glue`
+### `demo/glue/demoProjectSettings.glue`
 
 ```
 # define any project-wide GLUE settings for this project
@@ -113,18 +119,20 @@ GLUE> run file demoProject.glue
 
 You can re-run this project build at various points while you are developing and modifying the project definition, to check that it is working as intended.
 
-### Module definitions
+* * * * *
+
+## Module definitions
 
 The demo project will contain two [modules](http://glue-tools.cvr.gla.ac.uk/#/modules). Create these two module XML configuration files in the `modules/` directory:
 
-#### `demo/modules/demoAlignmentImporter.xml`
+### `demo/modules/demoAlignmentImporter.xml`
 
 ```
 <blastFastaAlignmentImporter/>
 
 ```
 
-#### `demo/modules/demoTextFilePopulator.xml`
+### `demo/modules/demoTextFilePopulator.xml`
 
 ```
 <textFilePopulator>
@@ -160,7 +168,7 @@ The demo project will contain two [modules](http://glue-tools.cvr.gla.ac.uk/#/mo
 
 The project build needs to create the modules based on the above configuration files, so we now add this `.glue` file in the `demo/glue` directory:
 
-#### `demo/glue/demoModules.glue`
+### `demo/glue/demoModules.glue`
 
 ```
 # create modules for the project based on XML module files
@@ -179,7 +187,9 @@ We invoke `demoModules.glue` from the main project build, by adding this line to
 
 You should re-run the project build to check that the changes worked.
 
-### Sequence nucleotide data and metadata
+* * * * *
+
+## Sequence nucleotide data and metadata
 
 We will now add some sequence data and metadata to the project. Within the `demo/sources` directory create two new directories:
 
@@ -195,7 +205,7 @@ We will take nucleotide sequence data from [the example project](http://glue-too
 
 Create this tab-delimited text file in `demo/tabular/`:
 
-#### `demo/tabular/fasta-hev-examples.txt`
+### `demo/tabular/fasta-hev-examples.txt`
 
 ```
 Isolate	Sequence length	Country	Host species	Collection year
@@ -228,13 +238,15 @@ We now add these three lines to `demoProject.glue`, just before the [validate](h
 
 Now re-run the project build to check that the data loads correctly.
 
-### A reference sequence, features and feature locations
+* * * * *
+
+## A reference sequence, features and feature locations
 
 In the next step we will define [*Features*](http://glue-tools.cvr.gla.ac.uk/#/coreSchema#Features) for the three coding regions of the virus genome, and create a [*ReferenceSequence*](http://glue-tools.cvr.gla.ac.uk/#/coreSchema#ReferenceSequences) on which these regions are annotated.
 
 Create these two `.glue` files in the `demo/glue` directory:
 
-#### `demo/glue/demoFeatures.glue`
+### `demo/glue/demoFeatures.glue`
 
 ```
 # create a feature for each ORF
@@ -264,7 +276,7 @@ feature ORF3
 
 ```
 
-#### `demo/glue/demoReferenceSequences.glue`
+### `demo/glue/demoReferenceSequences.glue`
 
 ```
 # create the reference sequence object based on the sequence object
@@ -309,7 +321,9 @@ We now add lines to `demoProject.glue`, to invoke these GLUE files, just before 
 
 Now re-run the project build to check that these changes work correctly.
 
-### An unconstrained alignment
+* * * * *
+
+## An unconstrained alignment
 
 We will now add an alignment into the project. In this case we will add an [unconstrained alignment](http://glue-tools.cvr.gla.ac.uk/#/alignments#unconstrainedAlignments) of all 11 sequences, using a [blastFastaAlignmentImporter](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/blastFastaAlignmentImporter) module to import the alignment from a file.
 
@@ -325,7 +339,9 @@ Now add lines to `demoProject.glue`, to import the alignment, just before the [v
 
 Rebuild the project to check that this step works.
 
-### Run a command in the project
+* * * * *
+
+## Run a command in the project
 
 Here is an example command which makes use of the project data. It will translate the ORF2 coding region of the IND-HEV-FHF1-2003 example sequence.
 
