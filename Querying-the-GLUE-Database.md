@@ -1,6 +1,3 @@
-Querying the GLUE database
---------------------------
-
 GLUE allows powerful queries to be run on the stored data, using a few simple concepts and command patterns. These can be used simply to extract data subsets, to ask simple research questions, or as part of a more complex analysis. To understand this section it is useful to be familiar with the [core schema](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) and [schema extension](http://glue-tools.cvr.gla.ac.uk/#/schemaExtensions) sections. We will also use the [example project](http://glue-tools.cvr.gla.ac.uk/#/exampleProject) for illustration so it will be useful to have this installed.
 
 1.  GLUE "where clauses"
