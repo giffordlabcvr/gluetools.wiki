@@ -1,4 +1,5 @@
-## Open Science
+<img src="images/glue-network.png" align="right" alt="" width="260" />
+
 
 The GLUE software framework embodies the principles of open science, promoting transparency, accessibility, and collaboration in scientific research. By leveraging modern technologies and practices, GLUE enhances the research ecosystem and aligns with the broader movement towards open science. Key themes include:
 
