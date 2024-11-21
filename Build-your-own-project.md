@@ -7,6 +7,8 @@ In this tutorial we will show how a GLUE project can be built up from scratch. T
 
 We will use some data from the example project, but this will be an independent project. Although the demo project will be very basic, following the tutorial should demonstrate some of the patterns and conventions which can be applied to more complex projects.
 
+### Contents
+
 - [The project directory structure](#the-project-directory-structure)
 - [The build file, project settings and schema extensions](#the-build-file-project-settings-and-schema-extensions)
 - [Module definitions](#module-definitions)
