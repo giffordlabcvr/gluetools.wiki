@@ -89,4 +89,3 @@ Now, follow the [command line interpreter](http://glue-tools.cvr.gla.ac.uk/#inte
 
 * * * * *
 
-C
