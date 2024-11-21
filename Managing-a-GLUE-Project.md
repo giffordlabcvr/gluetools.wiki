@@ -103,3 +103,11 @@ Extend GLUE's functionality by defining custom modules tailored to your analysis
 GLUE> add module textFilePopulator my_populator
 
 ```
+
+### **Next Steps**
+
+-   Learn how to [query your GLUE project](#querying-the-project) to retrieve insights.
+-   Explore [advanced analysis workflows](#advanced-workflows) using custom scripts and modules.
+-   Share your project by exporting and publishing curated datasets.
+
+* * * * *
