@@ -23,6 +23,11 @@
 4. **[[Containerisation]]**
 5. **[[Collaboration]]**
 
+## GLUE User Guide
+
+1. **[[Example GLUE Project]]**
+2. **[[Build Your Own Project]]**
+3. **[[Querying the GLUE Database]]**
 
 ## Gifford Lab GLUE Projects
 
