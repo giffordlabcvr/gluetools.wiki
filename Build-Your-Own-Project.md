@@ -2,11 +2,10 @@
 
 In this tutorial we will show how a GLUE project can be built up from scratch. This demo project will contain:
 
-- [Reference Sequence Annotated with Coding Features](#reference-sequence-annotated-with-coding-features)
-- [Sequences Imported from FASTA Files](#sequences-imported-from-fasta-files)
-- [Sequence Metadata Imported from a Tab-Delimited Text File](#sequence-metadata-imported-from-a-tab-delimited-text-file)
-- [Alignment Imported from a File](#alignment-imported-from-a-file)
-
+- **Reference Sequence Annotated with Coding Features**
+- **Sequences Imported from FASTA Files]**
+- **[Sequence Metadata Imported from a Tab-Delimited Text File]**
+- **[Alignment Imported from a File]**
 
 We will use some data from the example project, but this will be an independent project. Although the demo project will be very basic, following the tutorial should demonstrate some of the patterns and conventions which can be applied to more complex projects.
 
