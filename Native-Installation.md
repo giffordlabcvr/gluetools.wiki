@@ -1,5 +1,3 @@
-## Native installation
-
 The native GLUE set up is much more complex than with Docker, but might be preferential in some circumstances. The Native installation offers more control over the various software packages GLUE uses. The GLUE installation may take up less disk space and some GLUE operations may be faster.
 
 - [Supported Operating Systems](#supported-operating-systems)
