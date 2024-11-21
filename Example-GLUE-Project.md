@@ -1,6 +1,3 @@
-Example GLUE Project
---------------------
-
 In GLUE, a **project** is a self-contained package containing data and analysis functions which relate to a certain set of virus sequences. This example project, based on hepatitis E virus (HEV), has been designed to illustrate many of the key features of GLUE.
 
 1.  Download and unpack
