@@ -2,18 +2,19 @@
 
 The native GLUE set up is much more complex than with Docker, but might be preferential in some circumstances. The Native installation offers more control over the various software packages GLUE uses. The GLUE installation may take up less disk space and some GLUE operations may be faster.
 
-1.  Supported operating systems
-2.  Core prerequisite: Java
-3.  Core prerequisite: MySQL
-4.  The GLUE install directory
-5.  The GLUE engine jar
-6.  The GLUE XML configuration file
-7.  Running the GLUE command line
-8.  Upgrading GLUE
-9.  Software integration: BLAST+
-10. Software integration: MAFFT
-11. Software integration: RAxML
-12. Next steps
+- [Supported Operating Systems](#supported-operating-systems)
+- [Core Prerequisite: Java](#core-prerequisite-java)
+- [Core Prerequisite: MySQL](#core-prerequisite-mysql)
+- [The GLUE Install Directory](#the-glue-install-directory)
+- [The GLUE Engine Jar](#the-glue-engine-jar)
+- [The GLUE XML Configuration File](#the-glue-xml-configuration-file)
+- [Running the GLUE Command Line](#running-the-glue-command-line)
+- [Upgrading GLUE](#upgrading-glue)
+- [Software Integration: BLAST+](#software-integration-blast)
+- [Software Integration: MAFFT](#software-integration-mafft)
+- [Software Integration: RAxML](#software-integration-raxml)
+- [Next Steps](#next-steps)
+
 
 ### Supported operating systems
 
