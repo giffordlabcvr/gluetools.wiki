@@ -7,13 +7,13 @@ In this tutorial we will show how a GLUE project can be built up from scratch. T
 
 We will use some data from the example project, but this will be an independent project. Although the demo project will be very basic, following the tutorial should demonstrate some of the patterns and conventions which can be applied to more complex projects.
 
-1.  The project directory structure
-2.  The build file, project settings and schema extensions
-3.  Module definitions
-4.  Sequence nucleotide data and metadata
-5.  A reference sequence, features and feature locations
-6.  An unconstrained alignment
-7.  Run a command in the project
+- [The project directory structure](#the-project-directory-structure)
+- [The build file, project settings and schema extensions](#the-build-file-project-settings-and-schema-extensions)
+- [Module definitions](#module-definitions)
+- [Sequence nucleotide data and metadata](#sequence-nucleotide-data-and-metadata)
+- [A reference sequence, features and feature locations](#a-reference-sequence-features-and-feature-locations)
+- [An unconstrained alignment](#an-unconstrained-alignment)
+- [Run a command in the project](#run-a-command-in-the-project)
 
 ### The project directory structure
 
