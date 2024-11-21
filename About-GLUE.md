@@ -1,10 +1,10 @@
 ## Contents
 
-1.  Who develops GLUE?
-2.  What license does GLUE have?
-3.  How can I get the source code for GLUE?
-4.  How can I cite GLUE?
-5.  What software does GLUE itself use?
+1. [Who develops GLUE?](#who-develops-glue)
+2. [What license does GLUE have?](#what-license-does-glue-have)
+3. [How can I get the source code for GLUE?](#how-can-i-get-the-source-code-for-glue)
+4. [How can I cite GLUE?](#how-can-i-cite-glue)
+5. [What software does GLUE itself use?](#what-software-does-glue-itself-use)
 
 * * * * *
 
