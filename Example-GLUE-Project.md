@@ -3,7 +3,7 @@ GLUE Example Project: Hepatitis E Virus (HEV)
 
 In GLUE, a **project** is a self-contained package containing data and analysis functions related to a specific set of virus sequences. This example project, based on Hepatitis E Virus (HEV), illustrates many of GLUE's key features.
 
-### Overview
+## Overview
 
 1.  [Download and Unpack](#download-and-unpack)
 2.  [Build the Project](#build-the-project)
@@ -12,7 +12,7 @@ In GLUE, a **project** is a self-contained package containing data and analysis 
 
 * * * * *
 
-### **1\. Download and Unpack**
+## **1\. Download and Unpack**
 
 GLUE projects conventionally store their files in dedicated directories inside the `gluetools/projects` directory.
 
@@ -20,7 +20,7 @@ GLUE projects conventionally store their files in dedicated directories inside t
 
 If you are using **Native GLUE**, download the example project zip file from the [GLUE Download Page](http://glue-tools.cvr.gla.ac.uk/#download) and unzip it into `gluetools/projects`.
 
-#### Command Example:
+### Command Example:
 
 ```
 $ cd /home/fred/gluetools/projects
@@ -36,16 +36,16 @@ $ gluetools.sh
 
 * * * * *
 
-### **2\. Build the Project**
+## **2\. Build the Project**
 
 In GLUE, a project is archived as a set of files. To use it, you must **build** the project, which involves running commands to load project data and analysis configurations into the database.
 
-#### Steps to Build:
+### Steps to Build:
 
 1.  Start a GLUE interactive session.
 2.  Execute the [`run file`](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands/command/run_file) command on the file `exampleProject.glue`, which serves as the **master build file**.
 
-#### Command Example:
+### Command Example:
 
 
 ```
@@ -67,12 +67,12 @@ A successful build ends with the output:
 OK
 Mode path: /
 GLUE>
-...
+```
 
 
 * * * * *
 
-### **3\. What's in the Example Project?**
+## **3\. What's in the Example Project?**
 
 After building, the project becomes a basic resource for storing and analyzing HEV sequences. Key elements include:
 
