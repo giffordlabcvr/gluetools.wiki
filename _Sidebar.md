@@ -25,8 +25,8 @@
 
 ## GLUE User Guide
 
-1. **[[Example GLUE Project]]
-
+1. **[[Example GLUE Project]]**
+1. **[[Build Your Own Project]]**
 
 
 ## Gifford Lab GLUE Projects
