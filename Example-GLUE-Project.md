@@ -1,7 +1,13 @@
 GLUE Example Project: Hepatitis E Virus (HEV)
 ---------------------------------------------
 
+<img src="md/glue-example.png" align="right" alt="" width="280"/>
+
 In GLUE, a **project** is a self-contained package containing data and analysis functions related to a specific set of virus sequences. This example project, based on Hepatitis E Virus (HEV), illustrates many of GLUE's key features.
+
+HEV is an important cause of viral hepatitis, primarily transmitted through the fecal-oral route, especially in regions with inadequate sanitation. It is a member of the Hepeviridae family and has four main genotypes, with genotypes 1 and 2 typically associated with outbreaks in developing countries, while genotypes 3 and 4 are linked to zoonotic transmission in developed countries.
+
+Symptoms of HEV infection include fatigue, jaundice, abdominal pain, and loss of appetite, with most cases resolving spontaneously. However, the virus can lead to severe complications, particularly in pregnant women, and chronic infection may occur in immunocompromised individuals.
 
 ## Overview
 
