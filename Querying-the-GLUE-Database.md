@@ -6,7 +6,11 @@ GLUE allows powerful queries to be run on the stored data, using a few simple co
 2.  Property paths to specify table columns
 3.  Property paths in FreeMarker templates
 
-### GLUE "where clauses"
+<br>
+
+* * * * *
+
+## GLUE "where clauses"
 
 Many GLUE commands have the same basic structure:
 
@@ -80,7 +84,10 @@ The where clause expression uses the binary operator '=' to compare the *Source*
 
 For those interested in implementation details, where clause strings are actually [Apache Cayenne object path expressions](https://cayenne.apache.org/docs/3.1/cayenne-guide/expressions.html#path-expressions).
 
-### Property paths to specify table columns
+* * * * *
+
+
+## Property paths to specify table columns
 
 The property path concept introduced above has other uses in GLUE. One example use is to configure the result columns of various "list ..." commands such as [list custom-table-row](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/list_custom-table-row), [list sequence](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/list_sequence) or [list member](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_alignment/command/list_member). Such commands output a table where each row is an instance of a specific given object type. Each such command has a default set of columns, for example [list member](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_alignment/command/list_member) will give `alignment.name`, `sequence.source.name` and `sequence.sequenceID`. Note that these column headings are themselves property paths starting at the *AlignmentMember* object type. When invoking this command, you can supply your own property paths, overriding the columns in the result table, for example:
 
@@ -107,7 +114,10 @@ AlignmentMembers found: 10
 
 ```
 
-### Property paths in FreeMarker templates
+* * * * *
+
+
+## Property paths in FreeMarker templates
 
 Some GLUE modules use [FreeMarker templates](http://glue-tools.cvr.gla.ac.uk/#/freemarkerTemplates) to assemble text strings. In some cases the model for the template may be a GLUE data object. Property paths may then be used to access the database from within the FreeMarker template.
 
@@ -116,3 +126,5 @@ A simple example is [fastaAlignmentExporter](http://glue-tools.cvr.gla.ac.uk/#/m
 ${alignment.name}.${sequence.source.name}.${sequence.sequenceID}
 
 Each of the three sections is created by evaluating a property path from the *AlignmentMember* object which contributed the alignment row.
+
+* * * * *
