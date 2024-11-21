@@ -22,7 +22,8 @@ Symptoms of HEV infection include fatigue, jaundice, abdominal pain, and loss of
 
 GLUE projects conventionally store their files in dedicated directories inside the `gluetools/projects` directory.
 
-> **Note:** If you are using **Docker-based GLUE**, the example project is already unzipped in your container filesystem. Skip to [Build the Project](#build-the-project).
+> [!NOTE]
+> If you are using **Docker-based GLUE**, the example project is already unzipped in your container filesystem. Skip to [Build the Project](#build-the-project).
 
 If you are using **Native GLUE**, download the example project zip file from the [GLUE Download Page](http://glue-tools.cvr.gla.ac.uk/#download) and unzip it into `gluetools/projects`.
 
