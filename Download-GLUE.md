@@ -29,4 +29,6 @@ GLUE is developed and maintained by **[Robert J Gifford Lab](https://github.com/
 
 See the [about page](http://glue-tools.cvr.gla.ac.uk/#/about) for details on licensing and source code.
 
-For enquiries please contact [Orges Koci](mailto:orges.koci@glasgow.ac.uk) or [Rob Gifford](mailto:robert.gifford@glasgow.ac.uk). Alternatively, post a question on the [GLUE support forum](https://groups.google.com/forum/#!forum/glue-support).
+For enquiries please contact [Rob Gifford](mailto:robert.gifford@glasgow.ac.uk). Alternatively, post a question on the [GLUE support forum](https://groups.google.com/forum/#!forum/glue-support).
+
+* * * * *
