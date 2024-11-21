@@ -2,7 +2,7 @@
 
 **Welcome to the GLUE User Guide!**
 
-<img src="images/glue-logo.png" align="right" alt="" width="280" />
+<img src="images/glue-logo-main.png" align="right" alt="" width="300" />
 
 **GLUE** (**G**enes **L**inked by **U**nderlying **E**volution) is an open, integrated software toolkit implemented in Java™. It is designed to facilitate the storage, management, and analysis of sequence data, offering researchers a powerful platform for genomic investigations.
 
