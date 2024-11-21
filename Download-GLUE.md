@@ -25,7 +25,7 @@ Unzip this project in the `gluetools/projects` directory. You can use it to lear
 
 Copyright (c) 2015-2020 The University of Glasgow.
 
-GLUE is developed and maintained by the [MRC-University of Glasgow Centre for Virus Research](http://www.gla.ac.uk/researchinstitutes/iii/cvr/).
+GLUE is developed and maintained by the **[Robert J Gifford Lab](https://github.com/giffordlabcvr)**.
 
 See the [about page](http://glue-tools.cvr.gla.ac.uk/#/about) for details on licensing and source code.
 
