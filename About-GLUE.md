@@ -1,5 +1,4 @@
-About GLUE
-==========
+## Contents
 
 1.  Who develops GLUE?
 2.  What license does GLUE have?
@@ -7,22 +6,30 @@ About GLUE
 4.  How can I cite GLUE?
 5.  What software does GLUE itself use?
 
-### Who develops GLUE?
+* * * * *
+
+## Who develops GLUE?
 
 GLUE is developed by the [Gifford Lab](https://github.com/giffordlabcvr).
 
-### What license does GLUE have?
+* * * * *
+
+## What license does GLUE have?
 
 GLUE is free, open source software, and you are welcome to use, modify and redistribute it under certain conditions set out in its license. GLUE is licensed under the [GNU Affero General Public License version 3.0](https://www.gnu.org/licenses/agpl-3.0.en.html).
 
-### How can I get the source code for GLUE?
+* * * * *
+
+## How can I get the source code for GLUE?
 
 The source code is available on GitHub: <https://github.com/giffordlabcvr/gluetools>.
 
 **NOTE: The vast majority of GLUE users probably do not need to build GLUE from source, and should install the binary distribution.**\
 You can find detailed instructions on how to install GLUE from its binary distribution here: <http://glue-tools.cvr.gla.ac.uk/#/installation>.
 
-### How can I cite GLUE?
+* * * * *
+
+## How can I cite GLUE?
 
 There is a journal article on the GLUE software system generally:
 
@@ -37,6 +44,9 @@ In addition there is an article focusing on the [GLUE features for analysing dee
 Joshua B Singer, Emma C Thomson, Joseph Hughes, Elihu Aranday-Cortes, John McLauchlan, Ana da Silva Filipe, Lily Tong, Carmen F Manso, Robert J Gifford, David L Robertson, Eleanor Barnes, M. Azim Ansari, Jean L Mbisa, David F Bibby, Daniel Bradshaw and David Smith\
 *Viruses* 2019 **11**(4), 323\
 <https://doi.org/10.3390/v11040323>
+
+
+* * * * *
 
 ### What software does GLUE itself use?
 
@@ -65,3 +75,6 @@ GLUE uses many different pieces of software provided by other groups. The "Runti
 | Apache Commons Lang | 3.0 | Java library, bundled with GLUE engine | <https://commons.apache.org/proper/commons-lang/> |
 | Apache Commons BCEL | 6.0 | Java library, bundled with GLUE engine | <https://commons.apache.org/proper/commons-bcel/> |
 | GlassFish Jersey | 2.19 | Java library, bundled with GLUE web services engine | <https://jersey.github.io/> |
+
+
+* * * * *
