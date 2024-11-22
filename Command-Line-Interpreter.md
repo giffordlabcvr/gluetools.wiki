@@ -542,6 +542,6 @@ console set table-result-float-precision 2
 
 ## Next steps
 
-You can now follow the step-by-step guide to [building your own GLUE project](http://glue-tools.cvr.gla.ac.uk/#buildYourOwnProject).
+You can now follow the step-by-step guide to [building your own GLUE project](https://github.com/giffordlabcvr/gluetools/wiki/Build-Your-Own-Project).
 
 * * * * *
