@@ -15,7 +15,9 @@ A *Variation* is a named nucleotide or amino-acid residue pattern, captured as a
 11. Examples of *Variation* creation commands
 12. Commands for *Variation*-scanning
 
-### *Variation* concepts
+* * * * * 
+
+## *Variation* concepts
 
 A *Variation* must be created within an existing *FeatureLocation* object belonging to a specific *ReferenceSequence*. This is in order to anchor it to a specific genomic location. This design allows documented residue patterns from the research literature to be quickly incorporated into a GLUE project using standardised reference coordinates.
 
@@ -33,20 +35,24 @@ Concrete examples for how *Variations* may be created are given here.
 
 Finally, you can use various *Variation*-scanning commands to use your *Variations* to analyse sequence data.
 
-### *Variation* type: `nucleotideSimplePolymorphism`
+* * * * * 
+
+## *Variation* type: `nucleotideSimplePolymorphism`
 
 Scan for is a fixed, contiguous string of unambiguous nucleotides anywhere between the start and end locations of the *Variation* (inclusive).
 
-##### Required metatags
+#### Required metatags
 
 | `SIMPLE_NT_PATTERN` | The nucleotide pattern: a string of `A`, `C`, `G` or `T` characters. |
 
-##### Optional metatags
+#### Optional metatags
 
 | `MIN_COMBINED_NT_FRACTION` | Floating-point number between 0.0 and 1.0, default 1.0. Setting this to less than 1.0 allows the pattern to be detected in cases where the sequence data contains ambiguous nucleotide characters. Ambiguous FASTA characters allow alternative unambiguous options. For example the ambiguous `Y` allows two options: `C` or `T`.\
 A fraction is computed for each possible match between the sequence and pattern. Initially the fraction is 1.0. Each time an ambiguous character is encountered which allows the relevant pattern character, the fraction is divided by the number of alternative options. So if for example a `C` is required by the pattern but in the potential match location the sequence contains `Y`, the fraction for that match would be halved. The metatag value specifies the minimum combined fraction which is allowed for the *Variation* to be considered present. |
 
-### *Variation* type: `nucleotideRegexPolymorphism`
+* * * * * 
+
+## *Variation* type: `nucleotideRegexPolymorphism`
 
 A nucleotide pattern match which allows for greater expressive flexibility. A nucleotide regular expression is defined; this may match anywhere between the start and end locations of the *Variation* (inclusive).
 
