@@ -6,6 +6,9 @@ The tutorial covers most of the key aspects of using the interpreter, interspers
 
 In this tutorial we will use the [example GLUE project](http://glue-tools.cvr.gla.ac.uk/#exampleProject) so you should download and build this project if you have not already done so.
 
+* * * * *
+
+
 ## Contents
 
 - [Mode navigation](#mode-navigation)
@@ -18,6 +21,9 @@ In this tutorial we will use the [example GLUE project](http://glue-tools.cvr.gl
 - [Mode wrapping](#mode-wrapping)
 - [Console options](#console-options)
 - [Next steps](#next-steps)
+
+* * * * *
+
 
 ## Mode navigation
 
@@ -62,6 +68,8 @@ The GLUE interpreter provides a [hierarchy of command modes](http://glue-tools.c
 Different command modes allow different sets of commands to be entered. While some commands are [non-mode-specific](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands), others can only be executed in a specific mode. The set of available commands can be found in the online reference documentation, or from within the interpreter by using the [help](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands/command/help) command, with no arguments, in a specific command mode.
 
 The command mode hierarchy represents data object containment. The path associated with each mode specifies its position in the hierarchy. The [exit](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/exit) command changes the current mode to the parent mode within the hiearchy. If you are at one of the modes inside project mode, you can return to project mode using the [project-mode](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/project-mode) command. Similarly, you can return to root mode from anywhere in the hierarchy using the [root-mode](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root/command/root-mode) command.
+
+* * * * *
 
 ## Automatic command completion
 
@@ -198,6 +206,8 @@ GLUE> list sequence -s gb_create_date -w "source.name = 'ncbi-hev-examples'" seq
 
 The [list sequence](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/list_sequence) command will operate as normal, but with a side-effect that the results will be written to a tab-delimited file `sequences.txt`.
 
+* * * * *
+
 ## Command syntax
 
 Each GLUE command has a **syntax** structure which is documented in the help system. You can look up the syntax in the online reference documentation, or use the [help](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands/command/help) command from within the interpreter.
@@ -242,6 +252,8 @@ multi-set field <tableName> (-w <whereClause> | -a) <fieldName> <fieldValue> [-b
     list sequence --whereClause "source.name = \"ncbi-hev-examples\""
     list sequence --whereClause 'source.name = "ncbi-hev-examples"'
     list sequence --whereClause 'source.name = \'ncbi-hev-examples\''
+
+* * * * *
 
 ## Example commands: Sequence analysis
 
@@ -333,6 +345,8 @@ You can also use the following keystrokes to edit commands more quickly.
 | <Ctrl+U> | Cut all previous words to clipboard |
 | <Ctrl+K> | Cut all following words to clipboard |
 | <Ctrl+Y> | Paste from clipboard into command line |
+
+* * * * *
 
 ## Example commands: Exporting alignments
 
@@ -437,6 +451,7 @@ LRGLPPADRTYCFDGFSGCTF
 LRGLPPVDRSYCFDGFSRCAF
 
 ```
+* * * * *
 
 ## Mode wrapping
 
@@ -498,6 +513,8 @@ Mode wrapping can be nested, for example you could run the above commend from ro
 Mode path: /
 GLUE> project example reference REF_MASTER_M73218 list feature-location
 ```
+
+* * * * *
 
 ## Console options
 
