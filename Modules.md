@@ -67,6 +67,8 @@ For example, in the example project there is a module 'exampleGenbankXmlPopulato
 
 Some functionality within module types is not provided by module mode commands. Instead the module name is supplied to some other GLUE module or command and the functionality is then used internally. An example would be the [freemarkerObjectRenderer](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/freemarkerObjectRenderer) module type: it does not provide any module-type-specific commands, instead the name of a module of this type can be passed for example to the [render-object](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_sequence/command/render-object) command, in *Sequence* mode.
 
+* * * * *
+
 ## Managing module configuration
 
 Part of developing GLUE projects is concerned with developing module configuration. As a GLUE project developer, you often want to make a small change to a module configuration document, see the effect of the change on the module's operation, make another small change, and so on. So managing module configuration is an important part of this process.
