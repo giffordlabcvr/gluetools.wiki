@@ -113,4 +113,4 @@ After building, the project becomes a basic resource for storing and analyzing H
 
 ### **4\. Next Steps**
 
-Explore the [Command Line Interpreter](http://glue-tools.cvr.gla.ac.uk/#interactiveCommandLine) tutorial to learn how to query the GLUE project and run analyses.
+Explore the [Command Line Interpreter](https://github.com/giffordlabcvr/gluetools/wiki/Command-Line-Interpreter) tutorial to learn how to query the GLUE project and run analyses.
