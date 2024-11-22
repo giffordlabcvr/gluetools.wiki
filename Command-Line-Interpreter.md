@@ -91,6 +91,8 @@ GLUE is suggesting that the next word after "list" in the command could be "feat
 -   If there are multiple options based on what is already typed, auto-completion will suggest these.
 -   Auto-completion will apply at the end or in the middle of the command line, wherever the cursor is located.
 
+* * * * *
+
 ## Example commands: Data query
 
 Let's run a command to query some data from the example project. We will use the [list sequence](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/list_sequence) command in "/project/example" mode.
