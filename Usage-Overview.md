@@ -6,6 +6,8 @@ Further GLUE command functionality is available via **[Modules](http://glue-tool
 
 Users may also create project-specific functionality via the **[Scripting Layer](https://github.com/giffordlabcvr/gluetools/wiki/Scripting-Layer)**.
 
+* * * * *
+
 ## Core GLUE Commands
 
 The core set of GLUE commands supports operations such as:
@@ -14,6 +16,8 @@ The core set of GLUE commands supports operations such as:
 -   Querying the database using a flexible query language
 -   Calculating frequencies of amino acid residues within specific sequences
 -   Scanning sequences for specific nucleotide or amino acid patterns
+
+* * * * *
 
 ## Module-Based Functionality
 
@@ -26,6 +30,8 @@ GLUE’s extensive module-based functionality includes:
 -   Exporting sequences or alignments from the database for external use
 
 Modules also **provide interfaces to bioinformatics tools** such as BLAST, RAxML, and MAFFT, allowing users to integrate these tools into their GLUE workflows.
+
+* * * * *
 
 ## Scripting Layer
 
