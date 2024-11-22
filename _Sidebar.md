@@ -8,18 +8,18 @@
 ## GLUE Concepts
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
-2. **[Command Layer](https://github.com/giffordlabcvr/gluetools/wiki/Command-Line-Interpreter)**
-3. **[[Schema Extensions]]**
-4. **[[Modules]]**
+2. **[[Schema Extensions]]**
+3. **[[Modules]]**
 4. **[Alignments](https://github.com/giffordlabcvr/gluetools/wiki/Alignments-and-Alignment-Trees)**
 5. **[[Variations]]**
-5. **[[Scripting Layer]]**
+6. **[[Scripting Layer]]**
 
 ## GLUE User Guide
 
 1. **[[Example GLUE Project]]**
-2. **[[Build Your Own Project]]**
-3. **[[Querying the GLUE Database]]**
+2. **[[Command Line Interpreter]]**
+3. **[[Build Your Own Project]]**
+4. **[[Querying the GLUE Database]]**
 
 ## GLUE Themes
 
