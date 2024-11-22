@@ -1,13 +1,13 @@
-## Overview 
-
 The **GLUE scripting layer** allows you to add custom logic to your GLUE projects in the form of JavaScript programs. These programs run within the GLUE engine. They may run GLUE commands in the context of other computations. They can also be encapsulated within modules, allowing your custom logic to be invoked from other parts of the project. The main uses of the scripting layer are:
 
 -   To execute a step in your project build. Using the scripting layer here means the build can use more complex, dynamic logic.
 -   To perform some analysis of project data. The scripting layer may access any part of the GLUE project, using any GLUE command, so it can be used to execute code associated with a research question.
 
-The key aspects of the scripting layer are covered below.
+* * * * *
 
 ## Contents
+
+**The key aspects of the scripting layer are covered below**
 
 - **[JavaScript background](#javascript-background)**
 - **[Your first JavaScript program: logging to the console](#your-first-javascript-program-logging-to-the-console)**
@@ -15,6 +15,8 @@ The key aspects of the scripting layer are covered below.
 - **[Using underscore.js](#using-underscorejs)**
 - **[Encapsulating JavaScript programs as modules](#encapsulating-javascript-programs-as-modules)**
 
+
+* * * * *
 
 ## JavaScript background
 
@@ -26,6 +28,8 @@ JavaScript is a high-level, dynamic, general-purpose interpreted programming lan
 The version of JavaScript which is available for use within the GLUE scripting layer is a standardised version called [ECMAScript 5.1](http://www.ecma-international.org/ecma-262/5.1/). The implementation which is used is the [Nashorn engine](http://www.oracle.com/technetwork/articles/java/jf14-nashorn-2126515.html), although GLUE project developers should not need to understand the workings at this level.
 
 Contrary to what you might expect, the GLUE engine is not written in JavaScript; it is actually written in Java, which is a different language altogether. JavaScript programs within GLUE projects interact with the GLUE engine purely via the [GLUE command layer](http://glue-tools.cvr.gla.ac.uk/#/commandLayer).
+
+* * * * *
 
 ## Your first JavaScript program: logging to the console
 
@@ -66,6 +70,9 @@ GLUE> run script helloWorld.js
 OK
 
 ```
+
+
+* * * * *
 
 ## Invoking GLUE commands from JavaScript
 
@@ -272,6 +279,9 @@ glue.inMode("/reference/"+refSeqName+"/feature-location/"+featureName, function(
 
 Note that the mode-wrapping feature that is available in the command line interpreter cannot be used within the scripting layer; `glue.inMode` must be used to change modes.
 
+
+* * * * *
+
 ## Using underscore.js
 
 [Underscore.js](http://underscorejs.org/) is a general-purpose library containing a set of functional programming utilities which are absent from ECMAScript 5.1. It is not strictly necessary to use underscore.js in the GLUE scripting layer but we have found to be useful and so we have built underscore.js into GLUE so that it is always available. For example here we use the `_.each` utility from underscore.js to iterate over a list using a function:
@@ -286,6 +296,8 @@ _.each(features, function(feature) {
 });
 
 ```
+
+* * * * *
 
 ## Encapsulating JavaScript programs as modules
 
@@ -411,5 +423,6 @@ Mode path: /project/example
 GLUE>
 
 ```
+
 
 * * * * *
