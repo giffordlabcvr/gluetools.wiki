@@ -21,7 +21,7 @@ Symptoms of HEV infection include fatigue, jaundice, abdominal pain, and loss of
 
 * * * * *
 
-## **1\. Download and Unpack**
+## 1\. Download and Unpack
 
 GLUE projects conventionally store their files in dedicated directories inside the `gluetools/projects` directory.
 
@@ -46,7 +46,7 @@ $ gluetools.sh
 
 * * * * *
 
-## **2\. Build the Project**
+## 2\. Build the Project
 
 In GLUE, a project is archived as a set of files. To use it, you must **build** the project, which involves running commands to load project data and analysis configurations into the database.
 
@@ -82,7 +82,7 @@ GLUE>
 
 * * * * *
 
-## **3\. What's in the Example Project?**
+## 3\. What's in the Example Project?
 
 After building, the project becomes a basic resource for storing and analyzing HEV sequences. Key elements include:
 
