@@ -6,6 +6,8 @@
 - [Managing module configuration](#managing-module-configuration)
 - [Associated resources](#associated-resources)
 
+* * * * *
+
 ## What are modules?
 
 The GLUE **module system** attempts to strike a balance between built-in functionality provided by the GLUE engine and functionality which is configured specifically for an individual GLUE project.
@@ -15,6 +17,8 @@ GLUE's [module types](http://glue-tools.cvr.gla.ac.uk/#/moduleReference) contain
 In order to actually use the functionality, a *Module* must be first created within a project. *Modules* are themselves data objects, like *Alignments* or *Sequences*. They are stored in the database and there are commands to create, update, query and delete them.
 
 Each module has a name and is of a specific module type. A *Module* object also contains an XML **configuration document**. XML is a text format for structured data (if XML is unfamiliar to you, try reading [this basic introduction](https://www.w3schools.com/xml/xml_whatis.asp)). The *Module*, including its configuration document, is stored in the GLUE database like any other project data object. The document configures the operation of the functionality of the *Module*, for example providing numeric paramater settings or rules for the *Module* to work with. In this way, built-in GLUE functionality may be used in slightly different ways from one project to another, or indeed within one project.
+
+* * * * *
 
 ## Creating, querying and deleting modules
 
@@ -50,6 +54,8 @@ This references a file containing the XML configuration document shown below. No
 ```
 
 Each module has a name, which is its unique identifier within a project. A project may contain multiple modules of the same type, with different names. You can optionally specify a name when executing the [create module](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/create_module) command, if you do not, the command will form a name based on the module type or the XML file's name. You can use the [list module](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/list_module) command to list the names and types of project modules. You can delete modules using the [delete module](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project/command/delete_module) command, typically specifying the module to delete by name.
+
+* * * * *
 
 ## Module command mode
 
@@ -116,6 +122,8 @@ GLUE>
 ```
 
 Notice that the `idTemplate` XML element, which is a child of the `fastaProteinAlignmentExporter` root XML element, is updated directly within the GLUE database using the [set property](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_module/command/set_property) and [unset property](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_module/command/unset_property) commands. If you have modified *Module* configuration in this way, you may save the XML document back to the file system using the [save configuration](http://glue-tools.cvr.gla.ac.uk/#/commandModes/commandMode/root_project_module/command/save_configuration) command.
+
+* * * * *
 
 ## Associated resources
 
