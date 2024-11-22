@@ -1,5 +1,5 @@
 GLUE Example Project: Hepatitis E Virus (HEV)
----------------------------------------------
+=============================================
 
 <img src="images/glue-example.png" align="right" alt="" width="280"/>
 
