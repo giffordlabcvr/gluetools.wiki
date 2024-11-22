@@ -16,7 +16,7 @@ Symptoms of HEV infection include fatigue, jaundice, abdominal pain, and loss of
 
 1.  [Download and Unpack](#download-and-unpack)
 2.  [Build the Project](#build-the-project)
-3.  [What's in the Example Project?](#whats-in-the-example-project)
+3.  [What's in the Example Project?](#3-whats-in-the-example-project)
 4.  [Next Steps](#next-steps)
 
 * * * * *
