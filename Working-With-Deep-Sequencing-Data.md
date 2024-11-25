@@ -1,4 +1,4 @@
-## Working with deep sequencing data
+## Contents
 
 1.  Introduction
 2.  The `samReporter` module type
