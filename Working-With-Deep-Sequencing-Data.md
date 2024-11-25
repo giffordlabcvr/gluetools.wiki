@@ -238,7 +238,7 @@ GLUE> variation scan -i ngsData.bam -r REF_MASTER_M73218 -f ORF3 -p -a AL_UNCONS
 
 ```
 
-The BAM file reads will be scanned for the presence of any variations defined within the ORF3 feature location of the master reference. The [variation scan](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/variation_scan) command also optionally accepts a [whereClause](http://glue-tools.cvr.gla.ac.uk/#queryingGlue) to limit further which variations are scanned for. The result table shows that 32 reads spanned the 96-108 region of ORF3 and contained the PSAP, motif while 5 reads spanned this region and did not contain the motif.
+The BAM file reads will be scanned for the presence of any variations defined within the ORF3 feature location of the master reference. The [variation scan](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/variation_scan) command also optionally accepts a [whereClause](https://github.com/giffordlabcvr/gluetools/wiki/Querying-the-GLUE-Database) to limit further which variations are scanned for. The result table shows that 32 reads spanned the 96-108 region of ORF3 and contained the PSAP, motif while 5 reads spanned this region and did not contain the motif.
 
 ```
 +===================+=============+===============+==============+============+=============+===========+
