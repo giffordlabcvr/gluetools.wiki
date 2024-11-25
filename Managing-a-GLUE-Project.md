@@ -8,21 +8,17 @@ Developing and managing a GLUE project involves a sequence of well-defined steps
 
 This section outlines the core activities involved in creating and managing a GLUE project.
 
-### **1\. Import Sequence Data**
+### **1\. Import Sequences **
 
 Sequence data forms the foundation of a GLUE project. You can import sequences from public databases (e.g., GenBank) or other sources such as private collections or FASTA files.
 
--   **Supported Formats:** GenBank XML, FASTA, and tab-delimited files.
+-   **Supported Formats:** GenBank XML, FASTA.
 -   **Command Example:**
 
 
 ```
-GLUE> import sequences genbank example_sequences.xml
+GLUE> import source path/to/sequence/data/
 ```
-
--   **Tips:**
-    -   Use the `genbankXmlPopulator` module to extract metadata from GenBank files automatically.
-    -   Consider creating separate sources for different datasets (e.g., reference sequences, newly acquired sequences).
 
 * * * * *
 
@@ -37,6 +33,11 @@ To enrich the project, define custom metadata fields and populate them with corr
 ```
 GLUE> add field sequence collection_date "DATE"
 ```
+
+-   **Tips:**
+    -   Use the `genbankXmlPopulator` module to extract metadata from GenBank files automatically.
+    -   Consider creating separate sources for different datasets (e.g., reference sequences, newly acquired sequences).
+
 
 ### **3\. Filter Sequences**
 
