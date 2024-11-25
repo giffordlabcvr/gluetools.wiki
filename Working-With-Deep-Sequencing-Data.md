@@ -120,7 +120,8 @@ The option `-t REF_3a_AF082843` specifies the "target" reference sequence; a ref
 
 Finally the option `-a AL_UNCONSTRAINED` specifies the "linking" alignment. This is an unconstrained alignment which contains both the target reference and the master reference. Together these options specify a "chain of homologies", mapping the coordinates of each read in the BAM file back to the master reference (see diagram). The `relRefNt` column in the output table tells us the homologous nucleotide position in the master reference `REF_MASTER_M73218`.
 
-[![](http://glue-tools.cvr.gla.ac.uk/images/homologyChain.png)](http://glue-tools.cvr.gla.ac.uk/images/homologyChain.png)
+<img src="images/homology_chain.png" align="right" alt="">
+
 
 The chain of homologies from reads to master reference. Click image to see a larger version.
 
