@@ -1,12 +1,12 @@
 ## Contents
 
-1.  Introduction
-2.  The `samReporter` module type
-3.  Getting started
-4.  Analysing read depth
-5.  Analysing nucleotides
-6.  Analysing amino acids
-7.  Scanning for variations
+- [Introduction](#introduction)
+- [The samReporter module type](#the-samreporter-module-type)
+- [Getting started](#getting-started)
+- [Analysing read depth](#analysing-read-depth)
+- [Analysing nucleotides](#analysing-nucleotides)
+- [Analysing amino acids](#analysing-amino-acids)
+- [Scanning for variations](#scanning-for-variations)
 
 * * * * *
 
