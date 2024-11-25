@@ -13,6 +13,7 @@
 4. **[Alignments](https://github.com/giffordlabcvr/gluetools/wiki/Alignments-and-Alignment-Trees)**
 5. **[[Variations]]**
 6. **[[Scripting Layer]]**
+7. **[[Freemarker Templates]]**
 
 ## GLUE User Guide
 
