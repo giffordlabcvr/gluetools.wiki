@@ -59,7 +59,7 @@ All the objects identified in step 1 will be **tested in step 2 against the wher
 
 The where clause string `sequence.source.name = 'ncbi-hev-examples'` is supplied in double quotes in order to allow space and single quote characters to be used within the string.
 
-The first part of the where clause is `sequence.source.name`. This is a **property path**. Starting from the type of the candidate object, in this case *AlignmentMember*, the property path **traverses named relational links specified by the data schema** in order to arrive at a data value. In this case the all links are specified in the [core schema](http://glue-tools.cvr.gla.ac.uk/#/coreSchema); the relevant schema fragment is shown. However any or all of them could also be specified by a [schema extension](http://glue-tools.cvr.gla.ac.uk/#/schemaExtension).
+The first part of the where clause is `sequence.source.name`. This is a **property path**. Starting from the type of the candidate object, in this case *AlignmentMember*, the property path **traverses named relational links specified by the data schema** in order to arrive at a data value. In this case the all links are specified in the [core schema](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema); the relevant schema fragment is shown. However any or all of them could also be specified by a [schema extension](https://github.com/giffordlabcvr/gluetools/wiki/Schema-Extensions)).
 
 -   Start from the *AlignmentMember* candidate object type
 -   Traverse the `sequence` relational link to the target *Sequence* object
