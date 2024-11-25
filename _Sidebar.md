@@ -21,6 +21,7 @@
 2. **[[Command Line Interpreter]]**
 3. **[[Build Your Own Project]]**
 4. **[[Querying the GLUE Database]]**
+5. **[[Working With Deep Sequencing Data]]**
 
 ## GLUE Themes
 
