@@ -23,14 +23,6 @@
 4. **[[Querying the GLUE Database]]**
 5. **[[Working With Deep Sequencing Data]]**
 
-## GLUE Themes
-
-1. **[[Open Science]]**
-2. **[[Reproducibility]]**
-3. **[[Transparency]]**
-4. **[[Containerisation]]**
-5. **[[Collaboration]]**
-
 ## Reference Documentation
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
@@ -50,6 +42,14 @@
 8. **[Retroviruses](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)**
 9. **[Transposons](https://github.com/giffordlabcvr/gluetools/wiki/Transposon-Projects)**
 10. **[Host Genes](https://github.com/giffordlabcvr/gluetools/wiki/Host-Gene-Projects)**
+
+## GLUE Themes
+
+1. **[[Open Science]]**
+2. **[[Reproducibility]]**
+3. **[[Transparency]]**
+4. **[[Containerisation]]**
+5. **[[Collaboration]]**
 
 * * * * * 
 
