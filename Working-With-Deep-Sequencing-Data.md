@@ -1,5 +1,4 @@
-Working with deep sequencing data
----------------------------------
+## Working with deep sequencing data
 
 1.  Introduction
 2.  The `samReporter` module type
@@ -9,11 +8,13 @@ Working with deep sequencing data
 6.  Analysing amino acids
 7.  Scanning for variations
 
-#### Introduction
+* * * * *
+
+## Introduction
 
 Using deep sequencing technologies such as Illumina, it is possible to obtain reads from the viral RNA population revealing the viral genome diversity within a single host. A range of software tools and pipelines can assemble raw deep sequencing reads into [Sequence Alignment Map (SAM)](https://samtools.github.io/hts-specs/SAMv1.pdf) files, or BAM files, their more compact equivalents. The GLUE [samReporter](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter) module type can perform simple analysis on SAM or BAM files, for example translating reads to amino acids with standard codon numbering. In this way GLUE provides a means of analysing this within-host diversity.
 
-#### The `samReporter` module type
+### The `samReporter` module type
 
 To use GLUE's deep sequence data features, you need to create a [samReporter](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter) module. In this tutorial we will use `exampleSamReporter`, which is defined as part of the [example project](http://glue-tools.cvr.gla.ac.uk/#exampleProject) build. For reference, this module's configuration document is shown below. The `samReporter` actually uses [Htsjdk](https://github.com/samtools/htsjdk) to process SAM and BAM files: the `samReaderValidationStringency` option may be set to `SILENT`, `LENIENT` or `STRICT`, controlling how strictly we will require SAM/BAM files to conform to the standard. We will explain the meaning of the various other module configuration options later. To find out more about how GLUE modules work in general, refer to the [module system documentation](http://glue-tools.cvr.gla.ac.uk/modules).
 
@@ -30,7 +31,7 @@ To use GLUE's deep sequence data features, you need to create a [samReporter](ht
 
 ```
 
-#### Getting started
+### Getting started
 
 There are a couple of GLUE engine configuration properties you should ensure are set up correctly in your `gluetools-config.xml` file. These are shown below:
 
@@ -69,7 +70,7 @@ GLUE>
 
 ```
 
-#### Analysing read depth
+### Analysing read depth
 
 We will run the [depth](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/depth) command to analyse the depth of reads within `ngsData.bam` in the ORF1 region of the hepatitis E genome.
 
@@ -127,7 +128,7 @@ GLUE> target-reference -i ngsData.bam
 
 This will use the module `exampleMaxLikelihoodPlacer` (specified in the `exampleSamReporter` configuration) to place the consensus of the BAM file within the project's reference phylogeny. It selects as the target reference whichever reference sequence is closest in terms of patristic distance. For convenience, `samReporter` commands such as [depth](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/depth) can optionally take a `-p` option, which replaces both the `-l` and the `-t <targetRefName>` options. The target reference will then be selected during command operation, using maximum-likelihood placement. This makes the command a bit more convenient to enter, but it can then take considerably longer.
 
-#### Analysing nucleotides
+### Analysing nucleotides
 
 The [nucleotide](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/nucleotide) command takes very similar arguments but outputs the number of reads with each nucleotide base. In this example we use the `-p` option mentioned above:
 
@@ -185,7 +186,7 @@ This generates a file `samConsensusSequence.fasta` with one nucleotide character
 
 It may be of interest to feed sections of SAM / BAM files into other forms of analysis. The [export nucleotide-alignment](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/export_nucleotide-alignment) command allows you to extract a section of the SAM/BAM nucleotide alignment and export it to a FASTA file.
 
-#### Analysing amino acids
+### Analysing amino acids
 
 The [amino-acid](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/amino-acid) command allows you to view the SAM / BAM read data in the form of translated amino acid residues. For example:
 
@@ -221,7 +222,7 @@ In this case we have used the optional `-c` to limit the output to the region wh
 
 The [codon-triplets](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/codon-triplets) command takes identical arguments to the `amino-acid` command but instead outputs now many reads contain each nucleotide triplet at each codon position.
 
-#### Scanning for variations
+### Scanning for variations
 
 The [variation scan](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/variation_scan) command allows reads to be scanned for GLUE variations: defined patterns of residues within virus sequences. The [Variations documentation](http://glue-tools.cvr.gla.ac.uk/#variations) explains in detail how these data objects are structured. Make sure the PSAP hepatitis E motif, given as an example in the Variations documentation, has been defined. Then enter this `samReporter` command:
 
