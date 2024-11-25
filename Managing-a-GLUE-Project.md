@@ -1,5 +1,3 @@
-## Managing a GLUE Project: A User Guide
-
 Developing and managing a GLUE project involves a sequence of well-defined steps to import, curate, analyze, and organize virus sequence data. Each step is crucial for tailoring the project to your specific research or operational needs.
 
 * * * * *
