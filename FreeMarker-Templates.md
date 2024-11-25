@@ -1,6 +1,6 @@
 This page explains how GLUE integrates FreeMarker templates for assembling text strings in modules.
 
-FreeMarker is a powerful templating engine that allows dynamic generation of content by combining a template with a data model.
+**FreeMarker** is a powerful templating engine that allows dynamic generation of content by combining a template with a data model.
 
 * * * * *
 
