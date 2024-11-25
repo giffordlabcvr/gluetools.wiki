@@ -119,12 +119,12 @@ AlignmentMembers found: 10
 
 ## Property paths in FreeMarker templates
 
-Some GLUE modules use [FreeMarker templates](http://glue-tools.cvr.gla.ac.uk/#/freemarkerTemplates) to assemble text strings. In some cases the model for the template may be a GLUE data object. Property paths may then be used to access the database from within the FreeMarker template.
+Some GLUE modules use [FreeMarker templates](https://github.com/giffordlabcvr/gluetools/wiki/FreeMarker-Templates) to assemble text strings. In some cases the model for the template may be a GLUE data object. Property paths may then be used to access the database from within the FreeMarker template.
 
 A simple example is [fastaAlignmentExporter](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/fastaAlignmentExporter). The ID string for each alignment row is formed using a FreeMarker template. The default behaviour is to use the following FreeMarker template to create an ID with three sections:
 
 ${alignment.name}.${sequence.source.name}.${sequence.sequenceID}
 
-Each of the three sections is created by evaluating a property path from the *AlignmentMember* object which contributed the alignment row.
+Each of the three sections is created by evaluating a property path from the *AlignmentMember* object that contributed the alignment row.
 
 * * * * *
