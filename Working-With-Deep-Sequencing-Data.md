@@ -134,7 +134,9 @@ GLUE> target-reference -i ngsData.bam
 
 This will use the module `exampleMaxLikelihoodPlacer` (specified in the `exampleSamReporter` configuration) to place the consensus of the BAM file within the project's reference phylogeny. It selects as the target reference whichever reference sequence is closest in terms of patristic distance. For convenience, `samReporter` commands such as [depth](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/depth) can optionally take a `-p` option, which replaces both the `-l` and the `-t <targetRefName>` options. The target reference will then be selected during command operation, using maximum-likelihood placement. This makes the command a bit more convenient to enter, but it can then take considerably longer.
 
-### Analysing nucleotides
+* * * * *
+
+## Analysing nucleotides
 
 The [nucleotide](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/nucleotide) command takes very similar arguments but outputs the number of reads with each nucleotide base. In this example we use the `-p` option mentioned above:
 
@@ -192,7 +194,9 @@ This generates a file `samConsensusSequence.fasta` with one nucleotide character
 
 It may be of interest to feed sections of SAM / BAM files into other forms of analysis. The [export nucleotide-alignment](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/export_nucleotide-alignment) command allows you to extract a section of the SAM/BAM nucleotide alignment and export it to a FASTA file.
 
-### Analysing amino acids
+* * * * *
+
+## Analysing amino acids
 
 The [amino-acid](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/amino-acid) command allows you to view the SAM / BAM read data in the form of translated amino acid residues. For example:
 
@@ -228,7 +232,9 @@ In this case we have used the optional `-c` to limit the output to the region wh
 
 The [codon-triplets](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/codon-triplets) command takes identical arguments to the `amino-acid` command but instead outputs now many reads contain each nucleotide triplet at each codon position.
 
-### Scanning for variations
+* * * * *
+
+## Scanning for variations
 
 The [variation scan](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/samReporter/command/variation_scan) command allows reads to be scanned for GLUE variations: defined patterns of residues within virus sequences. The [Variations documentation](http://glue-tools.cvr.gla.ac.uk/#variations) explains in detail how these data objects are structured. Make sure the PSAP hepatitis E motif, given as an example in the Variations documentation, has been defined. Then enter this `samReporter` command:
 
