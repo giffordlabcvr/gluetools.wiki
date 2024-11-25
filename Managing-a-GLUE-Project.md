@@ -8,7 +8,7 @@ Developing and managing a GLUE project involves a sequence of well-defined steps
 
 This section outlines the core activities involved in creating and managing a GLUE project.
 
-### **1\. Import Sequences **
+### 1\. Import Sequences
 
 Sequence data forms the foundation of a GLUE project. You can import sequences from public databases (e.g., GenBank) or other sources such as private collections or FASTA files.
 
@@ -22,7 +22,7 @@ GLUE> import source path/to/sequence/data/
 
 * * * * *
 
-### **2\. Define Additional Sequence Data Fields**
+### 2\. Define Additional Sequence Data Fields
 
 To enrich the project, define custom metadata fields and populate them with corrected or normalized values. These fields might include collection dates, geographic origins, or host species.
 
