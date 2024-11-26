@@ -113,7 +113,7 @@ WNV-GLUE provides a broad foundation for comparative genomics studies of West Ni
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/WNV-GLUE)** |
 | **Status** | Mature. Actively being developed |
-| **User Guide** | None Yet |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/WNV-GLUE/wiki)** |
 
 <br>
 
@@ -154,7 +154,7 @@ CHIKV-GLUE provides a broad foundation for comparative genomics studies of **chi
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Access** | **[GitHub](https://github.com/giffordlabcvr/CHIKV-GLUE)** |
 | **Status** | Mature. Actively being developed |
-| **User Guide** | None Yet |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/CHIKV-GLUE/wiki)** |
 
 <br>
 
