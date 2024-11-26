@@ -22,7 +22,7 @@
 3. **[[Build Your Own Project]]**
 4. **[[Querying the GLUE Database]]**
 5. **[[Working With Deep Sequencing Data]]**
-6. **[[InvokingGLUE as a Unix Command]]**
+6. **[[Invoking GLUE as a Unix Command]]**
 
 ## Reference Documentation
 
