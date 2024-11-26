@@ -2,7 +2,7 @@ GLUE is designed to integrate seamlessly into diverse bioinformatics workflows, 
 
 * * * * *
 
-#### Key Features of GLUE Command-Line Interface
+## Key Features of GLUE Command-Line Interface
 
 1.  **Cross-Platform Support**\
     GLUE relies on a minimal set of mature, high-quality, cross-platform components, ensuring compatibility with Unix, Linux, macOS, and other operating systems.
@@ -18,7 +18,7 @@ GLUE is designed to integrate seamlessly into diverse bioinformatics workflows, 
 
 * * * * *
 
-#### Basic Usage
+## Basic Usage
 
 To invoke GLUE, use the `gluetools.sh` script with appropriate options. Below is an example of the help command:
 
@@ -32,7 +32,7 @@ Usage:
 ```
 
 
-#### Command-Line Options
+## Command-Line Options
 
 | Option | Description |
 | --- | --- |
@@ -50,7 +50,7 @@ Usage:
 
 * * * * *
 
-#### Examples
+## Examples
 
 1.  **Run Commands Interactively** To start GLUE in interactive mode:
 
