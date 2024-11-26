@@ -53,3 +53,11 @@ Usage:
 #### Examples
 
 1.  **Run Commands Interactively** To start GLUE in interactive mode:
+
+```
+gluetools.sh
+```
+
+2.   **Execute Commands Inline** To run a single command inline:
+
+* * * * *
