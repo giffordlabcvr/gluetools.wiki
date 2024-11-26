@@ -60,4 +60,26 @@ gluetools.sh
 
 2.   **Execute Commands Inline** To run a single command inline:
 
+```
+gluetools.sh -i "project demo list sequence"
+```
+
+3.   **Batch Mode Execution** To run commands from a batch file:
+
+```
+gluetools.sh -f commands.glue
+```
+
+4.   **Suppress Command Echo and Output** To run commands silently without echoing or showing output:
+
+```
+gluetools.sh -f commands.glue -ECO
+```
+
+5.   **Apply Console Options** To customize console behavior:
+
+```
+gluetools.sh -p outputType:json -i "project demo list sequence"
+```
+
 * * * * *
