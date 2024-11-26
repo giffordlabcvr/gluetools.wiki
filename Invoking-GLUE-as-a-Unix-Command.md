@@ -79,7 +79,7 @@ gluetools.sh -f commands.glue -ECO
 5.   **Apply Console Options** To customize console behavior:
 
 ```
-gluetools.sh -p outputType:json -i "project demo list sequence"
+gluetools.sh -p cmd-result-format:json -i "project lentivirus list sequence" 
 ```
 
 * * * * *
