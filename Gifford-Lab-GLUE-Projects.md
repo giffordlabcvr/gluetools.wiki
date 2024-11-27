@@ -42,7 +42,6 @@ Projects have been grouped into categories below. Some projects occur in more th
 -   Dengue virus: [Dengue-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Dengue-GLUE)
 -   Yellow fever virus: [YFV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#YFV-GLUE)
 -   West Nile virus: [WNV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#WNV-GLUE)
--   Zika virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
 -   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
 
 ### [Respiratory Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects)
