@@ -122,6 +122,5 @@ Projects have been grouped into categories below. Some projects occur in more th
 21. Retroviruses: [RVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#RVdb)
 22. West Nile virus: [WNV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#WNV-GLUE)
 23. Yellow fever virus: [YFV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#YFV-GLUE)
-24. Zika virus: [Zika-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Zika-GLUE)
 
 * * * * *
