@@ -18,7 +18,6 @@ This page provides a comprehensive list of GLUE projects developed for **arbovir
 -   West Nile virus: [WNV-GLUE](#WNV-GLUE)
 -   Chikungunya virus: [CHIKV-GLUE](#CHIKV-GLUE)
 -   Yellow fever virus: [YFV-GLUE](#YFV-GLUE)
--   Zika virus: [Zika-GLUE](#Zika-GLUE)
 -   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
 
 <br>
