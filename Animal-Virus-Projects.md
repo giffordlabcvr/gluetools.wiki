@@ -66,7 +66,7 @@ BTV's genome consists of 10 RNA segments, encoding structural and non-structural
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/BTV-GLUE)** |
 | **Online Access** | **[University of Glasgow CVR](http://btv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
-| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/BTV-GLUE/wiki)** |
+| **User Guide** | **None Yet** |
 
 <br>
 
