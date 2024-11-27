@@ -4,7 +4,7 @@ One of the key features of GLUE is its ability to compute, store and query multi
 2.  Constrained alignments
 3.  Alignment trees
 
-### Unconstrained *Alignments*
+## Unconstrained *Alignments*
 
 Unconstrained *Alignments* are used in GLUE projects to store the results of any process aimed at identifying homologies between nucleotides. This includes classical algorithms such as MUSCLE or MAFFT but also manual techniques. In unconstrained *Alignments* the reference coordinate space is purely notional, and not based on any particular *Sequence*. Nucleotide position columns in this coordinate space may be added in an unrestricted way in order to accommodate any pairwise homology between member *Sequences*.
 
@@ -12,7 +12,9 @@ The example unconstrained *Alignment* shown below contains three *AlignmentMembe
 
 ![](http://glue-tools.cvr.gla.ac.uk/images/unconstrained.png)
 
-### Constrained *Alignments*
+
+* * * * * 
+## Constrained *Alignments*
 
 *ReferenceSequence* in GLUE can provide a concrete coordinate space in which nucleotide data may be interpreted. *Alignment* objects may be constrained to a *ReferenceSequence*. This association is made at the time an *Alignment* is created and is immutable for the lifetime of the *Alignment*. The nucleotide *Sequence* underlying the constraining *ReferenceSequence* provides the reference coordinate space for the constrained *Alignment*. Therefore, *AlignedSegment* objects within a constrained *Alignment* propose homology between a nucleotide block on a member *Sequence* and an equal-length block on the constraining *ReferenceSequence*.
 
@@ -24,7 +26,10 @@ Unconstrained *Alignments* have the advantage of being able to represent the ful
 
 The *AlignedSegment* objects within constrained *Alignment* objects may be derived from those within unconstrained *Alignment* objects where both the member and reference sequences are present. However, where the member sequences of the constrained *Alignment* are known to be closely related to the *ReferenceSequence*, another possibility exists. In this case the constrained *Alignment* homologies may be computed using a simple pairwise technique between the member and reference sequence, for example based on BLAST.
 
-### Alignment Trees
+
+* * * * * 
+
+## Alignment Trees
 
 GLUE projects have the option of using a structure called an **alignment tree**. This links together alignments in an evolution-oriented way. There are often widely recognised phylogenetic clades such as genotypes within a set of virus sequences. The structure of the alignment tree reflects the phylogenetic relationships between these clades.
 
@@ -41,3 +46,5 @@ There some advantages to using alignment trees in a GLUE project:
 1.  For a number of reasons, it's generally useful to organise virus sequences hierarchically, according to clade.
 2.  Constrained alignments near the tips of the tree can accurately capture homologies between closely-related sequences.
 3.  The alignment tree invariant guarantees that between any two *Sequence* objects, there is a path of homologies. This facilitates comparisons of distantly related sequences.
+
+* * * * * 
