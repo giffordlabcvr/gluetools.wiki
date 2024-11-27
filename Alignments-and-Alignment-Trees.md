@@ -4,6 +4,9 @@ One of the key features of GLUE is its ability to compute, store and query multi
 2.  Constrained alignments
 3.  Alignment trees
 
+
+* * * * * 
+
 ## Unconstrained *Alignments*
 
 Unconstrained *Alignments* are used in GLUE projects to store the results of any process aimed at identifying homologies between nucleotides. This includes classical algorithms such as MUSCLE or MAFFT but also manual techniques. In unconstrained *Alignments* the reference coordinate space is purely notional, and not based on any particular *Sequence*. Nucleotide position columns in this coordinate space may be added in an unrestricted way in order to accommodate any pairwise homology between member *Sequences*.
