@@ -1,4 +1,4 @@
-# GLUE USER GUIDE
+# CONTENTS
 
 ## Overview
 
