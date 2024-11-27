@@ -119,7 +119,7 @@ A major challenge in HBV genomics is the virus's **circular genome**, which comp
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/HBV-GLUE)** |
 | **Online Access** | **[University of Glasgow CVR](http://hbv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
-| **User Guide** | None yet |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/HBV-GLUE/wiki)** |
 
 ### Extension Layers
 
@@ -178,7 +178,7 @@ HEV-GLUE was developed at the **University of Glasgow Centre for Virus Research 
 | **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/HEV-GLUE)** |
 | **Online Access** | **University of Glasgow CVR, (Discontinued)** |
 | **Status** | Mature. Not currently being developed |
-| **User Guide** | None yet |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/HEV-GLUE/wiki)** |
 
 <br>
 
