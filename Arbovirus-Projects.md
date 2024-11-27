@@ -196,41 +196,5 @@ It represents the fourth flavivirus-focused project family developed by the Giff
 
 
 
-* * * * *
-
-## Zika-GLUE
-
-### Background
-
-Zika virus (ZIKV) is a mosquito-borne RNA virus from the *Flaviviridae* family, primarily transmitted by *Aedes aegypti* and *Aedes albopictus* mosquitoes. First identified in Uganda in 1947, Zika remained relatively obscure until a series of large outbreaks in the 2010s, notably in the Americas, highlighted its public health impact. Zika infection often causes mild symptoms, such as fever, rash, joint pain, and conjunctivitis. However, during the 2015-2016 epidemic, the virus was linked to severe complications, particularly microcephaly and other congenital abnormalities in newborns, as well as Guillain-Barré syndrome in adults. ZIKV can also be transmitted sexually and from mother to fetus, adding complexity to its epidemiology.
-
-The virus's ability to infect neural cells is central to its role in congenital Zika syndrome, which has driven research into understanding its pathogenesis, immune response interactions, and mechanisms of neurotropism. There is currently no specific treatment or licensed vaccine for Zika, though several vaccine candidates are in development. Efforts to combat Zika focus on surveillance, vector control, and public health campaigns to mitigate the risks posed by outbreaks, particularly in vulnerable populations such as pregnant women.
-
-### Features
-
--   M49 schema extension (for country/region standardization)
--   Genotyping tools (MLCA-based assignment of genotypes and lineages)
--   Variant calling (AA substitutions)
--   NCBI extension project incorporates all WNV sequences in GenBank
-
-### Scope & History
-
-Zika-GLUE was commissioned in October 2024 and is currently under construction.
-
-### Core Project Overview
-
-| **Property** | Description |
-| --- | --- |
-| **Scope** | Zika virus (ZIKV) |
-| **Development Period** | 2024-present |
-| **Lead Developers** | Robert J. Gifford |
-| **Main Objectives** | Comparative genomics, Genotyping, Molecular epidemiology |
-| **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Repository/Access** | Offline only (Private): ([GitHub Link](https://github.com/giffordlabcvr/ZIKV-GLUE)) |
-| **Status** | Incomplete. Version 1 currently being developed |
-| **User Guide** | None Yet |
-
-<br>
 
 * * * * *
