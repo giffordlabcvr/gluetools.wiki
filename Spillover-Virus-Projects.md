@@ -67,6 +67,7 @@ RABV-GLUE aims to leverage new and existing RABV sequences in order to improve o
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RABV-GLUE)** |
 | **Online Access** | **[University of Glasgow CVR](http://rabv-glue.cvr.gla.ac.uk/)** |
 | **Status** | Mature. Not currently being developed |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/RABV-GLUE/wiki)** (Under Construction) |
 
 ### Extension Layers
 
