@@ -25,13 +25,13 @@
 4. **[[Querying the GLUE Database]]**
 5. **[[Working With Deep Sequencing Data]]**
 6. **[[Invoking GLUE as a Unix Command]]**
+7. **[[Known Issues and Fixes]]**
 
 ## Reference Documentation
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
 3. **[Module Type Reference](http://glue-tools.cvr.gla.ac.uk/#/moduleReference)**
-4. **[[Known Issues and Fixes]]**
 
 ## Gifford Lab GLUE Projects
 
