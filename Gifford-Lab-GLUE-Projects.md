@@ -100,7 +100,7 @@ Projects have been grouped into categories below. Some projects occur in more th
 
 1.  Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
 2.  Chikungunya virus: [CHIKV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#CHIKV-GLUE)
-3.  Coronavirus (SARS-CoV2): [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
+3.  SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
 4.  CRESS DNA viruses: [CRESS-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects#CRESS-GLUE)
 5.  Deltaretroviruses: [Deltaretrovirus-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Deltaretrovirus-GLUE)
 6.  Dengue virus: [Dengue-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Arbovirus-Projects#Dengue-GLUE)
