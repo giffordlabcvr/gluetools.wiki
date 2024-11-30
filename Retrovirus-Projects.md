@@ -201,7 +201,7 @@ Deltaretroviruses are a group of retroviruses that primarily infect mammals, inc
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Not currently being developed |
-| **User Guide** | None yet |
+| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)** (Under Construction) |
 
 <br>
 
