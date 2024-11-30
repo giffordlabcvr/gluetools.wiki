@@ -103,7 +103,7 @@ By fostering a flexible framework for shared methodologies, ERVdb aims to facili
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
 | **Data Sources** | [NCBI Nucleotide](https://www.ncbi.nlm.nih.gov/nucleotide/), [NCBI Genomes](https://www.ncbi.nlm.nih.gov/home/genomes/) via the [DIGS Tool](https://giffordlabcvr.github.io/DIGS-tool/)|
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/ERVdb)** |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/ERVdb)** (Private) |
 | **Online Access** | None as yet |
 | **Status** | Under development |
 | **User Guide** | None Yet |
