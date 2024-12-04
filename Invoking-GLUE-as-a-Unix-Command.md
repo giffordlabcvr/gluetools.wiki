@@ -61,7 +61,7 @@ gluetools.sh
 2.   **Execute Commands Inline** To run a single command inline:
 
 ```
-gluetools.sh -i "project demo list sequence"
+gluetools.sh -i "project example list sequence"
 ```
 
 3.   **Batch Mode Execution** To run commands from a batch file:
