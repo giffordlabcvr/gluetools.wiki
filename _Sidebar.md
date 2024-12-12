@@ -43,8 +43,9 @@
 6. **[Spillover Viruses](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects)**
 7. **[Virus Diversity](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects)**
 8. **[Retroviruses](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects)**
-9. **[Transposons](https://github.com/giffordlabcvr/gluetools/wiki/Transposon-Projects)**
-10. **[Host Genes](https://github.com/giffordlabcvr/gluetools/wiki/Host-Gene-Projects)**
+9. **[Paleovirology](https://github.com/giffordlabcvr/gluetools/wiki/Paleovirology-Projects)**
+10. **[Transposons](https://github.com/giffordlabcvr/gluetools/wiki/Transposon-Projects)**
+11. **[Host Genes](https://github.com/giffordlabcvr/gluetools/wiki/Host-Gene-Projects)**
 
 ## GLUE Themes
 
