@@ -85,6 +85,19 @@ Projects have been grouped into categories below. Some projects occur in more th
 -   Retroviruses: [RVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#RVdb)
 -   Endogenous Retroviruses: [ERVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#ERVdb)
 
+### [Paleovirology Projects](https://github.com/giffordlabcvr/gluetools/wiki/Paleovirology-Projects)
+
+-   Parvoviruses: [Parvovirus-GLUE-EVE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects#Parvovirus-GLUE-EVE)
+-   Flaviviruses: [Flavivirus-GLUE-EVE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects#Flavivirus-GLUE-EVE)
+-   Hepadnaviruses: [Hepadnavirus-GLUE-EVE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects#Hepadnavirus-GLUE-EVE)
+-   CRESS DNA viruses: [CRESS-GLUE-EVE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects#CRESS-GLUE-EVE)
+-   Filoviruses: [Filovirus-GLUE-EVE](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects#Filovirus-GLUE-EVE)
+-   Lentiviruses: [Lentivirus-GLUE-ERV](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Lentivirus-GLUE-ERV)
+-   Deltaretroviruses: [Deltaretrovirus-GLUE-ERV](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Deltaretrovirus-GLUE-ERV)
+-   Endogenous Retroviruses: [ERVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#ERVdb)
+
+
+
 ### [Transposon Projects](https://github.com/giffordlabcvr/gluetools/wiki/Transposon-Projects)
 
 -   Long interspersed nuclear elements: [LINE1-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Transposon-Projects#LINE1-GLUE)
