@@ -174,31 +174,31 @@ The ERV components were compiled in association with the [discovery of Springhar
 
 * * * * *
 
-## Deltaretrovirus-GLUE
+## Deltaretrovirus-GLUE-EVE
 
 ### Background
 
-Deltaretroviruses are a group of retroviruses that primarily infect mammals, including humans. They are characterized by their ability to establish lifelong infections, often leading to severe diseases such as leukemia and lymphoma. Notable deltaretroviruses include Human T-lymphotropic virus type 1 (HTLV-1), which causes adult T-cell leukemia/lymphoma (ATLL), and Bovine Leukemia Virus (BLV), which induces leukemia in cattle.
+An extension to **Deltaretrovirus-GLUE**. Deltaretroviruses are a group of retroviruses that infect mammals. They only occur very rarely as endogenous sequences. 
 
 ### Scope and History
 
-**Deltaretrovirus-GLUE** was originally developed to support paleovirological investigations of Deltaretrovirus-derived ERVs. It was later expanded to incorporate all published deltaretrovirus sequences.
+**Deltaretrovirus-GLUE-EVE** was developed to support paleovirological investigations of Deltaretrovirus-derived ERVs. 
 
 ### Features
 
--   **Comprehensive Genomic Database**: Integrates data from all known lentivirus sequences, including species-specific NCBI extension projects that add all lentivirus sequences in GenBank, providing a robust foundation for comparative genomics research.
+-   **Comprehensive Genomic Database**: Integrates data from all known endogenous deltaretrovirus sequences.
 
 ### Core Project Overview
 
 | **Property** | Description |
 | --- | --- |
-| **Scope** | Deltaretroviruses (genus *Deltaretrovirus*) |
+| **Scope** | Endogenous deltaretroviruses (genus *Deltaretrovirus*) |
 | **Development Period** | 2018-2024 |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE)** |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE-EVE)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Not currently being developed |
 | **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki)** (Under Construction) |
