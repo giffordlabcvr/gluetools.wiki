@@ -60,11 +60,7 @@ This extension was developed as part of an investigation into EPV diversity. Thi
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RVdb)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Actively being developed |
-| **Documentation** | Included |
-
-### Extension Layers
-
-  - **[ERVdb](https://github.com/giffordlabcvr/ERVdb)**: technically, **ERVdb** is an extension of **RVdb**. However, it is discussed as a separate project below, due to its extensive scope and role as the foundation for a broad range of ERV resources. RVdb provides the exogenous retrovirus component of ERVdb.
+| **Documentation** | Included in **Parvovirus-GLUE** User Guide |
 
 <br>
 
