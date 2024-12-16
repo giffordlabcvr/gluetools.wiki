@@ -25,6 +25,52 @@ GLUE projects developed in the [Gifford Lab](https://github.com/giffordlabcvr), 
 
 * * * * *
 
+## Parvovirus-GLUE-EVE
+
+### Background
+
+**Parvovirus-GLUE-EVE** is an extension to [Parvovirus-GLUE](https://github.com/giffordlabcvr/Parvovirus-GLUE), developed to facilitate studies of endogenous parvoviral elements (EPVs).
+
+### Scope and History
+
+This extension was developed as part of an investigation into EPV diversity. This study was performed in the context of Gates Foundation-funded initiative to explore the potential of EPV integration sites as genomic safe harbours for AAV gene therapy,
+
+
+### Features
+
+-   **EPV consensus**: Incorporates consensus sequences for EPV loci that occur as orthologs in multiple species.
+
+-   **Comprehensive EPV Reference Sequence Set**: Includes a comprehensive set of EPV loci.
+
+-   **EPV Alignments**: Curates a hierarchically linked set of multiple sequence alignments comprehensively representing homology between EPV and parvovirus sequences.
+
+-   **Reproducible RT Phylogeny**: Implements a reproducible process for reconstructing parvovirus/EPV phylogenies.
+
+
+### Core Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Endogenous viral elements (EVEs) derived from parvoviruses (family *Retroviridae*) |
+| **Development Period** | 2020-2022 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RVdb)** |
+| **Online Access** | None as yet |
+| **Status** | Mature. Actively being developed |
+| **Documentation** | Included |
+
+### Extension Layers
+
+  - **[ERVdb](https://github.com/giffordlabcvr/ERVdb)**: technically, **ERVdb** is an extension of **RVdb**. However, it is discussed as a separate project below, due to its extensive scope and role as the foundation for a broad range of ERV resources. RVdb provides the exogenous retrovirus component of ERVdb.
+
+<br>
+
+
+* * * * *
+
 ## RVdb
 
 ### Background
@@ -45,7 +91,7 @@ RVdb collates information about retrovirus taxonomy, along with sequences, align
 
 -   **RT Alignment**: Incorporates a codon-based RT alignment that covers all retrovirus species and can be edited in a version-controlled way (via GitHub).
 
--   **Reproducible RT Phylogeny**: GLUE implements a reproducible process for building the reverse transcriptase (RT) phylogenies on which retroviral taxonomy is based.
+-   **Reproducible RT Phylogeny**: GLUE implements a reproducible process for reconstructing the reverse transcriptase (RT) phylogenies on which retroviral taxonomy is based.
 
 
 ### Core Project Overview
