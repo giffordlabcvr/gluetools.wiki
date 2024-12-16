@@ -12,6 +12,9 @@ GLUE projects developed in the [Gifford Lab](https://github.com/giffordlabcvr), 
 
 ### [Paleovirology Projects](https://github.com/giffordlabcvr/gluetools/wiki/Paleovirology-Projects)
 
+-   Endogenous Retroviruses: [ERVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#ERVdb)
+
+<br>
 -   Parvoviruses: [Parvovirus-GLUE-EVE](#Parvovirus-GLUE-EVE)
 -   Flaviviruses: [Flavivirus-GLUE-EVE](#Flavivirus-GLUE-EVE)
 -   Hepadnaviruses: [Hepadnavirus-GLUE-EVE](#Hepadnavirus-GLUE-EVE)
@@ -19,9 +22,7 @@ GLUE projects developed in the [Gifford Lab](https://github.com/giffordlabcvr), 
 -   Filoviruses: [Filovirus-GLUE-EVE](#Filovirus-GLUE-EVE)
 -   Lentiviruses: [Lentivirus-GLUE-ERV](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Lentivirus-GLUE-ERV)
 -   Deltaretroviruses: [Deltaretrovirus-GLUE-ERV](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#Deltaretrovirus-GLUE-ERV)
--   Endogenous Retroviruses: [ERVdb](https://github.com/giffordlabcvr/gluetools/wiki/Retrovirus-Projects#ERVdb)
 
-<br>
 
 * * * * *
 
