@@ -25,49 +25,6 @@ GLUE projects developed in the [Gifford Lab](https://github.com/giffordlabcvr), 
 
 * * * * *
 
-## Parvovirus-GLUE-EVE
-
-### Background
-
-**Parvovirus-GLUE-EVE** is an extension to [Parvovirus-GLUE](https://github.com/giffordlabcvr/Parvovirus-GLUE), developed to facilitate studies of endogenous parvoviral elements (EPVs).
-
-### Scope and History
-
-This extension was developed as part of an investigation into EPV diversity. This study was performed in the context of Gates Foundation-funded initiative to explore the potential of EPV integration sites as genomic safe harbours for AAV gene therapy,
-
-
-### Features
-
--   **EPV consensus**: Incorporates consensus sequences for EPV loci that occur as orthologs in multiple species.
-
--   **Comprehensive EPV Reference Sequence Set**: Includes a comprehensive set of EPV loci.
-
--   **EPV Alignments**: Curates a hierarchically linked set of multiple sequence alignments comprehensively representing homology between EPV and parvovirus sequences.
-
--   **Reproducible RT Phylogeny**: Implements a reproducible process for reconstructing parvovirus/EPV phylogenies.
-
-
-### Core Project Overview
-
-| **Property** | Description |
-| --- | --- |
-| **Scope** | Endogenous viral elements (EVEs) derived from parvoviruses (family *Retroviridae*) |
-| **Development Period** | 2020-2022 |
-| **Lead Developers** | Robert J. Gifford |
-| **Main Objectives** | Comparative genomics, Molecular epidemiology |
-| **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)** |
-| **Online Access** | None as yet |
-| **Status** | Mature. Actively being developed |
-| **Documentation** | Included in **Parvovirus-GLUE** User Guide |
-
-<br>
-
-
-* * * * *
-
-
 ERVdb
 -----
 
@@ -93,7 +50,7 @@ By fostering a flexible framework for shared methodologies, ERVdb aims to facili
 
 -   **Reproducible RT Phylogeny**: Implements a reproducible workflow in GLUE for constructing phylogenies of reverse transcriptase (RT) sequences, forming the basis for exploring retrovirus and ERV diversity and evolutionary relationships.
 
-### Core Project Overview
+### Extension Project Overview
 
 | **Property** | **Description** |
 | --- | --- |
@@ -108,13 +65,54 @@ By fostering a flexible framework for shared methodologies, ERVdb aims to facili
 | **Status** | Under development |
 | **User Guide** | None Yet |
 
-### Extension Layers
+### Additional extension Layers
 
 -   **[ERVdb-Homo-sapiens]**: Adds all ERV data from the human (*Homo sapiens*) genome.
 -   **[ERVdb-Mus-musculus]**: Adds all ERV data from the mouse (*Mus musculus*) genome.
 
 <br>
 
+## Parvovirus-GLUE-EVE
+
+### Background
+
+**Parvovirus-GLUE-EVE** is an extension to [Parvovirus-GLUE](https://github.com/giffordlabcvr/Parvovirus-GLUE), developed to facilitate studies of endogenous parvoviral elements (EPVs).
+
+### Scope and History
+
+This extension was developed as part of an investigation into EPV diversity. This study was performed in the context of Gates Foundation-funded initiative to explore the potential of EPV integration sites as genomic safe harbours for AAV gene therapy,
+
+
+### Features
+
+-   **EPV consensus**: Incorporates consensus sequences for EPV loci that occur as orthologs in multiple species.
+
+-   **Comprehensive EPV Reference Sequence Set**: Includes a comprehensive set of EPV loci.
+
+-   **EPV Alignments**: Curates a hierarchically linked set of multiple sequence alignments comprehensively representing homology between EPV and parvovirus sequences.
+
+-   **Reproducible RT Phylogeny**: Implements a reproducible process for reconstructing parvovirus/EPV phylogenies.
+
+
+### Extension Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Endogenous viral elements (EVEs) derived from parvoviruses (family *Retroviridae*) |
+| **Development Period** | 2020-2022 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)** |
+| **Online Access** | None as yet |
+| **Status** | Mature. Actively being developed |
+| **Documentation** | Included in **Parvovirus-GLUE** User Guide |
+
+<br>
+
+
+* * * * *
 
 * * * * *
 
@@ -133,7 +131,7 @@ Lentivirus-GLUE-EVE was developed as part of an initiative to comprehensively ma
 
 -   **Comprehensive Genomic Database**: Integrates data from all known lentivirus ERV sequences.
 
-### Core Project Overview
+### Extension Project Overview
 
 | **Property** | Description |
 | --- | --- |
@@ -152,7 +150,7 @@ Lentivirus-GLUE-EVE was developed as part of an initiative to comprehensively ma
 
 * * * * *
 
-## Deltaretrovirus-GLUE-EVE
+## Deltaretrovirus-GLUE-ERV
 
 ### Background
 
@@ -166,7 +164,7 @@ An extension to **Deltaretrovirus-GLUE**. Deltaretroviruses are a group of retro
 
 -   **Comprehensive Genomic Database**: Integrates data from all known endogenous deltaretrovirus sequences.
 
-### Core Project Overview
+### Extension Project Overview
 
 | **Property** | Description |
 | --- | --- |
