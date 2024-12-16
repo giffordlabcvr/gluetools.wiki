@@ -67,52 +67,6 @@ This extension was developed as part of an investigation into EPV diversity. Thi
 
 * * * * *
 
-## RVdb
-
-### Background
-
-**RVdb** was developed to support the implementation of retrovirus taxonony in association with Retrovirus Study Group of the International Committee on Taxonomy of Viruses (ICTV).
-
-The ICTV is the global authority responsible for the classification and naming of viruses. Established in the early 1960s, the ICTV is part of the International Union of Microbiological Societies (IUMS). Its primary objectives are to create a universally accepted virus taxonomy, define virus species and higher taxonomic ranks, and establish standardized virus names. ICTV’s work is essential for organizing the vast diversity of viruses into a coherent classification, aiding in communication and understanding across the virology community.
-
-### Scope and History
-
-RVdb collates information about retrovirus taxonomy, along with sequences, alignments and phylogenies. Via GLUE, phylogenetic reconstructions used as the basis for taxonomic classification are made accessible and re-usable.
-
-### Features
-
--   **Comprehensive Reference Sequence Set**: Incorporates reference sequence data for all retrovirus species recognised by the ICTV
-
--   **Integrates ICTV and NCBI reference data**: Integrates NCBI retrovirus reference sequences with ICTV species.
-
--   **RT Alignment**: Incorporates a codon-based RT alignment that covers all retrovirus species and can be edited in a version-controlled way (via GitHub).
-
--   **Reproducible RT Phylogeny**: GLUE implements a reproducible process for reconstructing the reverse transcriptase (RT) phylogenies on which retroviral taxonomy is based.
-
-
-### Core Project Overview
-
-| **Property** | Description |
-| --- | --- |
-| **Scope** | Retroviruses (family *Retroviridae* (exogenous viruses only)) |
-| **Development Period** | 2024-present |
-| **Lead Developers** | Robert J. Gifford |
-| **Main Objectives** | Comparative genomics, Molecular epidemiology |
-| **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RVdb)** |
-| **Online Access** | None as yet |
-| **Status** | Mature. Actively being developed |
-| **User Guide** | None Yet |
-
-### Extension Layers
-
-  - **[ERVdb](https://github.com/giffordlabcvr/ERVdb)**: technically, **ERVdb** is an extension of **RVdb**. However, it is discussed as a separate project below, due to its extensive scope and role as the foundation for a broad range of ERV resources. RVdb provides the exogenous retrovirus component of ERVdb.
-
-<br>
-
-* * * * *
-
 
 ERVdb
 -----
