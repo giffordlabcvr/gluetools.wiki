@@ -57,7 +57,7 @@ This extension was developed as part of an investigation into EPV diversity. Thi
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
-| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/RVdb)** |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Actively being developed |
 | **Documentation** | Included in **Parvovirus-GLUE** User Guide |
