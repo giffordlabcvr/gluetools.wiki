@@ -10,6 +10,8 @@
 
 ## What are modules?
 
+<img src="images/modules.png" align="right" alt="" width="280"/>
+
 The GLUE **module system** attempts to strike a balance between built-in functionality provided by the GLUE engine and functionality which is configured specifically for an individual GLUE project.
 
 GLUE's [module types](http://glue-tools.cvr.gla.ac.uk/#/moduleReference) contain a significant part of the functional value of GLUE. Across all module types, different kinds of operations can be performed. For example, reading and processing data within a project, from the file system or from a web request, creating new data objects within the project, generating reports in tabular or other formats, or writing data to the file system.
