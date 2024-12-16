@@ -118,15 +118,15 @@ By fostering a flexible framework for shared methodologies, ERVdb aims to facili
 
 * * * * *
 
-## Lentivirus-GLUE-EVE
+## Lentivirus-GLUE-ERV
 
 ### Background
 
-**Lentivirus-GLUE** is a specialized resource designed to support the  support comparative genomic and evolutionary analysis of lentiviruses. 
+**Lentivirus-GLUE** is a specialized resource designed to support the  support comparative genomic and evolutionary analysis of lentiviruses. This extension project adds endogenous lentivirus sequences.
 
 ### Scope and History
 
-Lentivirus GLUE  lentiviruses.
+Lentivirus-GLUE-EVE was developed as part of an initiative to comprehensively map endogenous lentivirus sequences in published mammal genome sequences, performed in 2022.  
 
 
 ### Features
@@ -142,7 +142,7 @@ Lentivirus GLUE  lentiviruses.
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
 | **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Associated Tools** | BLAST+, RAXML |
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Lentivirus-GLUE-EVE)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Actively being developed |
@@ -175,7 +175,7 @@ An extension to **Deltaretrovirus-GLUE**. Deltaretroviruses are a group of retro
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
 | **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Associated Tools** | BLAST+, RAXML |
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE-EVE)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Not currently being developed |
