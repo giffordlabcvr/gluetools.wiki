@@ -112,7 +112,6 @@ This extension was developed as part of an investigation into EPV diversity. Thi
 <br>
 
 
-* * * * *
 
 * * * * *
 
