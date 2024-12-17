@@ -63,7 +63,7 @@ By fostering a flexible framework for shared methodologies, ERVdb aims to facili
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/ERVdb)** (Private) |
 | **Online Access** | None as yet |
 | **Status** | Under development |
-| **User Guide** | None Yet |
+| **Documentation** | None Yet |
 
 
 <br>
@@ -181,7 +181,7 @@ Lentivirus-GLUE-EVE was developed as part of an initiative to comprehensively ma
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Lentivirus-GLUE-EVE)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Actively being developed |
-| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)** |
+| **Documentation** | **[GitHub Wiki](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)** |
 
 <br>
 
@@ -215,7 +215,7 @@ An extension to **Deltaretrovirus-GLUE**. Deltaretroviruses are a group of retro
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE-EVE)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Not currently being developed |
-| **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki)** (Under Construction) |
+| **Documentation** | **[GitHub Wiki](https://github.com/giffordlabcvr/Deltaretrovirus-GLUE/wiki)** (Under Construction) |
 
 <br>
 
