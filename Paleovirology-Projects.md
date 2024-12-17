@@ -91,14 +91,14 @@ This extension was developed as part of an investigation into EPV diversity. Thi
 
 -   **EPV Alignments**: Curates a hierarchically linked set of multiple sequence alignments comprehensively representing homology between EPV and parvovirus sequences.
 
--   **Reproducible RT Phylogeny**: Implements a reproducible process for reconstructing parvovirus/EPV phylogenies.
+-   **Reproducible Phylogenetic Reconstruction**: Implements a reproducible process for reconstructing parvovirus/EPV phylogenies across a range of taxonomic levels.
 
 
 ### Extension Project Overview
 
 | **Property** | Description |
 | --- | --- |
-| **Scope** | Endogenous viral elements (EVEs) derived from parvoviruses (family *Retroviridae*) |
+| **Scope** | Endogenous viral elements (EVEs) derived from parvoviruses (family *Parvoviridae*) |
 | **Development Period** | 2020-2022 |
 | **Lead Developers** | Robert J. Gifford |
 | **Main Objectives** | Comparative genomics, Molecular epidemiology |
@@ -111,7 +111,46 @@ This extension was developed as part of an investigation into EPV diversity. Thi
 
 <br>
 
+* * * * *
 
+
+## Flavivirus-GLUE-EVE
+
+### Background
+
+**Flavivirus-GLUE-EVE** is an extension to [Flavivirus-GLUE](https://github.com/giffordlabcvr/Flavivirus-GLUE), developed to facilitate studies of endogenous flavirids (EFVs).
+
+### Scope and History
+
+This extension was developed as part of an investigation into EFV diversity. 
+
+### Features
+
+-   **EFV consensus**: Incorporates consensus sequences for EFV loci that occur as orthologs in multiple species.
+
+-   **Comprehensive EFV Reference Sequence Set**: Includes a comprehensive set of EFV loci.
+
+-   **EFV Alignments**: Curates a hierarchically linked set of multiple sequence alignments comprehensively representing homology between EFV and exogenous flavivirid sequences.
+
+-   **Reproducible Phylogenetic Reconstruction**: Implements a reproducible process for reconstructing flavivirid/EFV phylogenies across a range of taxonomic levels.
+
+
+### Extension Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Endogenous viral elements (EVEs) derived from flavivirids (family *Flaviviridae*) |
+| **Development Period** | 2020-2022 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, RAXML |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE)** |
+| **Online Access** | None as yet |
+| **Status** | Mature. Not currently being developed |
+| **Documentation** | Included in **Flavivirus-GLUE** User Guide |
+
+<br>
 
 * * * * *
 
@@ -148,6 +187,7 @@ Lentivirus-GLUE-EVE was developed as part of an initiative to comprehensively ma
 <br>
 
 * * * * *
+
 
 ## Deltaretrovirus-GLUE-ERV
 
