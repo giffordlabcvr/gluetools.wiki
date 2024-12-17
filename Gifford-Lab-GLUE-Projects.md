@@ -66,7 +66,8 @@ Projects have been grouped into categories below. Some projects occur in more th
 -   Bluetongue virus: [BTV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#BTV-GLUE)
 -   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#RABV-GLUE)
 -   Lassa virus: [Lassa-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#Lassa-GLUE)
--   Small ruminant lentiviruses (SRLVs), ovine visna-maedi virus (SRLV), caprine arthritis encephalitis virus (CAEV): [Lentivirus-GLUE-SRLV](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#Lentivirus-GLUE-SRLV)
+-   Small ruminant lentiviruses (SRLVs): [Lentivirus-GLUE-SRLV](https://github.com/giffordlabcvr/gluetools/wiki/Animal-Virus-Projects#Lentivirus-GLUE-SRLV)
+
 
 ### [Virus Diversity Projects](https://github.com/giffordlabcvr/gluetools/wiki/Virus-Diversity-Projects)
 
