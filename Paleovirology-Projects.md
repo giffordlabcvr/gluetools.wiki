@@ -81,7 +81,7 @@ By fostering a flexible framework for shared methodologies, ERVdb aims to facili
 
 ### Scope and History
 
-This extension was developed as part of an investigation into EPV diversity. This study was performed in the context of Gates Foundation-funded initiative to explore the potential of EPV integration sites as genomic safe harbours for AAV gene therapy,
+This extension was developed as part of an investigation into EPV diversity. This study was performed in the context of Gates Foundation-funded initiative to explore the potential of EPV integration sites as genomic safe harbours for AAV gene therapy.
 
 
 ### Features
@@ -206,7 +206,7 @@ This extension was developed as part of an investigation into eHBV diversity.
 
 ### Scope and History
 
-This extension was developed as part of an investigation into EVE diversity. This study was performed in the context of Gates Foundation-funded initiative to explore the potential of EVE integration sites as genomic safe harbours for AAV gene therapy,
+This extension was developed as part of an investigation into EVE diversity.
 
 
 ### Features
@@ -234,6 +234,48 @@ This extension was developed as part of an investigation into EVE diversity. Thi
 | **Online Access** | None as yet |
 | **Status** | Mature. Actively being developed |
 | **Documentation** | Included in **[Filovirus-GLUE User Guide](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki)** |
+
+<br>
+
+* * * * *
+
+
+## CRESS-GLUE-EVE
+
+### Background
+
+**CRESS-GLUE-EVE** is an extension to [CRESS-GLUE](https://github.com/giffordlabcvr/CRESS-GLUE), developed to facilitate studies of endogenous viral elements (EVEs) derived circular Rep-encoding single-stranded DNA (CRESS DNA) viruses (phylum Cressdnaviricota).
+
+### Scope and History
+
+This extension was developed as part of an investigation into CRESS DNA virus diversity. 
+
+
+### Features
+
+-   **EVE consensus**: Incorporates consensus sequences for EVE loci that occur as orthologs in multiple species.
+
+-   **Comprehensive EVE Reference Sequence Set**: Includes a comprehensive set of EVE loci.
+
+-   **EVE Alignments**: Curates a hierarchically linked set of multiple sequence alignments comprehensively representing homology between EVE and CRESS DNA virus sequences.
+
+-   **Reproducible Phylogenetic Reconstruction**: Implements a reproducible process for reconstructing CRESS DNA virus/EVE phylogenies across a range of taxonomic levels.
+
+
+### Extension Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Endogenous viral elements (EVEs) derived from circular Rep-encoding single-stranded DNA (CRESS DNA) viruses (phylum Cressdnaviricota) |
+| **Development Period** | 2020-2022 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/CRESS-GLUE-EVE)** |
+| **Online Access** | None as yet |
+| **Status** | Mature. Actively being developed |
+| **Documentation** | Included in **[CRESS-GLUE User Guide](https://github.com/giffordlabcvr/CRESS-GLUE/wiki)** |
 
 <br>
 
