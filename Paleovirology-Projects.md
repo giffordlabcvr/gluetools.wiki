@@ -106,7 +106,7 @@ This extension was developed as part of an investigation into EPV diversity. Thi
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Parvovirus-GLUE-EVE)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Actively being developed |
-| **Documentation** | Included in **Parvovirus-GLUE** User Guide |
+| **Documentation** | Included in **[Parvovirus-GLUE User Guide](https://github.com/giffordlabcvr/Parvovirus-GLUE/wiki)** |
 
 <br>
 
@@ -147,7 +147,7 @@ This extension was developed as part of an investigation into EFV diversity.
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Flavivirus-GLUE-EVE)** |
 | **Online Access** | None as yet |
 | **Status** | Mature. Not currently being developed |
-| **Documentation** | Included in **Flavivirus-GLUE** User Guide |
+| **Documentation** | Included in **[Flavivirus-GLUE User Guide](https://github.com/giffordlabcvr/Flavivirus-GLUE/wiki)** |
 
 <br>
 
