@@ -198,6 +198,46 @@ This extension was developed as part of an investigation into eHBV diversity.
 
 
 
+## Filovirus-GLUE-EVE
+
+### Background
+
+**Filovirus-GLUE-EVE** is an extension to [Filovirus-GLUE](https://github.com/giffordlabcvr/Filovirus-GLUE), developed to facilitate studies of endogenous viral elements (EVEs) derived filoviruses.
+
+### Scope and History
+
+This extension was developed as part of an investigation into EVE diversity. This study was performed in the context of Gates Foundation-funded initiative to explore the potential of EVE integration sites as genomic safe harbours for AAV gene therapy,
+
+
+### Features
+
+-   **EVE consensus**: Incorporates consensus sequences for EVE loci that occur as orthologs in multiple species.
+
+-   **Comprehensive EVE Reference Sequence Set**: Includes a comprehensive set of EVE loci.
+
+-   **EVE Alignments**: Curates a hierarchically linked set of multiple sequence alignments comprehensively representing homology between EVE and filovirus sequences.
+
+-   **Reproducible Phylogenetic Reconstruction**: Implements a reproducible process for reconstructing filovirus/EVE phylogenies across a range of taxonomic levels.
+
+
+### Extension Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Endogenous viral elements (EVEs) derived from filoviruses (family *Filoviridae*) |
+| **Development Period** | 2020-2022 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Filovirus-GLUE-EVE)** |
+| **Online Access** | None as yet |
+| **Status** | Mature. Actively being developed |
+| **Documentation** | Included in **[Filovirus-GLUE User Guide](https://github.com/giffordlabcvr/Filovirus-GLUE/wiki)** |
+
+<br>
+
+* * * * *
 
 
 ## Lentivirus-GLUE-ERV
