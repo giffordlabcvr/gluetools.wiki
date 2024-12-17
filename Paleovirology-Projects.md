@@ -65,12 +65,11 @@ By fostering a flexible framework for shared methodologies, ERVdb aims to facili
 | **Status** | Under development |
 | **User Guide** | None Yet |
 
-### Additional extension Layers
-
--   **[ERVdb-Homo-sapiens]**: Adds all ERV data from the human (*Homo sapiens*) genome.
--   **[ERVdb-Mus-musculus]**: Adds all ERV data from the mouse (*Mus musculus*) genome.
 
 <br>
+
+* * * * *
+
 
 ## Parvovirus-GLUE-EVE
 
