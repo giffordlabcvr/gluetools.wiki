@@ -153,6 +153,51 @@ This extension was developed as part of an investigation into EFV diversity.
 
 * * * * *
 
+## Hepadnavirus-GLUE-EVE
+
+### Background
+
+**Hepadnavirus-GLUE-EVE** is an extension to [Hepadnavirus-GLUE](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE), developed to facilitate studies of endogenous hepadnaviral elements (eHBVs).
+
+### Scope and History
+
+This extension was developed as part of an investigation into eHBV diversity.
+
+### Features
+
+-   **eHBV consensus**: Incorporates consensus sequences for eHBV loci that occur as orthologs in multiple species.
+
+-   **Comprehensive eHBV Reference Sequence Set**: Includes a comprehensive set of eHBV loci.
+
+-   **eHBV Alignments**: Curates a hierarchically linked set of multiple sequence alignments comprehensively representing homology between eHBV and hepadnavirus sequences.
+
+-   **Reproducible Phylogenetic Reconstruction**: Implements a reproducible process for reconstructing hepadnavirus/eHBV phylogenies across a range of taxonomic levels.
+
+
+### Extension Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** | Endogenous viral elements (EVEs) derived from hepadnaviruses (family *Hepadnaviridae*) |
+| **Development Period** | 2020-2022 |
+| **Lead Developers** | Robert J. Gifford |
+| **Main Objectives** | Comparative genomics, Molecular epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE)** |
+| **Online Access** | None as yet |
+| **Status** | Mature. Actively being developed |
+| **Documentation** | Included in **[Hepadnavirus-GLUE User Guide](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE/wiki)** |
+
+<br>
+
+* * * * *
+
+
+
+
+
+
 ## Lentivirus-GLUE-ERV
 
 ### Background
