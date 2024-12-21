@@ -47,13 +47,5 @@
 10. **[Transposons](https://github.com/giffordlabcvr/gluetools/wiki/Transposon-Projects)**
 11. **[Host Genes](https://github.com/giffordlabcvr/gluetools/wiki/Host-Gene-Projects)**
 
-## GLUE Themes
-
-1. **[[Open Science]]**
-2. **[[Reproducibility]]**
-3. **[[Transparency]]**
-4. **[[Containerisation]]**
-5. **[[Collaboration]]**
-
 * * * * * 
 
