@@ -16,7 +16,7 @@ GLUE projects developed for **respiratory viruses** in the [Gifford Lab](https:/
 
 -   Influenza Viruses: [Flu-GLUE](#Flu-GLUE)
 -   SARS-CoV2: [CoV-GLUE](#CoV-GLUE)
-
+-   Human Metapneumovirus: [HMPV-GLUE](#HMPV-GLUE)
 <br>
 
 * * * * *
@@ -38,8 +38,6 @@ Through **decentralized governance**, Flu-GLUE facilitates **direct interaction*
 ### Features
 
 -   **Comprehensive Database:** Flu-GLUE integrates influenza genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardized metadata for all major influenza lineages (IAV, IBV, ICV, IDV).
-
--   **GLUE Framework Integration:** Built on the GLUE software framework, Flu-GLUE offers an extensible platform for efficient, standardized, and reproducible genomic analysis of influenza viruses.
 
 -   **Phylogenetic Structure:** Flu-GLUE organizes influenza virus sequence data in a phylogenetically structured manner, enabling easy exploration of evolutionary relationships among different virus strains.
 
@@ -119,3 +117,40 @@ The discontinuation of CoV-GLUE's development was closely tied to the departure 
 <br>
 
 * * * * *
+
+## HMPV-GLUE
+
+### Background
+
+### Scope & History
+
+HMPV-GLUE was developed in response to a reported surge in HMPV cases in China. 
+
+### Key Features
+
+-   **Phylogenetic Structure:** HMPV-GLUE organises HMPV sequence data in a phylogenetically structured manner, enabling easy exploration of evolutionary relationships among different virus strains.
+
+-   **Rich Annotations:** Annotated reference sequences provide rigorous comparative genomic analysis capabilities related to conservation, viral adaptation, structural context, and genotype-to-phenotype associations.
+
+-   **Automated Genotyping:** HMPV-GLUE supports automated genotyping of HMPV sequences (including subgenomic sequences) via GLUE's maximum likelihood clade assignment (MLCA) algorithm.
+
+-   ** Comprehensive database of amino acid replacements**
+
+### Core Project Overview
+
+| **Property** | Description |
+| --- | --- |
+| **Scope** |Human metapneumovirus |
+| **Development Period** | 2024 |
+| **Lead Developer** | Rob Gifford |
+| **Main Objectives** | Variation Analysis | Genetic epidemiology |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/HMPV-GLUE)** |
+| **Status** | Actively being developed |
+| **User Guide** | Basic |
+
+<br>
+
+* * * * *
+
