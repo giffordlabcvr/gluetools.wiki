@@ -48,6 +48,7 @@ Projects have been grouped into categories below. Some projects occur in more th
 
 -   Influenza Viruses: [Flu-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#Flu-GLUE)
 -   SARS-CoV2: [CoV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#CoV-GLUE)
+-   Human Metapneumovirus: [HMPV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Respiratory-Virus-Projects#HMPV-GLUE)
 
 ### [Spillover Virus Projects](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects)
 
