@@ -148,7 +148,7 @@ HMPV-GLUE was developed in response to a reported surge in HMPV cases in China i
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/HMPV-GLUE)** |
 | **Status** | Actively being developed |
-| **User Guide** | **[Basic](https://github.com/giffordlabcvr/HMPV-GLUE/wiki) |
+| **User Guide** | **[Basic](https://github.com/giffordlabcvr/HMPV-GLUE/wiki)** |
 
 <br>
 
