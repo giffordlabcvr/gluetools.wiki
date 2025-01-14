@@ -124,7 +124,7 @@ The discontinuation of CoV-GLUE's development was closely tied to the departure 
 
 ### Scope & History
 
-HMPV-GLUE was developed in response to a reported surge in HMPV cases in China. 
+HMPV-GLUE was developed in response to a reported surge in HMPV cases in China in early January, 2025. 
 
 ### Key Features
 
@@ -141,14 +141,14 @@ HMPV-GLUE was developed in response to a reported surge in HMPV cases in China.
 | **Property** | Description |
 | --- | --- |
 | **Scope** |Human metapneumovirus |
-| **Development Period** | 2024 |
+| **Development Period** | 2025 |
 | **Lead Developer** | Rob Gifford |
 | **Main Objectives** | Variation Analysis | Genetic epidemiology |
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub Link](https://github.com/giffordlabcvr/HMPV-GLUE)** |
 | **Status** | Actively being developed |
-| **User Guide** | Basic |
+| **User Guide** | **[Basic](https://github.com/giffordlabcvr/HMPV-GLUE/wiki) |
 
 <br>
 
