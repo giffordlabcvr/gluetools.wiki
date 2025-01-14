@@ -134,7 +134,7 @@ HMPV-GLUE was developed in response to a reported surge in HMPV cases in China i
 
 -   **Automated Genotyping:** HMPV-GLUE supports automated genotyping of HMPV sequences (including subgenomic sequences) via GLUE's maximum likelihood clade assignment (MLCA) algorithm.
 
--   **Comprehensive database of amino acid replacements**
+-   **Comprehensive database of amino acid replacements**: All amino acid substitutions have been cataloged through comparison to standard reference genomes.
 
 ### Core Project Overview
 
