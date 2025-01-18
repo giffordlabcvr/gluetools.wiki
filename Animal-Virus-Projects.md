@@ -119,7 +119,7 @@ Lentivirus-GLUE-SRLV supports the genotyping of SRLV sequences via **Maximum Lik
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV)** |
-| **Online Access** | **[University of Glasgow CVR](http://btv-glue.cvr.gla.ac.uk/)** |
+| **Online Access** | **None at present** |
 | **Status** | Mature. |
 | **User Guide** | [**Wiki**](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Development-Background) |
 
