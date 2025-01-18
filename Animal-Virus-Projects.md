@@ -19,7 +19,7 @@ Despite the significant impact of animal viruses on agriculture and wildlife, ma
 -   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
 -   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#RABV-GLUE)
 -   Lassa virus: [Lassa-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#Lassa-GLUE)
-
+-   Small ruminant lentiviruse
 <br>
 
 * * * * *
@@ -69,5 +69,56 @@ BTV's genome consists of 10 RNA segments, encoding structural and non-structural
 | **User Guide** | **None Yet** |
 
 <br>
+
+* * * * *
+
+
+Lentivirus-GLUE-SRLV
+--------------------
+
+### Background
+
+**Small ruminant lentiviruses (SRLVs)** are a group of viruses that infect sheep and goats, causing chronic, lifelong diseases that affect various organ systems. These infections primarily spread through vertical transmission from mother to offspring via colostrum or milk, though horizontal transmission can also occur through close contact, respiratory secretions, or shared equipment---particularly in crowded conditions.
+
+SRLVs include viruses that were initially considered separate species. Ovine maedi-visna virus (OMVV) was first isolated from sheep in Iceland in the 1950s, while caprine arthritis-encephalitis virus (CAEV) was isolated from a dairy goat in North America in 1974. It is now understood that both viruses occur in sheep and goats and represent two major genotypes (A and B) of a single virus species (SRLV). Additional genotypes, such as SRLV-C and SRLV-E, have also been identified.
+
+These viruses target cells of the immune system, particularly macrophages and dendritic cells, leading to persistent viral replication and progressive tissue damage. Clinical signs may include pneumonia, wasting, polyarthritis, mastitis, and, in severe cases, paralysis or organ failure. Many infected animals remain asymptomatic for years, with signs typically emerging after long incubation periods. Genetic factors influence variations in disease susceptibility and symptom severity among different species and breeds.
+
+Control measures for SRLVs rely heavily on preventive strategies, including test-and-cull programs, managing colostrum sources, and improving biosecurity practices to limit transmission. Molecular diagnostics, such as PCR and serological tests, have improved the accuracy of detection, enabling more targeted containment efforts. Genomic studies provide insights into SRLV diversity, transmission dynamics, and host adaptations, contributing to the development of tailored genotyping tools that can enhance herd management and reduce economic losses associated with SRLV infections.
+
+### Scope & History
+
+**Lentivirus-GLUE-SRLV**, an extension to [**Lentivirus-GLUE**](https://github.com/giffordlabcvr/Lentivirus-GLUE), was developed at the University of Glasgow's Centre for Virus Research (CVR) to facilitate the study of SRLV diversity and evolution. This resource integrates all published SRLV sequence data with detailed metadata, including sequence-associated information (length, publication date), taxonomic details (genotype, subtype), and isolate-associated data (host species, sampling date and location, and isolation source).
+
+Lentivirus-GLUE-SRLV supports the genotyping of SRLV sequences via **Maximum Likelihood Clade Assignment (MLCA)**. This method allows the classification of sequences into genotypes and subtypes defined through phylogenetic analysis of full-length reference genome sequences. The resource aims to support both exploratory research and operational applications, such as monitoring viral evolution and improving disease control strategies.
+
+### Features
+
+-   **Comprehensive Database**: Contains curated SRLV sequence data linked to metadata for comparative genomic studies.
+
+-   **Genotyping and Visualization Tool**: Facilitates the classification of SRLV sequences into genotypes and subtypes using the MLCA algorithm, enabling detailed analysis of viral diversity.
+
+-   **Phylogenetic Structure**: Organizes SRLV data in a phylogenetically structured format to explore evolutionary relationships effectively.
+
+-   **Automated Genotyping**: Leverages GLUE's MLCA algorithm for accurate and efficient classification of SRLV sequences by genotype and subtype.
+
+-   **Rich Annotations**: Features annotated reference sequences for investigating conservation, structural context, and genotype-to-phenotype relationships.
+
+-   **Reproducible Workflows**: Provides version-controlled, documented workflows to support transparent and collaborative hypothesis testing.
+
+-   **Exploratory and Operational Applicability**: Enables studies on SRLV origins and emergence, as well as operational applications for genomic surveillance and disease control.
+
+### Core Project Overview
+
+| **Virus** | Small Ruminant Lentivirus (SRLV) |
+| **Development Period** | 2012-2016 |
+| **Lead Developer** | Gifford Lab |
+| **Main Objectives** | Genotyping, Origins and Evolution Analysis |
+| **Data Sources** | NCBI |
+| **Associated Tools** | BLAST+, MAFFT, RAxML |
+| **Offline Project** | [**GitHub**](https://github.com/giffordlabcvr/Lentivirus-GLUE) |
+| **Online Access** | Not Currently Available |
+| **Status** | Mature |
+| **User Guide** | [**Wiki**](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Development-Background) |
 
 * * * * *
