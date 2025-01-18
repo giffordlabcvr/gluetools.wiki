@@ -19,7 +19,7 @@ Despite the significant impact of animal viruses on agriculture and wildlife, ma
 -   Bluetongue virus: [BTV-GLUE](#BTV-GLUE)
 -   Rabies virus: [RABV-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#RABV-GLUE)
 -   Lassa virus: [Lassa-GLUE](https://github.com/giffordlabcvr/gluetools/wiki/Spillover-Virus-Projects#Lassa-GLUE)
--   Small ruminant lentiviruse
+-   Small ruminant lentiviruses (SRLVs): [Lentivirus-GLUE-SRLV](#Lentivirus-GLUE-SRLV)
 <br>
 
 * * * * *
