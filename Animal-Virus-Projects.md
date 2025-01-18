@@ -108,17 +108,23 @@ Lentivirus-GLUE-SRLV supports the genotyping of SRLV sequences via **Maximum Lik
 
 -   **Exploratory and Operational Applicability**: Enables studies on SRLV origins and emergence, as well as operational applications for genomic surveillance and disease control.
 
+
 ### Core Project Overview
 
 | **Virus** | Small Ruminant Lentivirus (SRLV) |
-| **Development Period** | 2012-2016 |
-| **Lead Developer** | Gifford Lab |
-| **Main Objectives** | Genotyping, Origins and Evolution Analysis |
+| --- | --- |
+| **Development Period** | 2012-2020 |
+| **Lead Developer** | Robert Gifford |
+| **Main Objectives** | Genotyping, Origins and Evolution Investigation |
 | **Data Sources** | NCBI |
-| **Associated Tools** | BLAST+, MAFFT, RAxML |
-| **Offline Project** | [**GitHub**](https://github.com/giffordlabcvr/Lentivirus-GLUE) |
-| **Online Access** | Not Currently Available |
-| **Status** | Mature |
-| **User Guide** | [**Wiki**](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Development-Background) |
+| **Associated Tools** | BLAST+, MAFFT, RAXML |
+| **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Lentivirus-GLUE)** |
+| **Online Access** | **[University of Glasgow CVR](http://btv-glue.cvr.gla.ac.uk/)** |
+| **Status** | Mature. |
+| **User Guide** | **None Yet** |
+
+
+<br>
+
 
 * * * * *
