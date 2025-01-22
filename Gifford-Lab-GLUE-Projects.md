@@ -12,7 +12,7 @@ Many of the GLUE projects described here were initially developed to meet specif
 
 -   **Direct Research Use**: With pre-collected, annotated sequences, curated metadata, and ready-made alignments, GLUE projects are ideal for researchers who want to skip the groundwork of data collection and jump straight into analysis. 
 
--   **Local Processing Pipelines**: Some of the GLUE projects listed here either pre-built processing pipelines, whereas others can be customised to create them. Genomic epidemiology applications—such as virus surveillance, variant tracking, and antiviral drug resistance monitoring—illustrate how GLUE projects can support public and animal health initiatives. 
+-   **Sequence Data Processing Pipelines**: Some of the GLUE projects listed here implement pre-built processing pipelines, whereas others can be customised to create them. Genomic epidemiology applications—such as virus surveillance, variant tracking, and antiviral drug resistance monitoring—illustrate how GLUE projects can support public and animal health initiatives. 
 
 -   **Web Resources**: Several of the GLUE projects described here include a web user interface (UI), making it easy to host them as online databases accessible through a web browser. For projects without a built-in web UI, developers can leverage existing templates or create custom interfaces
 
