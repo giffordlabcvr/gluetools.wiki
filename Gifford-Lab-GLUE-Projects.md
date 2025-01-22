@@ -16,7 +16,7 @@ Many of the GLUE projects described here were initially developed to meet specif
 
 -   **Web Resources**: Several of the GLUE projects described here include a web user interface (UI), making it easy to host them as online databases accessible through a web browser. For projects without a built-in web UI, developers can leverage existing templates or create custom interfaces
 
--   **Foundations for New Resources**: Each GLUE project provides a powerful template that can be adapted for new viruses, transposons, or gene families. For researchers aiming to create customized genomic resources or public databases, these projects can serve as a flexible starting point. 
+-   **Foundations for New Resources**: Each GLUE project provides a powerful template that can be adapted for new viruses, transposons, or gene families. For developers aiming to create customized genomic resources or public databases, these projects can serve as a flexible starting point. 
 
 -   **Data Reusability Outside of GLUE**: Following a data-oriented programming philosophy, GLUE projects keep raw data intact while organizing it in a relational structure. This means you can reuse the collated data outside of GLUE, ensuring flexibility and reusability across multiple platforms and tools. Researchers and developers can build upon this data without dependency on the GLUE framework itself.
 
