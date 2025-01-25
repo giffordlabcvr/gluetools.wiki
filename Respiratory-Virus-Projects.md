@@ -62,7 +62,7 @@ Through **decentralized governance**, Flu-GLUE facilitates **direct interaction*
 | **Data Sources** | NCBI |
 | **Associated Tools** | BLAST+, MAFFT, RAXML |
 | **Offline Project** | **[GitHub](https://github.com/giffordlabcvr/Flu-GLUE)** |
-| **Status** | Beta Version. Ongoing development 2024 |
+| **Status** | Beta Version. Ongoing development 2025 |
 | **User Guide** | **[GitHub Wiki](https://github.com/giffordlabcvr/Flu-GLUE/wiki)** |
 
 <br>
