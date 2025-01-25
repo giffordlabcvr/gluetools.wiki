@@ -18,7 +18,7 @@ Many of the GLUE projects described here were initially developed to meet specif
 
 -   **Templates for New Resources**: GLUE projects serve as flexible templates that can be adapted to support research on new viruses, transposons, or gene families. Developers looking to build customized genomic resources or public databases can use these projects as a solid foundation for their work.. 
 
--   **Data Reusability Outside of GLUE**: Following a data-oriented programming philosophy, GLUE projects keep raw data intact while organizing it in a relational structure. This means you can reuse the collated data outside of GLUE, ensuring flexibility and reusability across multiple platforms and tools. Researchers and developers can build upon this data without dependency on the GLUE framework itself.
+-   **Data Reusability Outside of GLUE**: Adhering to a data-oriented programming philosophy, GLUE projects preserve raw data in a relational structure. This design allows researchers to repurpose the organized data outside of GLUE, providing flexibility for use in other platforms and tools. Developers can leverage the data independently, eliminating dependency on the GLUE framework.
 
 * * * * *
 
