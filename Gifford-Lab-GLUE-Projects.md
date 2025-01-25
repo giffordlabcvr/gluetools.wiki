@@ -6,7 +6,7 @@ The vision for GLUE emphasized synergy between different areas of genomics-relat
 
 While the majority of GLUE projects in this collection focus on viral genomics, some have been developed for specific transposon and gene families, illustrating the versatility of GLUE beyond viruses. The virus projects address many of the unusual features of viral genomes, such as circular genomes, segmented genomes, and frameshifting translation mechanisms.
 
-Many of the GLUE projects described here were initially developed to meet specific operational needs or address targeted research questions. However, GLUE’s design structures genomic data and analysis frameworks in a way that promotes adaptability and reusability - the diverse projects showcased here illustrate this principle. These projects, though specialized in origin, provide a robust foundation for developing resources that support a wide range of research objectives and operational applications. By building on this flexible infrastructure, GLUE projects enable versatile tools that can evolve to meet new scientific and public health challenges.
+Many of the GLUE projects described here were initially developed to meet specific operational needs or address targeted research questions. However, GLUE’s design structures genomic data and analysis frameworks in a way that promotes adaptability and reusability. GLUE projects that were initially developed for a specialized purpose contain many reusable components, and can provide a robust foundation for developing alternative resources, tools, and databases. 
 
 ### How can the GLUE Projects be Used?
 
