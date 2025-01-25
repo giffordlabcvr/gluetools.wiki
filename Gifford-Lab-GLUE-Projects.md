@@ -12,6 +12,8 @@ Many of the GLUE projects described here were initially developed to meet specif
 
 -   **Direct Research Use**: GLUE projects offer curated databases featuring pre-collected, annotated sequences, metadata, and ready-made alignments. These resources enable researchers to perform complex bioinformatics analyses without needing to assemble datasets from scratch.
 
+-   **Advanced Tools for Analysis and Integration**: GLUE includes powerful inbuilt tools for analyzing and manipulating curated genomic data, alignments, and phylogenetic trees. It also features modules for seamless integration with external tools, such as BLAST, MAFFT, and RAxML, enhancing its versatility and enabling complex bioinformatics workflows directly within the framework.
+
 -   **Customizable Data Processing Pipelines**: GLUE's command and scripting layer can be used to implement sequence data-processing pipelines. Some GLUE projects include pre-built pipelines for processing sequence data. Among these, applications in genomic epidemiology—such as virus surveillance, variant tracking, and monitoring antiviral drug resistance—demonstrate how GLUE projects support public and animal health initiatives.
 
 -   **Web Resources**: Some GLUE projects provide a web user interface (UI), enabling their deployment as online databases accessible via a browser. For projects without a built-in UI, developers can use existing templates or create custom interfaces to make the data easily accessible online.
