@@ -10,13 +10,13 @@ Many of the GLUE projects described here were initially developed to meet specif
 
 ### How can the GLUE Projects be Used?
 
--   **Direct Research Use**: With pre-collected, annotated sequences, curated metadata, and ready-made alignments, GLUE projects are ideal for researchers who want to skip the groundwork of data collection and jump straight into analysis. 
+-   **Direct Research Use**: GLUE projects offer curated databases featuring pre-collected, annotated sequences, metadata, and ready-made alignments. These resources enable researchers to perform complex bioinformatics analyses without needing to assemble datasets from scratch.
 
--   **Sequence Data Processing Pipelines**: Some of the GLUE projects listed here implement pre-built processing pipelines, whereas others can be customised to create them. Genomic epidemiology applications—such as virus surveillance, variant tracking, and antiviral drug resistance monitoring—illustrate how GLUE projects can support public and animal health initiatives. 
+-   **Sequence Data Processing Pipelines**: Some GLUE projects include pre-built pipelines for processing sequence data, while others allow customization to meet specific needs. For example, applications in genomic epidemiology—such as virus surveillance, variant tracking, and monitoring antiviral drug resistance—demonstrate how GLUE projects support public and animal health initiatives.
 
--   **Web Resources**: Several of the GLUE projects described here include a web user interface (UI), making it easy to host them as online databases accessible through a web browser. For projects without a built-in web UI, developers can leverage existing templates or create custom interfaces
+-   **Web Resources**: Some GLUE projects provide a web user interface (UI), enabling their deployment as online databases accessible via a browser. For projects without a built-in UI, developers can use existing templates or create custom interfaces to make the data easily accessible online.
 
--   **Foundations for New Resources**: Each GLUE project provides a powerful template that can be adapted for new viruses, transposons, or gene families. For developers aiming to create customized genomic resources or public databases, these projects can serve as a flexible starting point. 
+-   **Templates for New Resources**: GLUE projects serve as flexible templates that can be adapted to support research on new viruses, transposons, or gene families. Developers looking to build customized genomic resources or public databases can use these projects as a solid foundation for their work.. 
 
 -   **Data Reusability Outside of GLUE**: Following a data-oriented programming philosophy, GLUE projects keep raw data intact while organizing it in a relational structure. This means you can reuse the collated data outside of GLUE, ensuring flexibility and reusability across multiple platforms and tools. Researchers and developers can build upon this data without dependency on the GLUE framework itself.
 
