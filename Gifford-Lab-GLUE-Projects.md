@@ -20,7 +20,7 @@ Many of the GLUE projects described here were initially developed to meet specif
 
 -   **Integration into Organizational Infrastructures**: GLUE can be deployed within a standard web server, exposing its functionality via standard web service protocols. This enables seamless machine-to-machine interaction, supporting the development of interactive public websites, programmatic services, or integration into an organization’s computing infrastructure as part of a microservices software architecture. This capability broadens the scope of how GLUE projects can be utilized and scaled in modern computational environments.
 
--   **Templates for New Resources**: GLUE projects serve as flexible templates that can be adapted to support research on new viruses, transposons, or gene families. Developers looking to build customized genomic resources or public databases can use these projects as a solid foundation for their work.. 
+-   **Templates for New Resources**: GLUE projects serve as flexible templates that can be adapted to support research on new viruses, transposons, or gene families. Developers looking to build customized genomic resources or public databases can use these projects as a solid foundation for their work.
 
 -   **Data Reusability Outside of GLUE**: Adhering to a data-oriented programming philosophy, GLUE projects preserve raw data in a relational structure. This design allows researchers and developers to repurpose the organized data outside of GLUE, providing flexibility for use in other platforms and tools without dependency on the GLUE software framework.
 
