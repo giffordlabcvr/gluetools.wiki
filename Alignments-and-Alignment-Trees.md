@@ -1,9 +1,8 @@
 One of the key features of GLUE is its ability to compute, store and query multiple sequence alignments, represented by *Alignment* objects in the data model. In GLUE, *Alignments* may be constrained or unconstrained. Unconstrained alignments are best for recording homology between a small number of distantly-related sequences, whereas constrained alignments are good for capturing the homology between a large number of closely-related sequences. Constrained alignments may also be assembled into alignment trees which combine homology information together in a phylogenetic data structure.
 
-1.  Unconstrained alignments
-2.  Constrained alignments
-3.  Alignment trees
-
+- [Unconstrained alignments](#unconstrained-alignments)  
+- [Constrained alignments](#constrained-alignments)  
+- [Alignment trees](#alignment-trees)  
 
 * * * * * 
 
