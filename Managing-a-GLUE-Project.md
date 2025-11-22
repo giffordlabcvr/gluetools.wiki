@@ -87,7 +87,7 @@ Group sequences into evolutionary clades or genotypes based on phylogenetic rela
 GLUE> run file mlca_config.glue
 ```
 
-#### **7\. Define Project-Specific Analysis Modules**
+### **7\. Define Project-Specific Analysis Modules**
 
 Extend GLUE's functionality by defining custom modules tailored to your analysis needs.
 
