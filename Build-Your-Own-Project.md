@@ -27,6 +27,7 @@ We will use some data from the example project, but this will be an independent 
 
 GLUE does not mandate any particular directory structure but GLUE project developers find it useful to follow this convention. Create the directory structure outlined below:
 
+```
 demo/
     alignments/
     glue/
@@ -34,6 +35,7 @@ demo/
     sources/
     tabular/
     trees/
+```
 
 -   The `demo/` directory will contain everything required to build the project in GLUE. You may consider making this directory a single repository in a version control system such as GitHub.
 -   The `demo/alignments/` directory will contain any files for [Alignments](http://glue-tools.cvr.gla.ac.uk/#/alignments) which are loaded into the project during the project build.
